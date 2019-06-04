@@ -1,0 +1,52 @@
+1. Minutes of the last meeting 
+(http://onegeology.org/docs/meetings/TIG-Agreements-and-actions-Canada-2018.pdf)
+
+1. Actions arising
+
+1. Forge Issues
+    * open issues
+    * How we prioritise issues / what should be prioritized 
+    * Opening up forge / how to report an issue
+    
+1. Establishing a standards group for Digital Twin
+(and other actions from http://www.onegeology.org/docs/meetings/OSSC_MeetingMinutes_March_2019.pdf)
+
+1. Improving involvement (open source platforms)
+      
+1. Portal review / discussion
+    1. Planned developments
+        1. Adding ERML-portrayal support
+
+    1. Issues with existing policy/strategy
+        1. Automatic layers
+        (how should we decide what shows, where, and when)
+
+        1. UN Listing (Geographic classification):
+        The listing is not static and this can cause issues in the classification.
+        How should we deal with areas not covered such as Sea Regions
+
+        1. Thematic keywords / @ style keywords in general
+        should/could we be using vocabularies instead or as well
+
+        1. Is the profile working?
+        
+1. Web site review / discussion
+    * How can we improve documentation
+    
+1. Metadata
+    * Filtered OneGeology layers (CSW)
+    * CSW maps?
+    * SEO (JSON-LD and Open Graph)
+        
+1. Service Monitoring
+    * reporting (for example how can we use it to monitor 95% up time for accreditation)
+    * maps (KML?) (can we replace the www.onegeology.org KML of active countries and regions)
+   
+1. Portal feedback
+    * What do our users think?
+
+1. HTTPS?  
+
+1. OpenAPI support? 
+
+1. AOB
