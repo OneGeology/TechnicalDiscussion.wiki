@@ -16,9 +16,9 @@ https://www.africamuseum.be/en/visit/plan_visit/access
 
 # Timings
 
-The meeting starts at 09:00 CET to 17:30
-lunch 13:00 to 14:00
-coffee breaks at 11:00 and 15:30
+1. The meeting starts at 09:00 CET to 17:30
+* lunch 13:00 to 14:00
+* coffee breaks at 11:00 and 15:30
 
 # Remote connection
 
