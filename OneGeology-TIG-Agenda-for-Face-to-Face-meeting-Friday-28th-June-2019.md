@@ -4,7 +4,7 @@
 1. Actions arising
 
 1. Forge Issues
-    * open issues
+    * Open issues
     * How we prioritise issues / what should be prioritized 
     * Opening up forge / how to report an issue
     
@@ -45,8 +45,11 @@
 1. Portal feedback
     * What do our users think?
 
-1. HTTPS?  
+1. HTTPS?
+    * Should we be recommending that services are https
+    * Should the portal be https
+    * What are the implications and issues
 
-1. OpenAPI support? 
+1. OpenAPI support?
 
 1. AOB
