@@ -21,7 +21,7 @@
         1. Automatic layers
         (how should we decide what shows, where, and when)
 
-        1. UN Listing (Geographic classification):
+        1. [UN Listing](https://unstats.un.org/unsd/methodology/m49/) (Geographic classification):
         The listing is not static and this can cause issues in the classification.
         How should we deal with areas not covered such as Sea Regions
 
