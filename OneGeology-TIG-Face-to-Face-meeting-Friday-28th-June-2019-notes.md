@@ -23,7 +23,7 @@ All listed technical contacts for OneGeology
 
 ## Remote
 
-* Gabriel Asato (GA) Servicio Geológico Minero
+* Gabriel Asato (GA) 
 * Jouni Vuollo (JV) Geological Survey of Finland
 * Aurete Pereira (AP) Unidade de Informação Geocientífica
 * Heryk Julien (HJ) Commission géologique du Canada
