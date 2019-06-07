@@ -8,7 +8,7 @@ All listed technical contacts for OneGeology
 
 # Attendees
 
-## At RMCA
+## At Africa Museum
 
 * James Passmore (JP) British Geological Survey (co-chair)
 * Nicolas Mauroy (NM) Bureau de Recherches Géologiques et Minières (co-chair)
