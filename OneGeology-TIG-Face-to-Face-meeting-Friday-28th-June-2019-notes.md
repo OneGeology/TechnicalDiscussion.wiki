@@ -1,3 +1,5 @@
+Notes for upcoming TIG; will become draft minutes...
+
 # Invitees
 
 All listed technical contacts for OneGeology
