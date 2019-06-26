@@ -14,7 +14,6 @@ All listed technical contacts for OneGeology
 
 * James Passmore (JP) British Geological Survey (co-chair)
 * Nicolas Mauroy (NM) Bureau de Recherches Géologiques et Minières (co-chair)
-* ? Bureau de Recherches Géologiques et Minières
 * Marcus Sen (MS) British Geological Survey
 * Franck Theeten (FT) Africa Museum (host)
 * ? Africa Museum 
@@ -29,5 +28,6 @@ All listed technical contacts for OneGeology
 * Jouni Vuollo (JV) Geological Survey of Finland
 * Pedro Patinha (PP) Unidade de Informação Geocientífica
 * Heryk Julien (HJ) Commission géologique du Canada
+* Hiran Silva Dias (HD) CPRM
 
 
