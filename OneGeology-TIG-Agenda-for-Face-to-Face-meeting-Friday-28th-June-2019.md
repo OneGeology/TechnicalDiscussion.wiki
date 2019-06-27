@@ -25,6 +25,7 @@
     1. Issues with existing policy/strategy
         1. Automatic layers
         (how should we decide what shows, where, and when)
+            * Review current system
 
         1. [UN Listing](https://unstats.un.org/unsd/methodology/m49/) (Geographic classification):
         The listing is not static and this can cause issues in the classification.
