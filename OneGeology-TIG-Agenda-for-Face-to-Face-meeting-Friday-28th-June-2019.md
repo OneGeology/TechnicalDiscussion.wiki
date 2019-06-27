@@ -12,6 +12,12 @@
 (and other actions from http://www.onegeology.org/docs/meetings/OSSC_MeetingMinutes_March_2019.pdf)
 
 1. Improving involvement (open source platforms)
+    * issues with using git(hub|lab)?
+    * how often should we meet (online/F2F)
+    * collaborative cookbooks / translations
+    * collaborative code i.e. portal / plugins
+    * which licence(s)
+
       
 1. Portal review / discussion
     1. Planned developments
