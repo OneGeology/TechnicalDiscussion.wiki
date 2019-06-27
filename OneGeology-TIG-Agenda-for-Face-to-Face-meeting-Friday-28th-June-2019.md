@@ -61,6 +61,7 @@
     * Should the portal be https
     * What are the implications and issues
 
-1. OpenAPI support?
+1. OpenAPI/WFS3/MVT/WMTS support
+    * does anybody want these?
 
 1. AOB
