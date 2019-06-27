@@ -34,7 +34,9 @@
         How should we deal with areas not covered such as Sea Regions
 
         1. Thematic keywords / @ style keywords in general
-        should/could we be using vocabularies instead or as well
+        should/could we be using vocabularies instead or as well, for example:
+          * http://ogc2.bgs.ac.uk/cgi-bin/GEMAS/ows?Service=WMS&request=GetCapabilities
+          * https://gs-seamless-og.geoscience.nsw.gov.au/geoserver/wms?version=1.3.0&service=WMS&request=GetCapabilities
 
         1. Is the profile working?
         
