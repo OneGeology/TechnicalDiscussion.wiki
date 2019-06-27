@@ -1,4 +1,6 @@
-Notes for upcoming TIG; will become draft minutes...
+During the meeting the minutes will be edited collaboratively in Google Docs with the final result to be put back here at the end.
+
+Google Docs link: https://docs.google.com/document/d/1rT5jwaZ7HUDTGx4jAuSSxlB8IxJRKmPlWhlRedWpLJc
 
 # Invitees
 
