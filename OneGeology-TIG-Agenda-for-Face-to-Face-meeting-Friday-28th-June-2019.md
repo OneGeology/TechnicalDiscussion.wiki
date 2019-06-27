@@ -16,7 +16,7 @@
     * how often should we meet (online/F2F) e.g. have regular meetings to do issues review
     * collaborative cookbooks / translations
     * collaborative code i.e. portal / plugins
-    * which licence(s)
+    * which licence(s) ~ https://creativecommons.org/share-your-work/
       
 1. Portal review / discussion
     1. Planned developments
