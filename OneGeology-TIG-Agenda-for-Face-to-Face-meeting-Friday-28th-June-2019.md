@@ -45,6 +45,7 @@
     * Filtered OneGeology layers (CSW)
     * GeoNetwork maps tab?
     * SEO (JSON-LD and Open Graph)
+      * For example https://github.com/geonetwork/core-geonetwork/issues/3820
         
 1. Service Monitoring
     * reporting (for example how can we use it to monitor 95% up time for accreditation)
