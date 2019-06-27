@@ -43,7 +43,7 @@
     
 1. Metadata
     * Filtered OneGeology layers (CSW)
-    * CSW maps?
+    * GeoNetwork maps tab?
     * SEO (JSON-LD and Open Graph)
         
 1. Service Monitoring
