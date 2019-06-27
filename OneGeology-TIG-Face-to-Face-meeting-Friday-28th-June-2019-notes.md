@@ -33,3 +33,4 @@ All listed technical contacts for OneGeology
 * Hiran Silva Dias (HD) CPRM
 
 
+[OneGeology Governance Model](http://onegeology.org/images/organisation/OneGeology-Maturing-Draft-Governance-Model.jpg)
