@@ -2,6 +2,8 @@ During the meeting the minutes will be edited collaboratively in Google Docs wit
 
 Google Docs link: https://docs.google.com/document/d/1rT5jwaZ7HUDTGx4jAuSSxlB8IxJRKmPlWhlRedWpLJc
 
+Shareable link https://docs.google.com/document/d/1rT5jwaZ7HUDTGx4jAuSSxlB8IxJRKmPlWhlRedWpLJc/edit?usp=sharing
+
 # Invitees
 
 All listed technical contacts for OneGeology
