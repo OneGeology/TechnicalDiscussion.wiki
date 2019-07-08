@@ -297,24 +297,24 @@ None.
 
 Where appropriate these have been made into Forge issues for tracking progress.
 
-- BRGM: Contact OGC and OpenLayers developers about adding WMC support. Carried over from Vancouver TIG. Forge issue 23806
-- NM: Investigate having link to separate window for custom GetFeatureInfo responses. Forge issue 23871
-- NM: BRGM to add the minerals portrayal tools for ERML-Lite services. Carried over from Vancouver TIG. Forge issue 23808
-- NM: Look into making the Portal created custom SLDs available to users so they can use it as a simple SLD editing tool. Forge issue 23809.
-- TIG chair: Put out a call to 1G technical contacts (and wider?) for input on standards relevant to “Digital Twins”. Could create a GitHub issue as a forum for discussion. Forge issue #23818
-- TIG chair: Set a date for the first in a series of quarterly virtual TIG meetings, email details to 1G participants and set up GoToMeeting (or alternative). Forge issue 23819
-- MS: Put cookbook documentation source in GitHub repository and make it build GitHub pages. (Temporary licence statement?) 23820
-- TIG chair: Propose to operations group that we use Creative Commons licence specified above for OneGeology documentation. Forge issue #23821
-- NM: Check the current licences of software used by Portal code and agree with BRGM an open source licence to propose to OneGeology operations group for use when Portal code is made available. Forge issue #23822
-- NM: Make default transparency of layers when they are first added 50% (or close). Forge issue #23823
-- NM: Experiment with making OpenStreetMap the default background for the small overview map to make it easier to understand where you are. Also check whether there are better OpenStreetMap symbolisation options which make City names, roads etc. clearer. Forge issue 23872
-- NM: Consider a better icon for the overview map pop-up. Forge issue 23873
-- NM: Experiment with making overview map automatically pop up when you are zoomed close. (You know where you are when zoomed out to country levels.) Forge issue 23874
-- NM: Circulate the currently configured list of which layers are displayed at which zoom levels (and locations?) to meeting attendees who will then draw up a policy which describes how these should be selected. Forge issue 23875
-- NM: change portal to ignore the parent geographic areas for services and maintain hierarchy in Portal itself. Forge issue 23877
-- MS: change cookbook guidance to drop parent geographic area keywords from OneGeology profile. Forge issue 23878
-- JP: see if there are any definitive lists of sea regions that could be used in the geographic hierarchy listing in the Portal. Forge issue 23879
-- NM: don’t display GeoNetwork Maps tab unless we get its functionality working. Forge issue 23880
-- NM: make an accessible report of amount of downtime for each service. Forge issue 23881
+- BRGM: Contact OGC and OpenLayers developers about adding WMC support. Carried over from Vancouver TIG. Forge issue [23806](https://forge.brgm.fr/issues/23806).
+- NM: Investigate having link to separate window for custom GetFeatureInfo responses. Forge issue [23871](https://forge.brgm.fr/issues/23871).
+- NM: BRGM to add the minerals portrayal tools for ERML-Lite services. Carried over from Vancouver TIG. Forge issue [23808](https://forge.brgm.fr/issues/23808).
+- NM: Look into making the Portal created custom SLDs available to users so they can use it as a simple SLD editing tool. Forge issue [23809](https://forge.brgm.fr/issues/23809).
+- TIG chair: Put out a call to 1G technical contacts (and wider?) for input on standards relevant to “Digital Twins”. Could create a GitHub issue as a forum for discussion. Forge issue [23818](https://forge.brgm.fr/issues/23818).
+- TIG chair: Set a date for the first in a series of quarterly virtual TIG meetings, email details to 1G participants and set up GoToMeeting (or alternative). Forge issue [23819](https://forge.brgm.fr/issues/23819).
+- MS: Put cookbook documentation source in GitHub repository and make it build GitHub pages. (Temporary licence statement?) [23820](https://forge.brgm.fr/issues/23820).
+- TIG chair: Propose to operations group that we use Creative Commons licence specified above for OneGeology documentation. Forge issue [23821](https://forge.brgm.fr/issues/23821).
+- NM: Check the current licences of software used by Portal code and agree with BRGM an open source licence to propose to OneGeology operations group for use when Portal code is made available. Forge issue [23822](https://forge.brgm.fr/issues/23822).
+- NM: Make default transparency of layers when they are first added 50% (or close). Forge issue [23823](https://forge.brgm.fr/issues/23823).
+- NM: Experiment with making OpenStreetMap the default background for the small overview map to make it easier to understand where you are. Also check whether there are better OpenStreetMap symbolisation options which make City names, roads etc. clearer. Forge issue [23872](https://forge.brgm.fr/issues/23872).
+- NM: Consider a better icon for the overview map pop-up. Forge issue [23873](https://forge.brgm.fr/issues/23873).
+- NM: Experiment with making overview map automatically pop up when you are zoomed close. (You know where you are when zoomed out to country levels.) Forge issue [23874](https://forge.brgm.fr/issues/23874).
+- NM: Circulate the currently configured list of which layers are displayed at which zoom levels (and locations?) to meeting attendees who will then draw up a policy which describes how these should be selected. Forge issue [23875](https://forge.brgm.fr/issues/23875).
+- NM: change portal to ignore the parent geographic areas for services and maintain hierarchy in Portal itself. Forge issue [23877](https://forge.brgm.fr/issues/23877).
+- MS: change cookbook guidance to drop parent geographic area keywords from OneGeology profile. Forge issue [23878](https://forge.brgm.fr/issues/23878).
+- JP: see if there are any definitive lists of sea regions that could be used in the geographic hierarchy listing in the Portal. Forge issue [23879](https://forge.brgm.fr/issues/23879).
+- NM: don’t display GeoNetwork Maps tab unless we get its functionality working. Forge issue [23880](https://forge.brgm.fr/issues/23880).
+- NM: make an accessible report of amount of downtime for each service. Forge issue [23881](https://forge.brgm.fr/issues/23881).
 - NM: Ongoing action to compile reports of user feedback for review before every TIG meeting.
-- NM: Investigate switching portal to https and proxying non https OGC services. Forge issue 23882.
+- NM: Investigate switching portal to https and proxying non https OGC services. Forge issue [23882](https://forge.brgm.fr/issues/23882). 
