@@ -21,8 +21,6 @@ All listed technical contacts for OneGeology
 ## Remote
 
 * Gabriel Asato (GA)
-* Jouni Vuollo (JV) Geological Survey of Finland
-* Pedro Patinha (PP) Unidade de Informação Geocientífica
 * Heryk Julien (HJ) Commission géologique du Canada
 * Hiran Silva Dias (HD) CPRM
 
