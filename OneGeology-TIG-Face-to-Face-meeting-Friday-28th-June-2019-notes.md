@@ -123,7 +123,9 @@ TIG members who want access to the BRGM Forge issue tracker should email onegeol
 
 Discussed what a digital twin is and potential use cases for geological work compared with manufacturing. The meeting participants do not have any particular knowledge in this area so will send out a call to other 1G participants for input to this. (Created Forge issue 23818)
 
-*** Lunch ***
+*** 
+Lunch 
+***
 
 (HJ joined meeting.)
 
@@ -131,17 +133,17 @@ Discussed what a digital twin is and potential use cases for geological work com
 
 In Vancouver TIG meeting we discussed getting more active involvement rather than a once a year meeting.
 
-## issues with using git(hub|lab)?
+## Issues with using git(hub|lab)?
 
 First action was to create OneGeology GitHub account (https://github.com/OneGeology), send an email about it and put some seed questions in the discussion forum at https://github.com/OneGeology/TechnicalDiscussion/issues . So far not much activity. Generally happy with GitHub as a platform. Activity might increase once Portal code put on?
 
-## how often should we meet (online/F2F)
+## How often should we meet (online/F2F)
 
 e.g. have regular meetings to do issues review
 
 Proposal: From now we will try to continue to have a face to face meeting about once a year. In addition we will try to have regular virtual meetings (3 or 4 times a year) which will cover reviewing the Forge issues and other technical matters. It may then be possible to shorten the face-to-face meeting to cover wider strategic issues and then get the TIG meetings included as part of other meetings such as OGC Technical Committee meetings.
 
-## collaborative cookbooks / translations
+## Collaborative cookbooks / translations
 
 We have changed the way we have created cookbooks over the length of the project. Not everyone is aware of them (need to raise awareness). They are very useful as beginners’ guides to setting up services and this is still an important role for organisations without sufficient knowledge. Some parts may have got out of date. Having downloadable printouts of cookbooks is still useful for some organisations. (Even if the services will have to be deployed on servers with good connections, their development might be done on machines with poor Internet connectivity.) We want to put documentation on GitHub so that technical participants can help contribute to the documentation but it can be built to produce standard web pages.
 
@@ -159,14 +161,14 @@ A different question is handling queries from non-English using people. Can othe
 
 Discussed adding the versions of the software used in cookbooks. This is very useful for users but hard for authors to keep track of especially when different parts of the cookbook are updated at different times. Would discussion forum be a suitable place to put comments about differences in behaviour between different versions? Didn’t reach a definite conclusion but this is an issue.
 
-## collaborative code i.e. portal / plugins
+## Collaborative code i.e. portal / plugins
 
 Portal code can be put on GitHub as soon as a licence is agreed. BRGM would approve any pull requests for versions to be deployed.
 
 Is there other useful code that could be contributed? E.g. Schematrons to validate services, Dockerfiles, …
 External projects we might want to contribute to? Owslib, GeoServer, ...
 
-### which licence(s)
+### Which licence(s)
 
 ####  https://creativecommons.org/share-your-work/
 
@@ -238,7 +240,7 @@ Maybe it would be an idea to have a registration system where people put their W
 
 # 7. Web site review / discussion
 
-## How can we improve documentation
+## How can we improve documentation?
 
 Please could people review the www.onegeology.org website and provide feedback on whether you can find what you want there and use it easily.
 
@@ -248,7 +250,7 @@ Please could people review the www.onegeology.org website and provide feedback o
 
 We ask people to put OneGeology keyword in layer so that Portal knows which ones to harvest. Some people have services with non-OneGeology layers in their services. This isn’t actually used to filter which layers are stored in 1G catalog; non-1G layers are just manually deleted after harvest. Maybe the OneGeology keyword still serves some use for discoverability though? No definitive conclusion so won’t change anything for the moment.
 
-## GeoNetwork maps tab?
+## GeoNetwork maps tab
 
 ACTION NM: don’t display GeoNetwork Maps tab unless we get its functionality working. Created Forge issue 23880.
 
@@ -258,13 +260,13 @@ For example, https://github.com/geonetwork/core-geonetwork/issues/3820. We have 
 
 # 9. Service Monitoring
 
-## reporting (for example how can we use it to monitor 95% up time for accreditation)
+## Reporting (for example how can we use it to monitor 95% up time for accreditation)
 
 BRGM now monitor which registered services are operational but haven’t decided what to do with this (e.g. whether to remove non-operational services from the Portal listing or put warnings about them in the listing.) Most important thing is for BGS to have access to this information so they can chase up poorly performing services manually. Then discussed whether Portal should display non-performing layers.
 
 ACTION NM: make an accessible report of amount of downtime for each service. Created Forge issue 23881.
 
-## maps (KML?) (can we replace the www.onegeology.org KML of active countries and regions)
+## Service status maps (KML?) (can we replace the www.onegeology.org KML of active countries and regions)
 
 The www.onegeology.org status map doesn’t work properly now. Propose to delete it. The above BRGM status report will replace it.
 
@@ -274,23 +276,24 @@ What do our users think? There is now a link on Portal for users to provide feed
 
 ACTION NM: compile ongoing reports before every TIG meeting for review.
 
-11. HTTPS?
+# 11. HTTPS?
 
-* Should we be recommending that services are https
-* Should the portal be https
-* What are the implications and issues
+* Should we be recommending that services are https?
+* Should the portal be https?
+* What are the implications and issues?
 
-Some organisations have policy that they can’t access non-HTTPS services. EGDI are going to only accept HTTPS services. NM said all services are being proxied so there shouldn’t be a problem with Portal serving HTTP end services over HTTPS.
+Some organisations have a policy that they can’t access non-HTTPS services. EGDI are going to accept only HTTPS services. NM said all services are being proxied so there shouldn’t be a problem with the Portal serving HTTP services over HTTPS.
 
 ACTION NM: Investigate switching portal to https and proxying non https OGC services. Created Forge issue 23882.
 
 # 12. OpenAPI/WFS3/MVT/WMTS support
 
-* does anybody want these?
+Does anybody want these?
 
 We’ve had some requests for these. Discussed what priority should be. Concluded we will probably leave this for any interested contributors to code once Portal code goes on GitHub. Keep a watching brief. HD noted that Brazil are planning to implement HTTPS and WMTS services.
 
 # 13. AOB
+
 None.
 
 # Actions Summary
