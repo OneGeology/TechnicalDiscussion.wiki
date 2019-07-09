@@ -20,9 +20,9 @@ All listed technical contacts for OneGeology
 
 ## Remote
 
-* Gabriel Asato (GA)
-* Heryk Julien (HJ) Commission géologique du Canada
-* Hiran Silva Dias (HD) CPRM
+* Gabriel Asato (GA) - Part attendance
+* Héryk Julien (HJ) Commission géologique du Canada - Part attendance
+* Hiran Silva Dias (HD) CPRM - Part attendance
 
 # Introduction
 
@@ -120,12 +120,6 @@ TIG members who want access to the BRGM Forge issue tracker should email onegeol
 (and other actions from http://www.onegeology.org/docs/meetings/OSSC_MeetingMinutes_March_2019.pdf).
 
 Discussed what a digital twin is and potential use cases for geological work compared with manufacturing. The meeting participants do not have any particular knowledge in this area so will send out a call to other 1G participants for input to this. (Created Forge issue 23818)
-
-*** 
-Lunch 
-***
-
-(HJ joined meeting.)
 
 # 5. Improving involvement (open source platforms)
 
@@ -296,7 +290,7 @@ None.
 
 # Actions Summary
 
-Where appropriate these have been made into Forge issues for tracking progress.
+Where appropriate these have been made into Forge issues for tracking progress. (TIG members who want access to the BRGM Forge issue tracker should email onegeologyportal@brgm.fr to obtain an account.)
 
 - BRGM: Contact OGC and OpenLayers developers about adding WMC support. Carried over from Vancouver TIG. Forge issue [23806](https://forge.brgm.fr/issues/23806).
 - NM: Investigate having link to separate window for custom GetFeatureInfo responses. Forge issue [23871](https://forge.brgm.fr/issues/23871).
