@@ -93,7 +93,7 @@ RESULT: GitHub OK but haven’t made conclusion about licensing. (Licensing is o
 
 # 3. Forge Issues
 
-Forge is an Issue tracker run by BRGM. Access is currently limited.
+Forge is an Issue tracker run by BRGM. Access is currently restricted.
 
 The meeting went through a number of open issues. Comments were added to issues themselves.
 
@@ -149,7 +149,7 @@ Proposal: The current “How to Use” and “Providing Services” cookbook sou
 
 Translations: Non-native English speakers didn’t think that translations were a high priority and can also cause more problems when software and standards are using English. We have had some cookbooks translated to Spanish in the past but now much older versions of the software.
 
-A different question is handling queries from non-English using people. Can other 1G participants help answer or translate questions from non-English users. (Any ACTION?)
+A different question is handling queries from non-English using people. Can other 1G participants help answer or translate questions from non-English users? (Any ACTION?)
 
 Discussed adding the versions of the software used in cookbooks. This is very useful for users but hard for authors to keep track of especially when different parts of the cookbook are updated at different times. Would discussion forum be a suitable place to put comments about differences in behaviour between different versions? Didn’t reach a definite conclusion but this is an issue.
 
@@ -228,7 +228,7 @@ Could use the vocabulary attribute on Keyword elements to flag ones with special
 
 Is the current profile a burden for service providers? We often find we have to go round several times when registering services to get providers to correct their metadata. FT thought the naming conventions etc. were helpful in organising their services, not a burden.
 
-Maybe it would be an idea to have a registration system where people put their WMS (or whatever) URLs and the form asks for some of the metadata instead of it having to be put in GetCapabilities? Discussed pros and cons of this approach. Perhaps some keywords like serviceprovider@ are less useful as metadata in service but could be on form to reduce burden a bit? A tool to create configurations from a form input would be very useful but significant effort to develop. QGIS Server might have some useful tools for this; investigate? There is also a QGIS plugin done by a French ministry, QSphere, that enables creation of metadata. MapServer can create ISO metadata XML from its configuration file.    No specific action but discussion was helpful in thinking about ways forward.
+Maybe it would be an idea to have a registration system where people put their WMS (or whatever) URLs and the form asks for some of the metadata instead of it having to be put in GetCapabilities? Discussed pros and cons of this approach. Perhaps some keywords like serviceprovider@ are less useful as metadata in service but could be on form to reduce burden a bit? A tool to create configurations from a form input would be very useful but significant effort to develop. QGIS Server might have some useful tools for this; investigate? There is also a QGIS plugin done by a French ministry, QSphere that enables creation of metadata. MapServer can create ISO metadata XML from its configuration file.    No specific action but discussion was helpful in thinking about ways forward.
 
 # 7. Web site review / discussion
 
