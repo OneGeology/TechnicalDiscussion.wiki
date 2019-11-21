@@ -1,3 +1,9 @@
+##  Background
+
+Before a service can be registered in the portal, it is checked that it conforms to a set of metadata and other conventions (referred to as the OneGeology profile).  The following is a checklist to for the validation process.
+
+## Validation
+
 Using WMS endpoint (URL up to and including endpoint)
 
 VALIDATION: Does the WMS show any layers / information when imported as an external service in the portal?
