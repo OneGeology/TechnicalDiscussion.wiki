@@ -26,9 +26,14 @@ Do the OneGeology layers have a GetFeatureInfo response?
 
 Does it give useful information, does it show GeoSciML, or ERML attribution (using HTTP-URIs vs URNs)
 
-### EXTRA (layers)
+### VALIDATION (layers)
 
 Do the OneGeology layers have a legend (is it meaningful?)
+
+> We require you to have some sort of legend to accompany your map data. If you are using the latest
+version of MapServer server, this will be created for you automatically using the inbuilt SLD capability.
+If your WMS server is not SLD capable, or if you have a complex legend, you may add the LegendURL
+manually in your GetCapabilities response document. 
 
 ## Profile checks
 
@@ -41,6 +46,9 @@ Looking at the default GetCapabilities response [endpoint]service=WMS&request=Ge
 Do the OneGeology layers have the REQUIRED cataloguing keywords?
 
 OneGeology
+
+> The Keyword "OneGeology" must be present to be able to search for services and layers with this
+keyword. 
 
 _Geographic keywords (as appropriate)_
 
@@ -91,6 +99,9 @@ Do the OneGeology layers have appropriate TITLES?
 
 Do the OneGeology layers have appropriate ABSTRACTS?
 
+> You must provide a description of your layer data. You may wish to include other metadata, such as
+information about your organization and other data you make available. You may also wish to include a
+statement on access constraints.
 
 ### VALIDATION (service)
 
