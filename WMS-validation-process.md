@@ -1,0 +1,36 @@
+Using WMS endpoint (URL up to and including endpoint)
+
+VALIDATION: Does the WMS show any layers / information when imported as an external service in the portal?
+
+YES (service is public, has valid GetCapabilities and using correct ports)
+
+VALIDATION: Do the OneGeology layers load?
+
+YES (layers are public, no data issues, EPSG:4326 supported)
+
+EXTRA: Do the OneGeology layers have a GetFeatureInfo response?
+
+Does it give useful information, does it show GeoSciML, or ERML attribution (using HTTP-URIs vs URNs)
+
+EXTRA: Do the OneGeology layers have a legend (is it meaningful?)
+
+Looking at the GetCapabilities response [endpoint]service=WMS&request=GetCapabilities&
+
+(Browser / oXygen)
+
+VALIDATION: Do the OneGeology layers have the REQUIRED cataloguing keywords?
+
+OneGeology
+Geographic (as appropriate)
+service provider
+data provider
+
+EXTRA: Do the OneGeology layers have the DESIRED cataloguing keywords?
+topic
+date
+thematic
+portrayal (as appropriate)
+
+VALIDATION: Do the OneGeology layers have appropriate TITLES?
+
+VALIDATION: Do the OneGeology layers have appropriate ABSTRACTS?
