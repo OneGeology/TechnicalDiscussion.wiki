@@ -8,9 +8,9 @@ Example: http://ogc2.bgs.ac.uk/cgi-bin/UGA_ARGI/ows?service=WMS&request=GetCapab
 
 Example: http://ogc2.bgs.ac.uk/cgi-bin/UGA_ARGI/ows?
 
-**[ERML](#ERML)** ~ 
+**[ERML](#ERML)** ~ EarthResource Markup Language
 
-**[GeoSciML](GeoSciML)** ~ 
+**[GeoSciML](GeoSciML)** ~ GeoScience Markup Language
 
 **[OGC](#OGC)** ~ Open Geospatial Consortium
 
