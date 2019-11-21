@@ -1,6 +1,6 @@
 #  Background
 
-Before a service can be registered in the portal, it is checked that it conforms to a set of metadata and other conventions (referred to as the OneGeology profile).  The following is a checklist for the validation process. 
+Before a service can be registered in the portal, it is checked that it conforms to a set of metadata and other conventions (referred to as the OneGeology profile).  The following is a checklist for the validation process.  A public working service whose service metadata and OneGeology layers metadata pass all the VALIDATION checks below will be registerable in the portal.
 
 # Validation
 
