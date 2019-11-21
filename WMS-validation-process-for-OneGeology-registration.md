@@ -4,7 +4,7 @@ Before a service can be registered in the portal, it is checked that it conforms
 
 ## Validation
 
-Using WMS endpoint (URL up to and including endpoint)
+Using [WMS](https://github.com/OneGeology/TechnicalDiscussion/wiki/Glossary#WMS) [endpoint](https://github.com/OneGeology/TechnicalDiscussion/wiki/Glossary#endpoint)
 
 VALIDATION: Does the WMS show any layers / information when imported as an external service in the portal?
 
