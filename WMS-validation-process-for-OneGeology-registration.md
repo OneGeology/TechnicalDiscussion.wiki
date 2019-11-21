@@ -1,42 +1,118 @@
-##  Background
+#  Background
 
 Before a service can be registered in the portal, it is checked that it conforms to a set of metadata and other conventions (referred to as the OneGeology profile).  The following is a checklist for the validation process.
 
-## Validation
+# Validation
+
+## OneGeology Portal tests
 
 Using the [WMS](https://github.com/OneGeology/TechnicalDiscussion/wiki/Glossary#WMS) [endpoint](https://github.com/OneGeology/TechnicalDiscussion/wiki/Glossary#endpoint) as the URL.
 
-VALIDATION: Does the WMS show any layers / information when imported as an external service in the [portal](http://portal.onegeology.org/OnegeologyGlobal/)?
+### VALIDATION (service)
+
+Does the WMS show any layers / information when imported as an external service in the [portal](http://portal.onegeology.org/OnegeologyGlobal/)?
 
 YES (service is public, has valid GetCapabilities and using correct ports)
 
-VALIDATION: Do the OneGeology layers load?
+### VALIDATION (layers)
+
+Do the OneGeology layers load?
 
 YES (layers are public, no data issues, EPSG:4326 supported)
 
-EXTRA: Do the OneGeology layers have a GetFeatureInfo response?
+### EXTRA (layers)
+
+Do the OneGeology layers have a GetFeatureInfo response?
 
 Does it give useful information, does it show GeoSciML, or ERML attribution (using HTTP-URIs vs URNs)
 
-EXTRA: Do the OneGeology layers have a legend (is it meaningful?)
+### EXTRA (layers)
 
-Looking at the GetCapabilities response [endpoint]service=WMS&request=GetCapabilities&
+Do the OneGeology layers have a legend (is it meaningful?)
 
-(Browser / oXygen)
+## Profile checks
 
-VALIDATION: Do the OneGeology layers have the REQUIRED cataloguing keywords?
+Some of these checks can be done in the portal too
+
+Looking at the default GetCapabilities response [endpoint]service=WMS&request=GetCapabilities& using a browser or specialist software tool like oXygen
+
+### VALIDATION (layers)
+
+Do the OneGeology layers have the REQUIRED cataloguing keywords?
 
 OneGeology
-Geographic (as appropriate)
-service provider
-data provider
 
-EXTRA: Do the OneGeology layers have the DESIRED cataloguing keywords?
-topic
-date
-thematic
-portrayal (as appropriate)
+_Geographic keywords (as appropriate)_
 
-VALIDATION: Do the OneGeology layers have appropriate TITLES?
+> Continent:                          continent@value       Required
 
-VALIDATION: Do the OneGeology layers have appropriate ABSTRACTS?
+> Subcontinent:                       subcontinent@value    Conditional
+
+> Geographic area (usually country):  geographicarea@value  Required
+
+> State(Region or province):          subarea@value         Conditional
+
+The values for Continent, Subcontinent and Country must be taken from the United Nations (UN) list: http://unstats.un.org/unsd/methods/m49/m49regin.htm 
+
+_Provider keywords_
+> Service provider:                   serviceprovider@value Required
+
+> Data provider:                      dataprovider@value    Required
+
+### EXTRA (layers)
+
+Do the OneGeology layers have the DESIRED cataloguing keywords?
+
+> Layer (Data set) date:              DS_DATE@value
+
+> Layer (Data set) topic category:    DS_TOPIC@value        (one or more as appropriate)
+
+The topic category is taken from the ISO 19119 topic category listing. A good reference to the categories and what they represent is found at: https://gcmd.nasa.gov/add/difguide/iso_topics.html.
+
+_Thematic keywords_
+
+thematic@value
+
+One or more from http://www.onegeology.org/wmsCookbook/appendixI.html using exact spelling (correct case).
+
+_Portrayal keywords (as appropriate)_
+
+For those GeoSciML-Lite and ERML-Lite WMS that support SLD resymbolization
+
+Geosciml_portrayal_age_or_litho_queryable...
+
+### VALIDATION (layers)
+
+Do the OneGeology layers have appropriate TITLES?
+
+> The titles should contain the following components which are explained in more detail below: [Geographical extent] of the data in the layer, then [Data owner organization] (not service provider), then [Language code] (if more than one language being provided), then [Scale], then [Theme].
+
+### VALIDATION (layers)
+
+Do the OneGeology layers have appropriate ABSTRACTS?
+
+
+### VALIDATION (service)
+
+Does the OneGeology service have an appropriate ABSTRACT?
+
+> Information about the service and general information about the map data served in the layers. You may also use this to field to describe the data owner organization, and its goals within OneGeology etc. You can also include in this section information about the scale layering of your service, and any other information that is not automatically extracted / viewable by the OneGeology Portal (or indeed any other client software). 
+
+### VALIDATION (service)
+
+Does the OneGeology service have an appropriate ACCESS CONSTRAINTS information?
+
+> Information about who is allowed to use the data served by the WMS, and for what purpose they can use it for. Remember your WMS is available to any application that is able to access the Internet, not just through the OneGeology Portal.
+For clarity to any potential users, it is recommended (within the OGC specifications) that you explicitly state when there are no access constraints on the using the service using the word "none".
+
+> Note too that there is no "AccessConstraints" metadata applicable at the layer level. If you need to define different access constraints for different layers in your service you will need to define these differences in the service level metadata.
+
+### EXTRA (service)
+
+Does the service metadata have the MD keywords?
+
+Example:
+
+MD_DATE@2019-06-15
+
+MD_LANG@ENG
