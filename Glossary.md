@@ -8,6 +8,10 @@ Example: http://ogc2.bgs.ac.uk/cgi-bin/UGA_ARGI/ows?service=WMS&request=GetCapab
 
 Example: http://ogc2.bgs.ac.uk/cgi-bin/UGA_ARGI/ows?
 
+**[ERML](#ERML)** ~ 
+
+**[GeoSciML](GeoSciML)** ~ 
+
 **[OGC](#OGC)** ~ Open Geospatial Consortium
 
 **[OWS](#OWS)** ~ Shorthand for OGC web service(s), like WMS, WFS, WCS
@@ -17,3 +21,5 @@ Example: http://ogc2.bgs.ac.uk/cgi-bin/UGA_ARGI/ows?
 **[WFS](#WFS)** ~ Web Feature Service
 
 **[WMS](#WMS)** ~ Web Map Service
+
+**[URL](#URL)** ~ Uniform Resource Locator
