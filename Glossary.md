@@ -12,6 +12,8 @@ Example: http://ogc2.bgs.ac.uk/cgi-bin/UGA_ARGI/ows?
 
 **[GeoSciML](GeoSciML)** ~ GeoScience Markup Language
 
+**OneGeology layer** ~ layer (feature type or coverage) of a service that is intended to be registered and available in the OneGeology portal.  A service may have many layers of data, but not all layers need be applicable for OneGeology.
+
 **[OGC](#OGC)** ~ Open Geospatial Consortium
 
 **[OWS](#OWS)** ~ Shorthand for OGC web service(s), like WMS, WFS, WCS
