@@ -53,7 +53,7 @@ Eric B noted some pages about moving issues from Redmine to GitHub: https://blog
 -	21899	Demande	Commentaire	Normal	New portal (mapClient) not requesting new data
    - Maybe this is just tiled behaviour and Open Layers doesn't think it needs to get higher resolution tile until bigger zoom than QGIS
 -	22186	Demande	Résolu	Normal	Changing projection results in non-display of layers that should be visible
-   - Needs checking
+   - Needs checking. Checking during meeting; it seems only to show part of the data set. Eric B suspects it is to do with going from +179 to -179 longitudes. Eric B thinks his colleague in NRCAN solved by having the dataset stored in a polar projection natively and a separate stored dataset in lon-lat. These could be put in a group layer with different rules for which displayed.
 -	22188	Demande	Nouveau	Normal	Add ability to upload KML,shapefile, or GeoPackage 
 -	22199	Demande	Commentaire	Normal	Control buttons have moved in staging portal
 -	22200	Demande	Nouveau	Normal	WCS won't show in Cesium view
