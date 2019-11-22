@@ -26,7 +26,7 @@ Online meeting held using GoToMeeting 22nd November 2019 from 10:00 UTC
 
 We will go through Forge issues but not everyone has password at the moment. Mentioned that we may move to using GitHub issues. 
  
-#	Tracker	Status	Priority	Subject
+# Forge issues
 -	13909	Demande	Commentaire	Bas	GeoSciML-Portrayal request to Brazil (GeoServer) is broken
    - Still testing
 -	13925	Demande	Commentaire	Normal	Search by keyword (where keyword is a phrase) doesn't work 
