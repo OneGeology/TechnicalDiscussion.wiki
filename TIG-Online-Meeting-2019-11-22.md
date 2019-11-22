@@ -57,10 +57,13 @@ Eric B noted some pages about moving issues from Redmine to GitHub: https://blog
 -	22188	Demande	Nouveau	Normal	Add ability to upload KML,shapefile, or GeoPackage 
    - Meeting agreed was a good idea. Shapefile still much more common than GeoPackage. Hiran suggested adding CSV as well.
 -	22199	Demande	Commentaire	Normal	Control buttons have moved in staging portal
-   - Asked meeting what they thought of the new layout. No major problems with it. Ollie Raymond pointed out that when you try to import a layer the "Add selected layers" (currently says "Import selected layers" but would be better to use the same as in other tab) button should be locked and not go right to bottom of list (in similar way to way it happens in other tab when a service has large number of layers. (E.g. try https://map.bgs.ac.uk/arcgis/services/AGA/BGS_Groundwater/MapServer/WmsServer?)
+   - Asked meeting what they thought of the new layout. No major problems with it. Ollie Raymond pointed out that when you try to import a layer the "Add selected layers" (currently says "Import selected layers" but would be better to use the same as in other tab) button should be locked and not go right to bottom of list (in similar way to way it happens in other tab when a service has large number of layers. (E.g. try https://map.bgs.ac.uk/arcgis/services/AGA/BGS_Groundwater/MapServer/WmsServer?) Ollie said they have a general rule that buttons for importing/adding etc. should never scroll.
 -	22200	Demande	Nouveau	Normal	WCS won't show in Cesium view
+   - Probably a Caesium issue because it uses CRS:84 which WCS server doesn't support? During discussion it became apparent that the globe view icon doesn't have a tool tip and not everyone had notice that the portal had that capability. ACTION. Discussed which view should be default and decided globe view should not be default.
 -	22211	Demande	Nouveau	Normal	Cesium should support EPSG:3857
+   - Think the software does support this so it should be a portal issue.
 -	22212	Demande	Nouveau	Normal	Thematic analysis tools to support ERML queries
+   - Leads to specification of a new set of service keywords!
 -	22214	Demande	Commentaire	Normal	Globe/Cesium view
 -	22215	Demande	Nouveau	Normal	Basemaps
 -	22216	Demande	Commentaire	Normal	Metadata inconsistancy 
