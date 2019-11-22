@@ -65,7 +65,9 @@ Eric B noted some pages about moving issues from Redmine to GitHub: https://blog
 -	22212	Demande	Nouveau	Normal	Thematic analysis tools to support ERML queries
    - Leads to specification of a new set of service keywords! Work in progress on test version of portal http://onegeology.brgm-rec.fr/mapClient/ still buggy. Does SPARQL requests to Auscope vocabulary service. Should be aware that this vocab service may go out of service ACTION: Ollie will check whether there is a preferred service that portal should use.
 -	22214	Demande	Commentaire	Normal	Globe/Cesium view
+   - As discussed previously meeting disagrees with this proposal.
 -	22215	Demande	Nouveau	Normal	Basemaps
+   - Any comments on basemaps? Suggested "OneGeology" base map is relabelled to something more descriptive such as "Satellite with labels"
 -	22216	Demande	Commentaire	Normal	Metadata inconsistancy 
 -	22217	Demande	Résolu	Normal	Metadata link
 -	22226	Demande	Commentaire	Normal	Popup window is not on top of all other objects (staging)
