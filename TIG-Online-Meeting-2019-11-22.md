@@ -92,7 +92,9 @@ Discussed next Face to Face meeting. Had been thinking about IGC but don't want 
 
 Asked whether it was worth having a TIG email list; probably not.
 
-OK to add many people from each organisation to participate in TIG. Just send details to ...
+OK to add many people from each organisation to participate in TIG. Just send details to onegeology email.
+
+Issues not covered during meeting:
 
 -	22524	Demande	Résolu	Normal	In LCC view no automatic datasets show in staging but 4 are advertised.
 -	22947	Demande	Résolu	Normal	Link from Service URL in metadata is malformed
