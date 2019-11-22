@@ -37,8 +37,10 @@ Eric B noted some pages about moving issues from Redmine to GitHub: https://blog
 -	14324	Demande	Commentaire	Haut	SLD request to a MapServer service is broken
 -	16387	Demande	Nouveau	Normal	Add stats on "which url/WMS/layer" is loaded by whom
 -	18382	Demande	Commentaire	Normal	Update Portal to query GeoSciML v4.1 services
+   - Portal supposed to have been upgraded to deal with v4.0 and v4.1 depending on keyword service provider inserts but not successfully tested yet.
 -	20632	Demande	Commentaire	Immédiat	Can't load any layers in the portal following upgrade to new GeoNetwork...
 -	20639	Demande	Commentaire	Bas	Trying to load a map (service/layer) from the catalogue always fails
+   - This is trying to add to the GeoNetwork map (GeoNetwork functionality) and doesn't work but it is confusing for users anyway who might expect this to add the map to the OneGeology portal display
 -	20877	Demande	Résolu	Bas	OneGeology portal is sending non-valid GetCapabilities requests
 -	21255	Demande	Commentaire	Normal	GetFeatureInfo response with JavaScript content does not display
 -	21469	Demande	Commentaire	Normal	External service with Geosciml_lite_age_or_litho_queryable_2 keyword doesn't show thematic analysis tool
