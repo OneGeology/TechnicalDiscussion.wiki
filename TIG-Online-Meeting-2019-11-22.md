@@ -23,3 +23,64 @@ Online meeting held using GoToMeeting 22nd November 2019 from 10:00 UTC
 - Nicolas Mauroy (BRGM)
 
 # Discussion
+
+We will go through Forge issues but not everyone has password at the moment. Mentioned that we may move to using GitHub issues. 
+ 
+#	Tracker	Status	Priority	Subject
+-	13909	Demande	Commentaire	Bas	GeoSciML-Portrayal request to Brazil (GeoServer) is broken
+   - Still testing
+-	13925	Demande	Commentaire	Normal	Search by keyword (where keyword is a phrase) doesn't work 
+-	14040	Demande	Commentaire	Normal	Double check that the INSPIRE variant of the age and lithology generated SLD request match the final agreed HTTP-URI's
+   - Couldn't test successfully, still needs investigation
+-	14324	Demande	Commentaire	Haut	SLD request to a MapServer service is broken
+-	16387	Demande	Nouveau	Normal	Add stats on "which url/WMS/layer" is loaded by whom
+-	18382	Demande	Commentaire	Normal	Update Portal to query GeoSciML v4.1 services
+-	20632	Demande	Commentaire	Immédiat	Can't load any layers in the portal following upgrade to new GeoNetwork...
+-	20639	Demande	Commentaire	Bas	Trying to load a map (service/layer) from the catalogue always fails
+-	20877	Demande	Résolu	Bas	OneGeology portal is sending non-valid GetCapabilities requests
+-	21255	Demande	Commentaire	Normal	GetFeatureInfo response with JavaScript content does not display
+-	21469	Demande	Commentaire	Normal	External service with Geosciml_lite_age_or_litho_queryable_2 keyword doesn't show thematic analysis tool
+-	21852	Demande	Résolu	Normal	New Portal Dec 2018: Layer Analysis Reset button doesn't work
+-	21899	Demande	Commentaire	Normal	New portal (mapClient) not requesting new data
+-	22186	Demande	Résolu	Normal	Changing projection results in non-display of layers that should be visible
+-	22188	Demande	Nouveau	Normal	Add ability to upload KML,shapefile, or GeoPackage 
+-	22199	Demande	Commentaire	Normal	Control buttons have moved in staging portal
+-	22200	Demande	Nouveau	Normal	WCS won't show in Cesium view
+-	22211	Demande	Nouveau	Normal	Cesium should support EPSG:3857
+-	22212	Demande	Nouveau	Normal	Thematic analysis tools to support ERML queries
+-	22214	Demande	Commentaire	Normal	Globe/Cesium view
+-	22215	Demande	Nouveau	Normal	Basemaps
+-	22216	Demande	Commentaire	Normal	Metadata inconsistancy 
+-	22217	Demande	Résolu	Normal	Metadata link
+-	22226	Demande	Commentaire	Normal	Popup window is not on top of all other objects (staging)
+-	22464	Demande	Commentaire	Normal	WCS coverages only showing EPSG:4326
+-	22502	Demande	Commentaire	Normal	Add a way to identify services that have a simple feature WFS
+-	22524	Demande	Résolu	Normal	In LCC view no automatic datasets show in staging but 4 are advertised.
+-	22947	Demande	Résolu	Normal	Link from Service URL in metadata is malformed
+-	22948	Demande	Résolu	Normal	CGMW Bedrock and Structural geology does not conform to the OneGeology profile
+-	23137	Demande	Résolu	Normal	Add a link to the legend
+-	23197	Demande	Nouveau	Haut	Filter by age (portrayal tool) is not working
+-	23806	Demande	Nouveau	Normal	Contact OGC and OpenLayers developers about adding WMC support
+-	23808	Demande	Nouveau	Normal	BRGM to add the minerals portrayal tools for ERML-Lite services
+-	23809	Demande	Nouveau	Normal	SLD to download
+-	23818	Demande	Nouveau	Normal	Call for input on "Digital Twin" relevant standards
+-	23819	Demande	Nouveau	Normal	Set up first TIG virtual meeting
+-	23820	Demande	Nouveau	Normal	Put cookbook in GitHub
+-	23821	Demande	Nouveau	Normal	Propose Creative Commons licence for OneGeology documentation.
+-	23822	Demande	Nouveau	Normal	Propose Open Source licence for Portal code
+-	23823	Demande	Résolu	Normal	Make newly added layers transparent by default.
+-	23871	Demande	Nouveau	Normal	Investigate link to separate window for GetFeatureInfo responses
+-	23872	Demande	Commentaire	Normal	Experiment with using OpenStreetMap as background for inset overview map
+-	23873	Demande	Nouveau	Normal	Consider a better icon for the overview map pop-up
+-	23874	Demande	Commentaire	Normal	Experiment with making overview map automatically pop up when zoomed in.
+-	23876	Demande	Nouveau	Normal	Draft policy for which layers should be automatically displayed.
+-	23877	Demande	Nouveau	Normal	Make portal maintain hierarchy of geographic areas, not using parent areas from services.
+-	23878	Demande	Nouveau	Normal	Drop requirement for parent geographic area keywords from OneGeology profile.
+-	23879	Demande	Nouveau	Normal	Find out whether any authoritative lists of sea regions exist.
+-	23880	Demande	Nouveau	Normal	Configure 1G GeoNetwork not to display "Maps" tab.
+-	23881	Demande	Nouveau	Normal	Make an accessible report of amount of downtime for each service
+-	23882	Demande	Commentaire	Normal	Investigate switching Portal to HTTPS
+-	24068	Demande	Nouveau	Normal	KML generated (incorrectly) includes Arctic and Antarctic backdrops
+-	24069	Demande	Nouveau	Normal	Export to KML OneGeology logo is missing
+-	24533	Demande	Nouveau	Bas	CSW response is invalid
+-	24554	Demande	Commentaire	Normal	Metadata Exchange Format (MEF) service is not available through the catalogue
