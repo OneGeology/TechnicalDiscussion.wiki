@@ -69,9 +69,12 @@ Eric B noted some pages about moving issues from Redmine to GitHub: https://blog
 -	22215	Demande	Nouveau	Normal	Basemaps
    - Any comments on basemaps? Suggested "OneGeology" base map is relabelled to something more descriptive such as "Satellite with labels"
 -	22216	Demande	Commentaire	Normal	Metadata inconsistancy 
+   - Portal only harvests metadata at registration. If service providers change their metadata it becomes inconsistent. Should we add requirement to cookbook to tell providers to tell us when making updates or should we have regular harvesting. The latter will also have to deal appropriately with temporary service outages etc.
 -	22217	Demande	Résolu	Normal	Metadata link
 -	22226	Demande	Commentaire	Normal	Popup window is not on top of all other objects (staging)
+   - Still a problem needing fixing.
 -	22464	Demande	Commentaire	Normal	WCS coverages only showing EPSG:4326
+   - 
 -	22502	Demande	Commentaire	Normal	Add a way to identify services that have a simple feature WFS
 -	22524	Demande	Résolu	Normal	In LCC view no automatic datasets show in staging but 4 are advertised.
 -	22947	Demande	Résolu	Normal	Link from Service URL in metadata is malformed
