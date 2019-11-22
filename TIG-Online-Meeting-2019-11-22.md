@@ -76,6 +76,7 @@ Eric B noted some pages about moving issues from Redmine to GitHub: https://blog
 -	22464	Demande	Commentaire	Normal	WCS coverages only showing EPSG:4326
    - 
 -	22502	Demande	Commentaire	Normal	Add a way to identify services that have a simple feature WFS
+   - Ollie commented that his previous suggestion about simple keywords like geosciml-lite or erml-lite would cover some cases. Australia came up with a convention. Action Ollie to find out what keyword was.
 -	22524	Demande	Résolu	Normal	In LCC view no automatic datasets show in staging but 4 are advertised.
 -	22947	Demande	Résolu	Normal	Link from Service URL in metadata is malformed
 -	22948	Demande	Résolu	Normal	CGMW Bedrock and Structural geology does not conform to the OneGeology profile
