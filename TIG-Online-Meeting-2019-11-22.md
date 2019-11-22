@@ -43,6 +43,7 @@ Eric B noted some pages about moving issues from Redmine to GitHub: https://blog
    - This is trying to add to the GeoNetwork map (GeoNetwork functionality) and doesn't work but it is confusing for users anyway who might expect this to add the map to the OneGeology portal display
 -	20877	Demande	Résolu	Bas	OneGeology portal is sending non-valid GetCapabilities requests
 -	21255	Demande	Commentaire	Normal	GetFeatureInfo response with JavaScript content does not display
+   - This is a problem for a number of different cases where services want to provide different functionality like graphs etc. IFRAME doesn't work, maybe having a different mime type for GetFeatureInfo response would help? Services are supposed to be general and can't be too constrained just for OneGeology Portal consumption.
 -	21469	Demande	Commentaire	Normal	External service with Geosciml_lite_age_or_litho_queryable_2 keyword doesn't show thematic analysis tool
 -	21852	Demande	Résolu	Normal	New Portal Dec 2018: Layer Analysis Reset button doesn't work
 -	21899	Demande	Commentaire	Normal	New portal (mapClient) not requesting new data
