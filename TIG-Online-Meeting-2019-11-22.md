@@ -9,13 +9,15 @@ Online meeting held using GoToMeeting 22nd November 2019 from 10:00 UTC
 - Grigory Brekhov (VSEGEI)
 - Jouni Voullo
 - Ollie Raymond
-- Mesfin Wubeshet Gebremichael
+- Mesfin Wubeshet Gebremichael (until 10:56)
 - Tomas Lindberg
 - Eric Boisvert
 - Evgeniy Kovalenko
 - Urszula Stepien
 - James Passmore
 - Marcus Sen
+- Krivic 
+- Marcin
 
 # Apologies
 
@@ -47,8 +49,11 @@ Eric B noted some pages about moving issues from Redmine to GitHub: https://blog
 -	21469	Demande	Commentaire	Normal	External service with Geosciml_lite_age_or_litho_queryable_2 keyword doesn't show thematic analysis tool
    - Slight inconsistency in the way different server software accept SLD requests. Need to read both WMS and SLD specs to understand exactly what is correct but, as things stand, we have to use different keywords to tell the portal which request to use. General discussion: this is burdening services with too specific OneGeology keyword requirements. Ollie Raymond suggested maybe just asking providers to specify what software and version. they are using in keywords which is a general attribute and the portal can decide how to handle different software. Also the SLD queryable etc. ones might be clearer just by saying it is a geosciml lite or erml lite service? [ACTION: reconsider use of keywords to make clearer and less of a burden on providers and less 1G specific configuration] Should we just say some functionality can't be consistently implemented with the current state of software standards support?
 -	21852	Demande	Résolu	Normal	New Portal Dec 2018: Layer Analysis Reset button doesn't work
+   - Tested during meeting; it does work but just takes a very long time.
 -	21899	Demande	Commentaire	Normal	New portal (mapClient) not requesting new data
+   - Maybe this is just tiled behaviour and Open Layers doesn't think it needs to get higher resolution tile until bigger zoom than QGIS
 -	22186	Demande	Résolu	Normal	Changing projection results in non-display of layers that should be visible
+   - Needs checking
 -	22188	Demande	Nouveau	Normal	Add ability to upload KML,shapefile, or GeoPackage 
 -	22199	Demande	Commentaire	Normal	Control buttons have moved in staging portal
 -	22200	Demande	Nouveau	Normal	WCS won't show in Cesium view
