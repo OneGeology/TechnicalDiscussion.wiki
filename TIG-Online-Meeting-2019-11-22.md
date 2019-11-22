@@ -45,7 +45,7 @@ Eric B noted some pages about moving issues from Redmine to GitHub: https://blog
    - This is trying to add to the GeoNetwork map (GeoNetwork functionality) and doesn't work but it is confusing for users anyway who might expect this to add the map to the OneGeology portal display
 -	20877	Demande	Résolu	Bas	OneGeology portal is sending non-valid GetCapabilities requests
 -	21255	Demande	Commentaire	Normal	GetFeatureInfo response with JavaScript content does not display
-   - This is a problem for a number of different cases where services want to provide different functionality like graphs etc. IFRAME doesn't work, maybe having a different mime type for GetFeatureInfo response would help? Services are supposed to be general and can't be too constrained just for OneGeology Portal consumption.
+   - This is a problem for a number of different cases where services want to provide different functionality like graphs etc. IFRAME doesn't work, maybe having a different mime type for GetFeatureInfo response would help? Services are supposed to be general and can't be too constrained just for OneGeology Portal consumption. (Eric B later pointed to http://gin.gw-info.net/service/gin/wms/mediator/gin_en?request=GetCapabilities&version=1.3.0&service=WMS as service with FGV mimetype.)
 -	21469	Demande	Commentaire	Normal	External service with Geosciml_lite_age_or_litho_queryable_2 keyword doesn't show thematic analysis tool
    - Slight inconsistency in the way different server software accept SLD requests. Need to read both WMS and SLD specs to understand exactly what is correct but, as things stand, we have to use different keywords to tell the portal which request to use. General discussion: this is burdening services with too specific OneGeology keyword requirements. Ollie Raymond suggested maybe just asking providers to specify what software and version. they are using in keywords which is a general attribute and the portal can decide how to handle different software. Also the SLD queryable etc. ones might be clearer just by saying it is a geosciml lite or erml lite service? ACTION: reconsider use of keywords to make clearer and less of a burden on providers and less 1G specific configuration Should we just say some functionality can't be consistently implemented with the current state of software standards support?
 -	21852	Demande	Résolu	Normal	New Portal Dec 2018: Layer Analysis Reset button doesn't work
@@ -82,8 +82,17 @@ Eric B noted some pages about moving issues from Redmine to GitHub: https://blog
 
 At this stage the meeting decided there was not sufficient time to go through the remaining issues so moved to more general discussion. Will look at migration to GitHub to make it more accessible to wider TIG. Then encourage other members to review the issues. Will want to come up with a labelling scheme for issues.
 
-Hiran mentioned their move to a new data centre next March/April.
+Hiran mentioned their move to a new data centre next March/April. May need some assistance with migration of services and also want to add a number of different kinds of data.
 
+Discussed whether the process of checking services against the OneGeology profile can be made more efficient.
+
+Discussed date of next "teletig". Around Feb, before IGC seems reasonable.
+
+Discussed next Face to Face meeting. Had been thinking about IGC but don't want to go there just for TIG. Action will have a poll of best venues. Alternatives might be RDA, an OGC TIC. No one attending PDAC next year (James may be.)
+
+Asked whether it was worth having a TIG email list; probably not.
+
+OK to add many people from each organisation to participate in TIG. Just send details to ...
 
 -	22524	Demande	Résolu	Normal	In LCC view no automatic datasets show in staging but 4 are advertised.
 -	22947	Demande	Résolu	Normal	Link from Service URL in metadata is malformed
