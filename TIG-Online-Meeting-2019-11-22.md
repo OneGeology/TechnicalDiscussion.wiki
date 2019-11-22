@@ -76,7 +76,15 @@ Eric B noted some pages about moving issues from Redmine to GitHub: https://blog
 -	22464	Demande	Commentaire	Normal	WCS coverages only showing EPSG:4326
    - 
 -	22502	Demande	Commentaire	Normal	Add a way to identify services that have a simple feature WFS
-   - Ollie commented that his previous suggestion about simple keywords like geosciml-lite or erml-lite would cover some cases. Australia came up with a convention. Action Ollie to find out what keyword was.
+   - Ollie commented that his previous suggestion about simple keywords like geosciml-lite or erml-lite would cover some cases. Australia came up with a convention. Action Ollie to find out what keyword was. Eric B pointed out that we had discussed this before https://www.seegrid.csiro.au/wiki/CGIModel/LiegeBrusselsF2F2006
+> "How do we relate a WMS to a WFS and how do we relate layers to feature types? Options (i) Feature list URL in capabilities response (not sufficient?) (ii) response to optional DescribeLayer WMS request (iii) Separate OGC Catalog (registry)"
+
+
+At this stage the meeting decided there was not sufficient time to go through the remaining issues so moved to more general discussion. Will look at migration to GitHub to make it more accessible to wider TIG. Then encourage other members to review the issues. Will want to come up with a labelling scheme for issues.
+
+Hiran mentioned their move to a new data centre next March/April.
+
+
 -	22524	Demande	Résolu	Normal	In LCC view no automatic datasets show in staging but 4 are advertised.
 -	22947	Demande	Résolu	Normal	Link from Service URL in metadata is malformed
 -	22948	Demande	Résolu	Normal	CGMW Bedrock and Structural geology does not conform to the OneGeology profile
