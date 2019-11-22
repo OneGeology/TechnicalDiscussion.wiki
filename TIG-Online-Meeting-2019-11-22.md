@@ -24,7 +24,9 @@ Online meeting held using GoToMeeting 22nd November 2019 from 10:00 UTC
 
 # Discussion
 
-We will go through Forge issues but not everyone has password at the moment. Mentioned that we may move to using GitHub issues. 
+We will go through Forge issues but not everyone has password at the moment. There was some discussion during the meeting of moving to GitHub issues. Those who expressed an opinion were in favour.
+
+Eric B noted some pages about moving issues from Redmine to GitHub: https://blogs.harvard.edu/rprasad/2014/07/10/moving-from-redmine-to-github-issues/, https://github.com/qgis/QGIS-Enhancement-Proposals/issues/141
  
 # Forge issues
 -	13909	Demande	Commentaire	Bas	GeoSciML-Portrayal request to Brazil (GeoServer) is broken
