@@ -149,13 +149,13 @@ MD_LANG@ENG
 + -- Layer ~ this is the root layer, it shares some of the same information as the service, and can generally be ignored
 + -- + -- Name
 + -- + -- Title
-+ -- + -- Layer ~ For the service to registerable, at least one of the layers needs to have a OneGeology keyword, the keywords makes it a OneGeology layer to be validated as below)  
++ -- + -- Layer ~ For the service to register-able, at least one of the layers needs to have a OneGeology keyword, the keywords makes it a OneGeology layer to be validated as below: 
 + -- + -- + Name ~ Recommendations but no requirements
 + -- + -- + Title ~ MUST match requirement
 + -- + -- + Abstract ~ Must be provide useful information about the layer (data)
 + -- + -- + KeywordList
 + -- + -- + -- Keyword ~ OneGeology
-+ -- + -- + -- Keyword ~ A set of Geographic keywords approproate to the location of the service (check the keywords match the extent for the layer and come from the UN listing
++ -- + -- + -- Keyword ~ A set of Geographic keywords appropriate to the location of the service (check the keywords match the extent for the layer and come from the UN listing
 + -- + -- + -- Keyword ~ Provider keywords
-+ -- + -- + -- Keyword ~ May have any other keyword
-+ -- + -- + -- Keyword ~ Ideally (a set of thematic keywords). If thematic@ keywords are used, check that the match the CaSe of the word in the keyword list.
++ -- + -- + -- Keyword ~ May have any other keywords
++ -- + -- + -- Keyword ~ Ideally a set of thematic keywords. If _thematic@_ keywords are used, check that they match the CaSe of the word in the keyword list.
