@@ -127,3 +127,35 @@ Example:
 MD_DATE@2019-06-15
 
 MD_LANG@ENG
+
+# Structure Guide
+
++ Service
++ -- Name
++ -- Title
++ -- Abstract ~ THERE MUST BE AN APPROPRIATE ABSTRACT
++ -- KeywordList
++ -- + -- Keyword ~ This block of keywords might include MD_ (metadata about the service) keywords
++ -- + -- Keyword ~ might include other keywords to describe the service (not the data served)
++ -- + -- Keyword ~ All keywords here are optional
++ -- + -- Keyword ...
++ -- ...
++ -- Fees
++ -- AccessConstraints ~ MUST have appropriate ACCESS CONSTRAINTS information. By reading this you should be in no doubt as to whether you can or can't use the service for your needs.
++ Capability
++ -- Request
++ -- Exception
++ -- ...
++ -- Layer ~ this is the root layer, it shares some of the same information as the service, and can generally be ignored
++ -- + -- Name
++ -- + -- Title
++ -- + -- Layer ~ For the service to registerable, at least one of the layers needs to have a OneGeology keyword, the keywords makes it a OneGeology layer to be validated as below)  
++ -- + -- + Name ~ Recommendations but no requirements
++ -- + -- + Title ~ MUST match requirement
++ -- + -- + Abstract ~ Must be provide useful information about the layer (data)
++ -- + -- + KeywordList
++ -- + -- + -- Keyword ~ OneGeology
++ -- + -- + -- Keyword ~ A set of Geographic keywords approproate to the location of the service (check the keywords match the extent for the layer and come from the UN listing
++ -- + -- + -- Keyword ~ Provider keywords
++ -- + -- + -- Keyword ~ May have any other keyword
++ -- + -- + -- Keyword ~ Ideally (a set of thematic keywords). If thematic@ keywords are used, check that the match the CaSe of the word in the keyword list.
