@@ -1,6 +1,6 @@
 #  Background
 
-Before a service can be registered in the portal, it is checked that it conforms to a set of metadata and other conventions (referred to as the OneGeology profile).  The following is a checklist for the validation process.  A public working service whose service metadata and OneGeology layers metadata pass all the VALIDATION checks below will be registerable in the portal.
+Before a service can be registered in the portal, it is checked that it conforms to a set of metadata and other conventions (referred to as the OneGeology profile).  The following is a check-list for the validation process.  A public working service whose service metadata and OneGeology layers metadata pass all the checks marked **VALIDATION** below, will be register-able in the portal. Checks  marked as **Extra** are not required, but highly recommended.
 
 # Validation
 
@@ -20,12 +20,6 @@ Do the OneGeology layers load?
 
 YES (layers are public, no data issues, EPSG:4326 supported)
 
-### EXTRA (layers)
-
-Do the OneGeology layers have a GetFeatureInfo response?
-
-Does it give useful information, does it show GeoSciML, or ERML attribution (using HTTP-URIs vs URNs)
-
 ### VALIDATION (layers)
 
 Do the OneGeology layers have a legend (is it meaningful?)
@@ -33,7 +27,13 @@ Do the OneGeology layers have a legend (is it meaningful?)
 > We require you to have some sort of legend to accompany your map data. If you are using the latest
 version of MapServer server, this will be created for you automatically using the inbuilt SLD capability.
 If your WMS server is not SLD capable, or if you have a complex legend, you may add the LegendURL
-manually in your GetCapabilities response document. 
+manually in your GetCapabilities response document.
+
+### Extra (layers)
+
+Do the OneGeology layers have a GetFeatureInfo response?
+
+Does it give useful information, does it show GeoSciML, or ERML attribution (using HTTP-URIs vs URNs)
 
 ## Profile checks
 
@@ -67,28 +67,6 @@ _Provider keywords_
 
 > Data provider:                      dataprovider@value    Required
 
-### EXTRA (layers)
-
-Do the OneGeology layers have the DESIRED cataloguing keywords?
-
-> Layer (Data set) date:              DS_DATE@value
-
-> Layer (Data set) topic category:    DS_TOPIC@value        (one or more as appropriate)
-
-The topic category is taken from the ISO 19119 topic category listing. A good reference to the categories and what they represent is found at: https://gcmd.nasa.gov/add/difguide/iso_topics.html.
-
-_Thematic keywords_
-
-thematic@value
-
-One or more from http://www.onegeology.org/wmsCookbook/appendixI.html using exact spelling (correct case).
-
-_Portrayal keywords (as appropriate)_
-
-For those GeoSciML-Lite and ERML-Lite WMS that support SLD resymbolization
-
-Geosciml_portrayal_age_or_litho_queryable...
-
 ### VALIDATION (layers)
 
 Do the OneGeology layers have appropriate TITLES?
@@ -118,7 +96,29 @@ For clarity to any potential users, it is recommended (within the OGC specificat
 
 > Note too that there is no "AccessConstraints" metadata applicable at the layer level. If you need to define different access constraints for different layers in your service you will need to define these differences in the service level metadata.
 
-### EXTRA (service)
+### Extra (layers)
+
+Do the OneGeology layers have the DESIRED cataloguing keywords?
+
+> Layer (Data set) date:              DS_DATE@value
+
+> Layer (Data set) topic category:    DS_TOPIC@value        (one or more as appropriate)
+
+The topic category is taken from the ISO 19119 topic category listing. A good reference to the categories and what they represent is found at: https://gcmd.nasa.gov/add/difguide/iso_topics.html.
+
+_Thematic keywords_
+
+thematic@value
+
+One or more from http://www.onegeology.org/wmsCookbook/appendixI.html using exact spelling (correct case).
+
+_Portrayal keywords (as appropriate)_
+
+For those GeoSciML-Lite and ERML-Lite WMS that support SLD resymbolization
+
+Geosciml_portrayal_age_or_litho_queryable...
+
+### Extra (service)
 
 Does the service metadata have the MD keywords?
 
