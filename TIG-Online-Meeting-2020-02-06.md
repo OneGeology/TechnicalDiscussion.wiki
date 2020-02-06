@@ -9,15 +9,13 @@ Online meeting held using GoToMeeting 6th February 2020 from 10:00 UTC
 * Edd Lewis (BGS)
 * James Passmore (BGS)
 * Marcus Sen (BGS)
-* Mesfin (SEAMIC)
-* kiji (email) (VSEGEI)
+* Mesfin Wubeshet Gebremichael (SEAMIC)
+* kiji (email-id) (VSEGEI)
 * Frands Schjoth (GEUS)
 * Aurete Pereira (LNEG)
 * Nicolas Mauroy (BRGM)
 * Urszula Stepien (PGI)
 * Eric Boisvert (NRCan/RNCan)
-
-
 
 ### Present
 
@@ -29,6 +27,9 @@ Online meeting held using GoToMeeting 6th February 2020 from 10:00 UTC
 * Tim Duffy (BGS)
 * Carlo Cipolloni (ISPRA)
 * Rob van Ede (TNO)
+* Juha Strengell (GTK)
+* Lars Kristian Stolen (SGU)
+* zulkiflee (email-id) (JMG)
 
 ### Agenda
 
