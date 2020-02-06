@@ -47,4 +47,5 @@ Online meeting held using GoToMeeting 6th February 2020 from 10:00 UTC
 
 * [Production portal](http://portal.onegeology.org/OnegeologyGlobal/)
 * [Staging portal](http://onegeology.brgm-rec.fr/mapClient/)
+* [Documentation](https://onegeology.github.io/documentation/)
 * [Forge](https://forge.brgm.fr/)
