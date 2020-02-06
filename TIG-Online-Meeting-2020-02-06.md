@@ -40,3 +40,9 @@ Online meeting held using GoToMeeting 6th February 2020 from 10:00 UTC
 * Next Face to Face
 * Requests for assistance
 * AOB
+
+### Quick Links
+
+* [Production portal](http://portal.onegeology.org/OnegeologyGlobal/)
+* [Staging portal](http://onegeology.brgm-rec.fr/mapClient/)
+* [Forge](https://forge.brgm.fr/)
