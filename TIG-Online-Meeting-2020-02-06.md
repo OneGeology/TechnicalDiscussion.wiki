@@ -1,6 +1,6 @@
-# Tele TIG meeting of 6th February 2020
+# OneGeology Technical Implementation Group Online Meeting 6th February 2020
 
-## Agenda
+### Present
 
 ### Apologies
 
