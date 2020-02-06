@@ -1,4 +1,5 @@
 Meeting details and notes taken during and edited just after the meetings are here. Official published minutes of TIG meetings are on the main OneGeology [web site](http://www.onegeology.org/meetings/technical_meetings.html)
 
+* [[6th February 2020 online meeting|TIG-Online-Meeting-2020-02-06]]
 * [[28th June 2019 face to face meeting|TIG-Meeting-Belgium-2019-06-28]]
 * [[22nd November 2019 online meeting|TIG-Online-Meeting-2019-11-22]]
