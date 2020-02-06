@@ -36,6 +36,8 @@ Online meeting held using GoToMeeting 6th February 2020 from 10:00 UTC
 * Handling Issues
 * Changelog
 * Validation
+    * should DataURL/MetadataURL requirement be enforced?
+* Ideas for geographical region hierarchy (that don't fit the UN regions)
 * Ready for IGC 36
 * Next Face to Face
 * Requests for assistance
