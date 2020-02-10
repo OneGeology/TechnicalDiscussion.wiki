@@ -52,6 +52,7 @@ Talk about building a tool (or tools) to easily allow service providers to test 
 * BRGM to look at validator requirements/options 
 * OGC Compliance Interoperability and Testing Evaluation (CITE) test tools
 * Schematron test possible
+* Create issue on GitHub to discuss options (https://github.com/OneGeology/TechnicalDiscussion/issues/13)
 
 Should DataURL/MetadataURL requirement be enforced? 
 
@@ -126,7 +127,7 @@ BRGM suggest next F2F in June/July somewhere else. TBA
 
 ### Requests for assistance
 
-Use of StackExchange with OneGeology tag - not supported currently
+Use of [GIS StackExchange](https://gis.stackexchange.com/) with OneGeology tag - not supported currently
 
 GitHub issues to be created when appropriate for often asked question. Can direct to answers on Stack exchange of course. 
 
