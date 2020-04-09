@@ -110,11 +110,13 @@ Need for guidance perhaps incorporate in validation tool (Schema/Profile/Geograp
 * Action think on issues, comment back to GitHub 
 
 ### Ready for IGC36
+
 * Re-portrayal working
 * Arctic GTK ERML services working
 * Documentation up to date for portrayal/statistic
 
 ### Next Face to Face
+
 JP reported that the TIG members voted for the next F2F to happen at IGC36, a request for a room to have was made through the formal IGC36 booking system, but to date, no information has been received, either to say the booking had been accepted, or if accepted where and when and whether there was any teleconference facility.
 
 NM said he would attend IGC36 if there was a TIG F2F, but would need to know the date ASAP, and thought likely to be costly as flights and hotels are filling up...
@@ -136,6 +138,7 @@ GitHub issues to be created when appropriate for often asked question. Can direc
 
 BGRM to Change basemaps
 OSM Live/OSM Terrane/Bing Aerial
+Release of portal code base - BRGM checking on IP conflict
 
 Urszula issue with Polish services - to be in contact via email directly. 
 
