@@ -38,6 +38,8 @@ James & Nic to clean issues in Forge and do Manual migration to GitHub.
 
 But from now all new tickets in GitHub... TIG agree
 
+All issues (catalogue/portal...) to be added to: https://github.com/OneGeology/OneGeology_Portal/issues
+
 -Side question, portal dev internal at BGRM moving to GitLab. Once Open Source questions answered, will migrate to GitHub.  
 
 ### Changelog
