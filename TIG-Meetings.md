@@ -3,3 +3,4 @@ Meeting details and notes taken during and edited just after the meetings are he
 * [[28th June 2019 face to face meeting|TIG-Meeting-Belgium-2019-06-28]]
 * [[22nd November 2019 online meeting|TIG-Online-Meeting-2019-11-22]]
 * [[6th February 2020 online meeting|TIG-Online-Meeting-2020-02-06]]
+* [[16th October 2020 online meeting|TIG-Online-Meeting-2020-10-16]]
