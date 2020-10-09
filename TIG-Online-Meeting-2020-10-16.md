@@ -4,21 +4,21 @@
 77 technical contacts from the OneGeology administrative database
 
 ## Present
-* James Passmore (JP) ~ British Geological Survey
+* _James Passmore (JP) ~ British Geological Survey_
 
 ## Apologies
 * Ollie Raymond ~ Geoscience Australia
 
-## Agenda
+## Draft Agenda
 
 * Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki/TIG-Online-Meeting-2020-02-06
 * Matters arising
-* Issues
+* Technical updates and progress reports
+* Portal Statistics
 * Service Monitoring
-* Technical update
+* Issues
 * Requests for assistance
-
-
+* AOB
 
 
 ## Discussion
