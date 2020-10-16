@@ -4,7 +4,7 @@
 77 technical contacts from the OneGeology administrative database
 
 ## Present
-_Italics shows expected participants_
+_Italics shows expected participants / those who replied post doodle poll_
 * _James Passmore (JP) ~ British Geological Survey (BGS)_ 
 * _Nicolas Mauroy (NM) ~ Bureau de Recherches Géologiques et Minières (BRGM)_
 * _Arto Karttunen (AK) ~ Geological Survey of Finland (GTK)_
