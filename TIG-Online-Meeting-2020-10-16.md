@@ -11,8 +11,8 @@ _Italics shows expected participants_
 * _Jouni Vuollo (JV) ~ Geological Survey of Finland (GTK)_
 * _Marcus Sen (MS) ~ British Geological Survey (BGS)_
 * _Hiran Silva Dias (HD) ~ Serviço Geológico do Brasil (CRPM)_
-_* Edgar Shinzato (ES) ~ Serviço Geológico do Brasil (CRPM)_
-_* Patricia Jacques  ~ Serviço Geológico do Brasil (CRPM)_
+* _Edgar Shinzato (ES) ~ Serviço Geológico do Brasil (CRPM)_
+* _Patricia Jacques (PJ) ~ Serviço Geológico do Brasil (CRPM)_
 
 ## Apologies
 * Ollie Raymond ~ Geoscience Australia
