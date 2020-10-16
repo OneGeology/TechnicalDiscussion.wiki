@@ -21,7 +21,7 @@ _Italics shows expected participants_
 * Pasquale DiDonato ~ swisstopo
 
 
-## Draft Agenda
+## Agenda
 
 * Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki/TIG-Online-Meeting-2020-02-06
 * Matters arising
@@ -37,3 +37,9 @@ _Italics shows expected participants_
 
 ## Issues 
 Forge Issues now migrated to GitHub ~ https://github.com/OneGeology/TechnicalDiscussion/issues
+
+### Quick Links
+
+* [Production portal](http://portal.onegeology.org/OnegeologyGlobal/)
+* [Staging portal](http://onegeology.brgm-rec.fr/mapClient/)
+* [Documentation](https://onegeology.github.io/documentation/)
