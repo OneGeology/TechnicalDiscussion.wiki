@@ -8,7 +8,6 @@ Poll for date https://doodle.com/poll/ns6kfhbdh4apb47d?utm_campaign=poll_added_p
 ## Present
 _Italics shows expected participants / those who replied post doodle poll_
 
-* _Hiran Silva Dias (HD) ~ Serviço Geológico do Brasil (CRPM)_
 * _Edgar Shinzato (ES) ~ Serviço Geológico do Brasil (CRPM)_
 * _Patricia Jacques (PJ) ~ Serviço Geológico do Brasil (CRPM)_
 
@@ -19,6 +18,11 @@ _Italics shows expected participants / those who replied post doodle poll_
 * Arto Karttunen (AK) ~ Geological Survey of Finland (GTK)
 * Marcus Sen (MS) ~ British Geological Survey (BGS)
 * Evgeniy Kovalenko (EK) ~ Russian Geological Research Institute (VSEGEI)
+* Carlos Mota ~ Serviço Geológico do Brasil (CRPM)
+* Urszula Stepien (US) ~
+* Hiran Silva Dias (HD) ~ Serviço Geológico do Brasil (CRPM)
+* Laura Bookman (LB) ~ Arizona Geological Survey
+* Kataryna Jozwik (KJ)
 
 ## Apologies
 * Ollie Raymond ~ Geoscience Australia
