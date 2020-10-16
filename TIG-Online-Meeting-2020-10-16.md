@@ -3,6 +3,8 @@
 ## Invited
 77 technical contacts from the OneGeology administrative database
 
+Poll for date https://doodle.com/poll/ns6kfhbdh4apb47d?utm_campaign=poll_added_participant_admin&utm_medium=email&utm_source=poll_transactional&utm_content=gotopoll-cta#table
+
 ## Present
 _Italics shows expected participants / those who replied post doodle poll_
 * _James Passmore (JP) ~ British Geological Survey (BGS)_ 
@@ -30,13 +32,17 @@ _Italics shows expected participants / those who replied post doodle poll_
     3. Changelog to be implemented in GitHub going forward
     4. BRGM to look at validator requirements/options / https://github.com/OneGeology/TechnicalDiscussion/issues/13
     5. ACTION NM: change portal to ignore the parent geographic areas for services and maintain hierarchy in Portal itself. / https://github.com/OneGeology/TechnicalDiscussion/issues/33
-
 * Technical updates and progress reports
+    1. OneGeology Mobile https://github.com/OneGeology/TerriaMap (see https://terria.io/) 
+    1. MapProxy  investigations https://github.com/OneGeology/TechnicalDiscussion/issues/8
 * Portal Statistics
 * Service Monitoring
+    1. https://geohealthcheck.org/
 * Issues
 * Requests for assistance
 * AOB
+    1. Slack (https://github.com/OneGeology/TechnicalDiscussion/issues/11) or StackExchange or email and GitHub
+    1. Meeting planning, Time zones, https://www.timeanddate.com/worldclock/meeting.html
 
 
 ## Discussion
