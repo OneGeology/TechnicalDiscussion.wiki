@@ -14,6 +14,7 @@ _Italics shows expected participants / those who replied post doodle poll_
 * _Hiran Silva Dias (HD) ~ Serviço Geológico do Brasil (CRPM)_
 * _Edgar Shinzato (ES) ~ Serviço Geológico do Brasil (CRPM)_
 * _Patricia Jacques (PJ) ~ Serviço Geológico do Brasil (CRPM)_
+* _Evgeniy Kovalenko (EK) ~ Russian Geological Research Institute (VSEGEI)_
 
 ## Apologies
 * Ollie Raymond ~ Geoscience Australia
