@@ -62,3 +62,5 @@ Forge Issues now migrated to GitHub ~ https://github.com/OneGeology/TechnicalDis
 * [Production portal](http://portal.onegeology.org/OnegeologyGlobal/)
 * [Staging portal](http://onegeology.brgm-rec.fr/mapClient/)
 * [Documentation](https://onegeology.github.io/documentation/)
+
+## Actions
