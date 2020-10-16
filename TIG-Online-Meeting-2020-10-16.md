@@ -7,16 +7,18 @@ Poll for date https://doodle.com/poll/ns6kfhbdh4apb47d?utm_campaign=poll_added_p
 
 ## Present
 _Italics shows expected participants / those who replied post doodle poll_
-* _Nicolas Mauroy (NM) ~ Bureau de Recherches Géologiques et Minières (BRGM)_
-* _Arto Karttunen (AK) ~ Geological Survey of Finland (GTK)_
-* _Marcus Sen (MS) ~ British Geological Survey (BGS)_
+
 * _Hiran Silva Dias (HD) ~ Serviço Geológico do Brasil (CRPM)_
 * _Edgar Shinzato (ES) ~ Serviço Geológico do Brasil (CRPM)_
 * _Patricia Jacques (PJ) ~ Serviço Geológico do Brasil (CRPM)_
-* _Evgeniy Kovalenko (EK) ~ Russian Geological Research Institute (VSEGEI)_
 
 * James Passmore (JP) ~ British Geological Survey (BGS)
-* Andrew Zaffos (AZ) ~  Arizona Geological Survey 
+* Andrew Zaffos (AZ) ~  Arizona Geological Survey
+* Nicolas Mauroy (NM) ~ Bureau de Recherches Géologiques et Minières (BRGM)
+* Magda Roos (MR) ~ South Africa
+* Arto Karttunen (AK) ~ Geological Survey of Finland (GTK)
+* Marcus Sen (MS) ~ British Geological Survey (BGS)
+* Evgeniy Kovalenko (EK) ~ Russian Geological Research Institute (VSEGEI)
 
 ## Apologies
 * Ollie Raymond ~ Geoscience Australia
