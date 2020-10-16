@@ -44,7 +44,7 @@ _Italics shows expected participants / those who replied post doodle poll_
 * Issues
 * Requests for assistance
 * AOB
-    1. Slack (https://github.com/OneGeology/TechnicalDiscussion/issues/11) or StackExchange or email and GitHub
+    1. Slack (https://github.com/OneGeology/TechnicalDiscussion/issues/11) or GITTER or StackExchange or email and GitHub
     1. Meeting planning, Time zones, https://www.timeanddate.com/worldclock/meeting.html
 
 
