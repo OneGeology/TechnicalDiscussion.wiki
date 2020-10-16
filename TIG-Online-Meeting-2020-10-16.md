@@ -27,16 +27,14 @@ Poll for date https://doodle.com/poll/ns6kfhbdh4apb47d?utm_campaign=poll_added_p
 * Jouni Vuollo ~ Geological Survey of Finland (GTK)
 * Pasquale DiDonato ~ swisstopo
 
-
 ## Agenda
-
 * Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki/TIG-Online-Meeting-2020-02-06
 * Matters arising
-    1. James & Nic to clean issues in Forge and do Manual migration to GitHub. ~ **ongoing**
-    2. all new tickets in GitHub ~ **done**
-    3. Changelog to be implemented in GitHub going forward  ~ **done**
-    4. BRGM to look at validator requirements/options / https://github.com/OneGeology/TechnicalDiscussion/issues/13 ~ **ongoing**
-    5. ACTION NM: change portal to ignore the parent geographic areas for services and maintain hierarchy in Portal itself. / https://github.com/OneGeology/TechnicalDiscussion/issues/33  ~ **ongoing**
+    1. James & Nic to clean issues in Forge and do Manual migration to GitHub.
+    2. all new tickets in GitHub
+    3. Changelog to be implemented in GitHub going forward
+    4. BRGM to look at validator requirements/options / https://github.com/OneGeology/TechnicalDiscussion/issues/13
+    5. ACTION NM: change portal to ignore the parent geographic areas for services and maintain hierarchy in Portal itself. / https://github.com/OneGeology/TechnicalDiscussion/issues/33
 * Technical updates and progress reports
     1. OneGeology Mobile https://github.com/OneGeology/TerriaMap (see https://terria.io/) 
     1. MapProxy  investigations https://github.com/OneGeology/TechnicalDiscussion/issues/8
@@ -53,10 +51,29 @@ Poll for date https://doodle.com/poll/ns6kfhbdh4apb47d?utm_campaign=poll_added_p
 
 
 ## Discussion
-TODO: Add summary of discussion (WIP)
+_TODO: Add summary of discussion (WIP)_
 
-1. AZ mentioned US publication of a new data model for geological data and implications for US OneGeology services (reference https://pubs.usgs.gov/tm/11b10/tm11b10.pdf)
-1. Date of next meeting, it was agreed that we should meet more regularly and stick to 3 months or less
+1. Minutes of last meeting were agreed
+1. Actions from last meeting
+    1. James & Nic to clean issues in Forge and do Manual migration to GitHub. ~ **ongoing**
+    
+     All open issues from Forge have been migrated by NM.  There is still a need to check whether 
+ these issues are still valid for released Portal and also a need to better link old Forge issue numbers to GitHUb issue numbers.  **Action** JP to do a first pass of migrated issues. **Action** JP and NM to do a second pass.
+
+    2. All new tickets in GitHub ~ **done**
+    3. Changelog to be implemented in GitHub going forward  ~ **done**
+
+    Changelogs page has been created as:  https://github.com/OneGeology/OneGeology_Portal/wiki/Changelogs
+
+    4. BRGM to look at validator requirements/options / https://github.com/OneGeology/TechnicalDiscussion/issues/13 ~ **ongoing**
+
+    BGS is also looking a validation options for services as part of self-help / help-desk functions.
+
+    5. ACTION NM: change portal to ignore the parent geographic areas for services and maintain hierarchy in Portal itself. / https://github.com/OneGeology/TechnicalDiscussion/issues/33  ~ **ongoing**
+
+1. AOB
+    1. AZ mentioned US publication of a new data model for geological data and implications for US OneGeology services (reference https://pubs.usgs.gov/tm/11b10/tm11b10.pdf)
+    1. Date of next meeting, it was agreed that we should meet more regularly and stick to 3 months or less
 
 ## Issues 
 Forge Issues now migrated to GitHub ~ https://github.com/OneGeology/TechnicalDiscussion/issues
@@ -68,5 +85,5 @@ Forge Issues now migrated to GitHub ~ https://github.com/OneGeology/TechnicalDis
 * [Documentation](https://onegeology.github.io/documentation/)
 
 ## Actions
-TODO: Add list of actions (WIP)
+_TODO: Add list of actions (WIP)_
 1. JP to circulate poll for next meeting in January
