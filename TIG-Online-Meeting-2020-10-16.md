@@ -8,17 +8,17 @@ Poll for date https://doodle.com/poll/ns6kfhbdh4apb47d?utm_campaign=poll_added_p
 ## Present
 
 * James Passmore (JP) ~ British Geological Survey (BGS)
-* Andrew Zaffos (AZ) ~ Arizona Geological Survey
+* Andrew Zaffos (AZ) ~ Arizona Geological Survey (AGS)
 * Nicolas Mauroy (NM) ~ Bureau de Recherches Géologiques et Minières (BRGM)
-* Magda Roos (MR) ~ South Africa
+* Magda Roos (MR) ~ Council for Geoscience (CGS)
 * Arto Karttunen (AK) ~ Geological Survey of Finland (GTK)
 * Marcus Sen (MS) ~ British Geological Survey (BGS)
-* Evgeniy Kovalenko (EK) ~ Russian Geological Research Institute (VSEGEI)
+* Evgeniy Kovalenko (EK) ~ A P Karpinskey Russian Geological Research Institute (VSEGEI)
 * Carlos Mota ~ Serviço Geológico do Brasil (CRPM)
-* Urszula Stepien (US) ~
+* Urszula Stepien (US) ~ Polish Geological Institute (PGI)
 * Hiran Silva Dias (HD) ~ Serviço Geológico do Brasil (CRPM)
-* Laura Bookman (LB) ~ Arizona Geological Survey
-* Kataryna Jozwik (KJ)
+* Laura Bookman (LB) ~ Arizona Geological Survey (AGS)
+* Katarzyna Jóźwik (KJ) ~ Polish Geological Institute (PGI)
 
 ## Apologies
 * Ollie Raymond ~ Geoscience Australia
@@ -53,6 +53,10 @@ Poll for date https://doodle.com/poll/ns6kfhbdh4apb47d?utm_campaign=poll_added_p
 
 
 ## Discussion
+TODO: Add summary of discussion (WIP)
+
+1. AZ mentioned US publication of a new data model for geological data and implications for US OneGeology services (reference https://pubs.usgs.gov/tm/11b10/tm11b10.pdf)
+1. Date of next meeting, it was agreed that we should meet more regularly and stick to 3 months or less
 
 ## Issues 
 Forge Issues now migrated to GitHub ~ https://github.com/OneGeology/TechnicalDiscussion/issues
@@ -64,3 +68,5 @@ Forge Issues now migrated to GitHub ~ https://github.com/OneGeology/TechnicalDis
 * [Documentation](https://onegeology.github.io/documentation/)
 
 ## Actions
+TODO: Add list of actions (WIP)
+1. JP to circulate poll for next meeting in January
