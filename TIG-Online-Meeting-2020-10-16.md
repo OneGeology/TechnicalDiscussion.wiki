@@ -9,13 +9,16 @@ _Italics shows expected participants_
 * _Nicolas Mauroy (NM) ~ Bureau de Recherches Géologiques et Minières (BRGM)_
 * _Arto Karttunen (AK) ~ Geological Survey of Finland (GTK)_
 * _Jouni Vuollo (JV) ~ Geological Survey of Finland (GTK)_
-
+* _Marcus Sen (MS) ~ British Geological Survey (BGS)_
+* _Hiran Silva Dias (HD) ~ Serviço Geológico do Brasil (CRPM)_
+_* Edgar Shinzato (ES) ~ Serviço Geológico do Brasil (CRPM)_
+_* Patricia Jacques  ~ Serviço Geológico do Brasil (CRPM)_
 
 ## Apologies
 * Ollie Raymond ~ Geoscience Australia
 * Héryk Julien ~ Commission géologique du Canada / Ressources naturelles Canada (NRCan/RNCan)
 * Lucie Kondrová ~ Czech Geological Survey
-* _Marcus Sen (MS) ~ British Geological Survey (BGS)_
+* Pasquale DiDonato ~ swisstopo
 
 ## Draft Agenda
 
