@@ -37,6 +37,7 @@ _Italics shows expected participants / those who replied post doodle poll_
     1. OneGeology Mobile https://github.com/OneGeology/TerriaMap (see https://terria.io/) 
     1. MapProxy  investigations https://github.com/OneGeology/TechnicalDiscussion/issues/8
     1. Website revamp http://www.onegeology.org/
+    1. Portal code to GitHub
 * Portal Statistics
 * Service Monitoring
     1. https://geohealthcheck.org/
