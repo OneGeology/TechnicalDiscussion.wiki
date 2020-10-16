@@ -25,6 +25,12 @@ _Italics shows expected participants / those who replied post doodle poll_
 
 * Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki/TIG-Online-Meeting-2020-02-06
 * Matters arising
+    1. James & Nic to clean issues in Forge and do Manual migration to GitHub.
+    2. all new tickets in GitHub
+    3. Changelog to be implemented in GitHub going forward
+    4. BRGM to look at validator requirements/options / https://github.com/OneGeology/TechnicalDiscussion/issues/13
+    5. ACTION NM: change portal to ignore the parent geographic areas for services and maintain hierarchy in Portal itself. / https://github.com/OneGeology/TechnicalDiscussion/issues/33
+
 * Technical updates and progress reports
 * Portal Statistics
 * Service Monitoring
