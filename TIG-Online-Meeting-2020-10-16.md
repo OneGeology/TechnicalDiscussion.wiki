@@ -4,10 +4,16 @@
 77 technical contacts from the OneGeology administrative database
 
 ## Present
-* _James Passmore (JP) ~ British Geological Survey_
+_Italics shows expected participants_
+* _James Passmore (JP) ~ British Geological Survey (BGS)_ 
+* _Nicolas Mauroy (NM) ~ Bureau de Recherches Géologiques et Minières (BRGM) _
+
+
 
 ## Apologies
 * Ollie Raymond ~ Geoscience Australia
+* Héryk Julien ~ Commission géologique du Canada / Ressources naturelles Canada (NRCan/RNCan)
+* _Marcus Sen (MS) ~ British Geological Survey (BGS)_
 
 ## Draft Agenda
 
