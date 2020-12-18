@@ -53,8 +53,6 @@ Poll for date https://doodle.com/poll/ns6kfhbdh4apb47d?utm_campaign=poll_added_p
 
 
 ## Discussion
-_TODO: Add summary of discussion (WIP)_
-
 1. Minutes of last meeting were agreed
 1. Actions from last meeting
     1. James & Nic to clean issues in Forge and do Manual migration to GitHub. ~ **ongoing**
