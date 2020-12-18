@@ -81,50 +81,35 @@ _TODO: Add summary of discussion (WIP)_
      1. NM. Provided update on the porting of OneGeology code to GitHub, and is expecting it to be done by the end of the year.  Still some internal discussion on appropriate licensing, and still needs to do some code-base cleaning to ensure no security details are released.
 
 1. Portal Statistics
-
-NM demonstrated the BRGM web analytics portal, and a discussion was had over which statistics could be used to provide a report to the board.
+* NM demonstrated the BRGM web analytics portal, and a discussion was had over which statistics could be used to provide a report to the board.
 Action NM to ensure that as well as current output also to include most common layers not automatically loaded, and a report of a selection of users showing _good behaviour_
-
-HD asked about using Google Analytics, and discussion about using it in the future.  Not sure which is better. 
+* HD asked about using Google Analytics, and discussion about using it in the future.  Not sure which is better. 
 Action NM, to test using Google Analytics as well as current tool on the portal, so we can compare outputs.
 
 1. Service Monitoring
-
-NM reported that BRGM had previously looked at GeoHealthCheck but not the current version 
-
-NM reported that BRGM are using Zabbix to monitor services, but not sure what to report.
-
-Discussion on a number of use cases: Letting providers knowing their services are down, monitoring service up-time as part of accreditation, knowing when services are disappeared altogether so they can be removed from the catalog, some way of notifying users that the service is not available with some indication of why, or how long it has been down.
+* NM reported that BRGM had previously looked at GeoHealthCheck but not the current version 
+* NM reported that BRGM are using Zabbix to monitor services, but not sure what to report.
+* Discussion on a number of use cases: Letting providers knowing their services are down, monitoring service up-time as part of accreditation, knowing when services are disappeared altogether so they can be removed from the catalog, some way of notifying users that the service is not available with some indication of why, or how long it has been down.
 
 1. Issues
-
-Discussion on whether to go through all open issues
-
-Discussion on SLD issues
-
-CM, mentioned issued with GeoServer 2.17 (and downgraded to 2.16). 
-
-Discussion on whether CPRM will need to configure a new GeoSciML service, currently have a 3.n service to keep the 5 star accreditation rating.  Portal should support 4.0, 4.1 (ideally 4.1).  Discussion as to whether the portal should still support 3 queries.
-
-JP clarified that 5 star required GeoSciML v3 (or later), so independent of whether the portal supports version 3, the accreditation does not require latest version.
-
-HD mentioned Dynatrace as a commercial solution for monitoring servers (currently using Zabbix).  
+    * Discussion on whether to go through all open issues
+    * Discussion on SLD issues
+    * CM, mentioned issued with GeoServer 2.17 (and downgraded to 2.16). 
+    * Discussion on whether CPRM will need to configure a new GeoSciML service, currently have a 3.n service to keep the 5 star accreditation rating.  Portal should support 4.0, 4.1 (ideally 4.1).  Discussion as to whether the portal should still support 3 queries.
+    * JP clarified that 5 star required GeoSciML v3 (or later), so independent of whether the portal supports version 3, the accreditation does not require latest version.
+    * HD mentioned Dynatrace as a commercial solution for monitoring servers (currently using Zabbix).  
 
 1. Requests for assistance
-
-HD mentioned that they were about to start creating new services in the next week or so and asked JP and NM if they would be available to help if required.
-
-JP Clarified the best contact for help in configuring software was onegeologyhelp AT bgs.ac.uk, and the best location for reporting issues with the portal or in the documentation was the GitHub issues pages.
-
-CM specifically is expecting needing help in understanding and configuring GeoServer application schema.  A discussion on whether it was better to migrate the existing application or to start from new.  MS asked for CPRM to feedback any issues or optimization tips through GitHub, issues and wiki.
-
-KJ also reported using GeoServer application schema to help provide INSPIRE services, and will feedback and issue and tips etc.
-
-
+    * HD mentioned that they were about to start creating new services in the next week or so and asked JP and NM if they would be available to help if required.
+    * JP Clarified the best contact for help in configuring software was onegeologyhelp AT bgs.ac.uk, and the best location for reporting issues with the portal or in the documentation was the GitHub issues pages.
+   * CM specifically is expecting needing help in understanding and configuring GeoServer application schema.  A discussion on whether it was better to migrate the existing application or to start from new.  MS asked for CPRM to feedback any issues or optimization tips through GitHub, issues and wiki.
+   * KJ also reported using GeoServer application schema to help provide INSPIRE services, and will feedback and issue and tips etc.
 
 1. AOB
     1. JP asked whether members were happy with existing support channels; no requests to use anything other than help-desk and GitHub
-    1. AZ mentioned US publication of a new data model for geological data and implications for US OneGeology services (reference https://pubs.usgs.gov/tm/11b10/tm11b10.pdf)
+    1. AZ mentioned US publication of a new data model for geological data and implications for US OneGeology services (reference https://pubs.usgs.gov/tm/11b10/tm11b10.pdf); which will be mandatory for all new maps made in the US.  In conjunction with the release of this new schema the USGS are redoing their national geologic geodatabase which is the USGS service catalog of maps, to be designed around getting the data in the new schema.  To discuss perhaps in January how we might have a GeoSciML endpoint on this service that could provide access to all US state survey data rather than having independent services.
+    1. MR reported Council for Geoscience have now established a new IT infrastructure and have published a new 1:1 Million map which is a dramatic update on the previous version, and very keen to have this published as a OneGeology service.  Action JP to get new help-desk member to contact MR to assist with ESRI service configuration.
+
     1. Request for TIG members to provide time zone, to help meeting planning in the future
     1. Date of next meeting, it was agreed that we should meet more regularly and stick to 3 months or less
 
