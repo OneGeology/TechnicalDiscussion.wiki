@@ -13,6 +13,16 @@
 
 * Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki/TIG-Online-Meeting-2020-10-16
 * Matters arising
+    * Issues Migration: James & Nic to clean issues in Forge and do Manual migration to GitHub
+    * Issues Migration: JP to do a first pass of migrated issues.
+    * Issues Migration: JP and NM to do a second pass.
+    * Portal: BRGM to look at validator requirements/options / https://github.com/OneGeology/TechnicalDiscussion/issues/13
+    * Portal: NM: change portal to ignore the parent geographic areas for services and maintain hierarchy in Portal itself. / https://github.com/OneGeology/TechnicalDiscussion/issues/33
+    * Portal Statistics: NM to ensure that as well as current output also to include most common layers not automatically loaded, and a report of a selection of users showing good behaviour
+    * Portal Statistics: NM, to test using Google Analytics as well as current tool on the portal, so we can compare outputs.
+    * AOB: JP to get new help-desk member to contact MR to assist with ESRI service configuration.
+
+
 * Issues
 * Requests for assistance
 * AOB
