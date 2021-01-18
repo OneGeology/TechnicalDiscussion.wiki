@@ -16,7 +16,7 @@ Poll for date https://doodle.com/poll/ns6kfhbdh4apb47d?utm_campaign=poll_added_p
 * Arto Karttunen (AK) ~ Geological Survey of Finland (GTK)
 * Marcus Sen (MS) ~ British Geological Survey (BGS)
 * Evgeniy Kovalenko (EK) ~ A P Karpinskey Russian Geological Research Institute (VSEGEI)
-* Carlos Mota ~ Serviço Geológico do Brasil (CRPM)
+* Carlos Mota (CM) ~ Serviço Geológico do Brasil (CRPM)
 * Urszula Stepien (US) ~ Polish Geological Institute (PGI)
 * Hiran Silva Dias (HD) ~ Serviço Geológico do Brasil (CRPM)
 * Laura Bookman (LB) ~ Arizona Geological Survey (AGS)
