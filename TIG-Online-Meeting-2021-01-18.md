@@ -11,6 +11,8 @@
 * Lidia Quental (LQ)
 * Nicolas Mauroy (NM)
 * Marcus Sen (MS)
+* Rob van Ede (RE)
+* Arto Karttunen (AK) ~ Geological Survey of Finland (GTK)
 
 
 
