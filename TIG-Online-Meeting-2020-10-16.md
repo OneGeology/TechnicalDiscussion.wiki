@@ -80,9 +80,9 @@ Poll for date https://doodle.com/poll/ns6kfhbdh4apb47d?utm_campaign=poll_added_p
 
 1. Portal Statistics
 * NM demonstrated the BRGM web analytics portal, and a discussion was had over which statistics could be used to provide a report to the board.
-Action NM to ensure that as well as current output also to include most common layers not automatically loaded, and a report of a selection of users showing _good behaviour_
+**Action** NM to ensure that as well as current output also to include most common layers not automatically loaded, and a report of a selection of users showing _good behaviour_
 * HD asked about using Google Analytics, and discussion about using it in the future.  Not sure which is better. 
-Action NM, to test using Google Analytics as well as current tool on the portal, so we can compare outputs.
+**Action** NM, to test using Google Analytics as well as current tool on the portal, so we can compare outputs.
 
 1. Service Monitoring
 * NM reported that BRGM had previously looked at GeoHealthCheck but not the current version 
@@ -106,7 +106,7 @@ Action NM, to test using Google Analytics as well as current tool on the portal,
 1. AOB
     1. JP asked whether members were happy with existing support channels; no requests to use anything other than help-desk and GitHub
     1. AZ mentioned US publication of a new data model for geological data and implications for US OneGeology services (reference https://pubs.usgs.gov/tm/11b10/tm11b10.pdf); which will be mandatory for all new maps made in the US.  In conjunction with the release of this new schema the USGS are redoing their national geologic geodatabase which is the USGS service catalog of maps, to be designed around getting the data in the new schema.  To discuss perhaps in January how we might have a GeoSciML endpoint on this service that could provide access to all US state survey data rather than having independent services.
-    1. MR reported Council for Geoscience have now established a new IT infrastructure and have published a new 1:1 Million map which is a dramatic update on the previous version, and very keen to have this published as a OneGeology service.  Action JP to get new help-desk member to contact MR to assist with ESRI service configuration.
+    1. MR reported Council for Geoscience have now established a new IT infrastructure and have published a new 1:1 Million map which is a dramatic update on the previous version, and very keen to have this published as a OneGeology service.  **Action** JP to get new help-desk member to contact MR to assist with ESRI service configuration.
 
     1. Request for TIG members to provide time zone, to help meeting planning in the future
     1. Date of next meeting, it was agreed that we should meet more regularly and stick to 3 months or less
