@@ -22,6 +22,7 @@
     * Portal Statistics: NM, to test using Google Analytics as well as current tool on the portal, so we can compare outputs.
     * AOB: JP to get new help-desk member to contact MR to assist with ESRI service configuration.
 
+* Technical updates and progress reports
 
 * Issues
     * SLD Issues (https://github.com/OneGeology/TechnicalDiscussion/issues?q=is%3Aopen+is%3Aissue+label%3A"SLD+and+portrayal")
