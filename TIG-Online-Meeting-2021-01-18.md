@@ -7,18 +7,18 @@
 ## Present
 * James Passmore (JP) ~ British Geological Survey (BGS)
 * Urszula Stepien (US) ~ Polish Geological Institute (PGI)
-* Frands Schjoth (FS)
-* Lidia Quental (LQ)
-* Nicolas Mauroy (NM)
-* Marcus Sen (MS)
-* Rob van Ede (RE)
+* Frands Schjoth (FS) ~ Geological Survey of Denmark and Greenland (GEUS)
+* Lidia Quental (LQ) ~ Geological Survey of Portugal (LNEG)
+* Nicolas Mauroy (NM) ~ Bureau de Recherches Géologiques et Minières (BRGM)
+* Marcus Sen (MS) ~ British Geological Survey (BGS)
+* Rob van Ede (RE) ~ Geological Survey of the Netherlands (TNO)
 * Arto Karttunen (AK) ~ Geological Survey of Finland (GTK)
-* Carlo
-* Edd
-
-
+* Carlo Cipolloni (CC) ~ Istituto Superiore per la Protezione e la Ricerca Ambientale (ISPRA)
+* Edd Lewis (EL) ~ British Geological Survey (BGS)
+* Carlos Mota (CM) ~ Serviço Geológico do Brasil (CRPM)
 
 ## Apologies
+None received
 
 ## Agenda
 
@@ -31,7 +31,7 @@
     * Portal: NM: change portal to ignore the parent geographic areas for services and maintain hierarchy in Portal itself. / https://github.com/OneGeology/TechnicalDiscussion/issues/33
     * Portal Statistics: NM to ensure that as well as current output also to include most common layers not automatically loaded, and a report of a selection of users showing good behaviour
     * Portal Statistics: NM, to test using Google Analytics as well as current tool on the portal, so we can compare outputs.
-    * AOB: JP to get new help-desk member to contact MR to assist with ESRI service configuration.
+    * AOB: JP to get new help-desk member to contact Magda Roos to assist with ESRI service configuration.
 
 * Technical updates and progress reports
 
@@ -45,6 +45,7 @@
 * AOB
 
 ## Discussion
+1. Minutes of last meeting were agreed
 
 ### Quick Links
 
