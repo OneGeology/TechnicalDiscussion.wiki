@@ -5,6 +5,7 @@
 79 technical contacts from the OneGeology administrative database (as of 5/11/2020)
 
 ## Present
+* James Passmore (JP) ~ British Geological Survey (BGS)
 
 ## Apologies
 
@@ -17,3 +18,9 @@
 * AOB
 
 ## Discussion
+
+### Quick Links
+
+* [Production portal](http://portal.onegeology.org/OnegeologyGlobal/)
+* [Staging portal](http://onegeology.brgm-rec.fr/mapClient/)
+* [Documentation](https://onegeology.github.io/documentation/)
