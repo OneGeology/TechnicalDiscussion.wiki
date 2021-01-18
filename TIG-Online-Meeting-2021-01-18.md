@@ -7,6 +7,12 @@
 ## Present
 * James Passmore (JP) ~ British Geological Survey (BGS)
 * Urszula Stepien (US) ~ Polish Geological Institute (PGI)
+* Frands Schjoth (FS)
+* Lidia Quental (LQ)
+* Nicolas Mauroy (NM)
+* Marcus Sen (MS)
+
+
 
 ## Apologies
 
