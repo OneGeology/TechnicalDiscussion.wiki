@@ -24,6 +24,11 @@
 
 
 * Issues
+    * SLD Issues (https://github.com/OneGeology/TechnicalDiscussion/issues?q=is%3Aopen+is%3Aissue+label%3A"SLD+and+portrayal")
+    * Automatic layers (https://github.com/OneGeology/TechnicalDiscussion/issues?q=is%3Aissue+is%3Aopen+label%3Alayers)
+    * Regression (https://github.com/OneGeology/TechnicalDiscussion/issues?q=is%3Aissue+is%3Aopen+label%3Aregression)
+
+
 * Requests for assistance
 * AOB
 
@@ -34,3 +39,4 @@
 * [Production portal](http://portal.onegeology.org/OnegeologyGlobal/)
 * [Staging portal](http://onegeology.brgm-rec.fr/mapClient/)
 * [Documentation](https://onegeology.github.io/documentation/)
+* [Open Issues](https://github.com/OneGeology/TechnicalDiscussion/issues?q=is%3Aopen+is%3Aissue)
