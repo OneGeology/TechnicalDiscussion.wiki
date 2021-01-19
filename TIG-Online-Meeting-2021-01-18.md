@@ -46,16 +46,25 @@ None received
 1. Minutes of last meeting were agreed
 
 1. Matters arising
-    * Issues Migration: James & Nic to clean issues in Forge and do Manual migration to GitHub **done**
-    * Issues Migration: JP to do a first pass of migrated issues. **done**
-    * Issues Migration: JP and NM to do a second pass. **no progress**
-    * Portal: BRGM to look at validator requirements/options / https://github.com/OneGeology/TechnicalDiscussion/issues/13
-    * Portal: NM: change portal to ignore the parent geographic areas for services and maintain hierarchy in Portal itself. / https://github.com/OneGeology/TechnicalDiscussion/issues/33
+    * Issues Migration: James & Nic to clean issues in Forge and do Manual migration to GitHub. ~ **done**
+    * Issues Migration: JP to do a first pass of migrated issues. ~ **done**
+    * Issues Migration: JP and NM to do a second pass. ~ **no progress**
+    * Portal: BRGM to look at validator requirements/options / https://github.com/OneGeology/TechnicalDiscussion/issues/13 ~ **ongoing**
+    
+    NM reported that work has started looking at keywords in capabilities documents, nothing to show in any user interface yet.
+    JP reported that BGS is also looking at external validator as a tool for people registering services (and has a requirements document at https://github.com/OneGeology/TechnicalDiscussion/wiki/Requirements-External-validator).  FS reports that he would welcome such a validator tool, and offer Greenland and Danish service(s) as a test. JP reported that they aim to do the work this FY, but not sure yet whether it could be part of the portal code itself.
+
+    * Portal: NM: change portal to ignore the parent geographic areas for services and maintain hierarchy in Portal itself. / https://github.com/OneGeology/TechnicalDiscussion/issues/33 ~ **no progress**   
     * Portal Statistics: NM to ensure that as well as current output also to include most common layers not automatically loaded, and a report of a selection of users showing good behaviour
-    * Portal Statistics: NM, to test using Google Analytics as well as current tool on the portal, so we can compare outputs. **no progress**
-    * AOB: JP to get new help-desk member to contact Magda Roos to assist with ESRI service configuration. **no progress**
+    
+    NM reported hasn't yet produced reported that doesn't include the automatic layers, latest stats sent to VH for Quarterly and Yearly periods include only automatic layers.    
+    
+    * Portal Statistics: NM, to test using Google Analytics as well as current tool on the portal, so we can compare outputs. ~ **no progress**
+    * AOB: JP to get new help-desk member to contact Magda Roos (South Africa not Brazil as mentioned in meeting) to assist with ESRI service configuration. ~ **no progress**
 
 1. Technical updates and progress reports
+   * NM reports that most work has been in reviewing portal code prior to release as open source code.  Code to be released under CeCILL (https://en.wikipedia.org/wiki/CeCILL) licence.  BRGM would like a final review by BGS prior to release.
+
 1. Issues
 1. Requests for assistance
 1. AOB
