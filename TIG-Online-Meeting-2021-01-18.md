@@ -39,14 +39,27 @@ None received
     * SLD Issues (https://github.com/OneGeology/TechnicalDiscussion/issues?q=is%3Aopen+is%3Aissue+label%3A"SLD+and+portrayal")
     * Automatic layers (https://github.com/OneGeology/TechnicalDiscussion/issues?q=is%3Aissue+is%3Aopen+label%3Alayers)
     * Regression (https://github.com/OneGeology/TechnicalDiscussion/issues?q=is%3Aissue+is%3Aopen+label%3Aregression)
-
-
 * Requests for assistance
 * AOB
 
 ## Discussion
 1. Minutes of last meeting were agreed
+
 1. Matters arising
+    * Issues Migration: James & Nic to clean issues in Forge and do Manual migration to GitHub **done**
+    * Issues Migration: JP to do a first pass of migrated issues. **done**
+    * Issues Migration: JP and NM to do a second pass. **no progress**
+    * Portal: BRGM to look at validator requirements/options / https://github.com/OneGeology/TechnicalDiscussion/issues/13
+    * Portal: NM: change portal to ignore the parent geographic areas for services and maintain hierarchy in Portal itself. / https://github.com/OneGeology/TechnicalDiscussion/issues/33
+    * Portal Statistics: NM to ensure that as well as current output also to include most common layers not automatically loaded, and a report of a selection of users showing good behaviour
+    * Portal Statistics: NM, to test using Google Analytics as well as current tool on the portal, so we can compare outputs. **no progress**
+    * AOB: JP to get new help-desk member to contact Magda Roos to assist with ESRI service configuration. **no progress**
+
+1. Technical updates and progress reports
+1. Issues
+1. Requests for assistance
+1. AOB
+    * It was agreed the next meeting would be online in Spring; JP to send out a poll
 
 ### Quick Links
 
