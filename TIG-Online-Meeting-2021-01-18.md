@@ -87,10 +87,24 @@ None received
     NM thinks we need to have a proper review of which layers are current included. JP notes that this relates to monitoring service activity.
     FS has scale dependent layers in a service, and we should certainly include scale dependent layers in the automatic layering.
 
-    US would like to add more services
+    US would like to add more services/new/replacement services
+    NM wanted to know who was sleeping and JP showed a sleeping dog
 
+    * regression issues
+
+    NM thinks the issue is only with backdrop layers that have a hardcoded version in the the URL, bit live loading from catalogue is now 1.3.0, Nm to double check.
+
+    NM thinks that the KML issue is also related
+
+    * No other issues were wanted to be discussed by any one on the call.
 
 1. Requests for assistance
+
+    FS will start on trying to register a single service by contacting onegeologyhelp
+
+    US would like advice on migrating old service to new service
+
+    US would like to know if age and lithology SLD's are available, JP reported that they are available and linked to from the cookbooks (New version https://onegeology.github.io/ and old one http://www.onegeology.org/wmsCookbook/7_4_5.html)  JP to look at documentation to better highlight SLDs in new cookbook.
 
 1. AOB
     * It was agreed the next meeting would be online in Spring; JP to send out a poll
