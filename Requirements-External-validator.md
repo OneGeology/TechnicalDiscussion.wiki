@@ -17,7 +17,7 @@ Ideally, there will be some sort of logging/report storage, so progress can be m
 1. Generate a configuration for any monitoring software we might later use for a passing service.
 
 ## Issues
-Some of the requirements of the profile are 'soft', meaning we can test that there is a title, and keywords..., but we can't test if the title and keywords are correct/sensible/meaningful.  We won't be able to have a fully automatic system, meaning a service could pass the validator tests but still not be registerable; the reporting will need to cater for this somehow.
+Some of the requirements of the profile need checking by a person, for example, we can use software to test that there is a title but we can't test whether the title is correct/sensible/meaningful without a person. Therefore, we should consider a system which guides a user through different manually checked requirements, highlighting the parts of the service relevant for each requirement and then records the user's assessement of whether the requirement is satisfied or not.
 
 ## Implementation
 Solution should be open source and easily configurable. Different aspects of the solution may be provided by different software.
