@@ -4,7 +4,7 @@ To make it easier for both OneGeology help desk team and for service providers w
 Ideally, there will be some sort of logging/report storage, so progress can be monitored, or users can reference their report in any correspondence.
 
 ## User story / use cases
-1. At it's simplest a user enters a URL to the service (endpoint),  hits a button and gets a validation report in plain English that details pass/fail all checks. This could be an option on the existing OneGeology Portal "Import" tab which allows an unregistered service to be viewed in the Portal.
+1. At it's simplest a user enters a URL to the service (endpoint),  hits a button and gets a validation report in plain English that details pass/fail all checks.
 1. At a more detailed level the user might add a link, the type of validation, add a service type, version, other details to tailor their validation.
 
 ## Enhancements
@@ -16,11 +16,18 @@ Ideally, there will be some sort of logging/report storage, so progress can be m
 1. Annotate generated reports.
 1. Generate a configuration for any monitoring software we might later use for a passing service.
 
-## Issues
-Some of the requirements of the profile need checking by a person, for example, we can use software to test that there is a title but we can't test whether the title is correct/sensible/meaningful without a person. Therefore, we should consider a system which guides a user through different manually checked requirements, highlighting the parts of the service relevant for each requirement and then records the user's assessement of whether the requirement is satisfied or not.
+## Overview of types of check that need doing.
+
+* OGC Service compliance. Could be automatic using relevant OGC TeamEngine test suite.
+
+* Works with OneGeology Portal. Needs doing manually.
+
+* Various checks on the GetCapabilities response. Most of the requirements of the profile need checking by a person, for example, we can use software to test that there are a title and abstract but we can't test whether the title and abstract are correct/sensible/meaningful without a person. Therefore, we should consider a system which guides a user through different manually checked requirements, highlighting the parts of the service relevant for each requirement and then records the user's assessement of whether the requirement is satisfied or not.
+
+* For WMS, if supported for a layer being registered check the GetFeatureInfo response.
 
 ## Implementation
-Solution should be open source and easily configurable. Different aspects of the solution may be provided by different software.
+Solution should be open source and easily configurable. Different aspects of the solution may be provided by different software. Could be an option on the existing OneGeology Portal "Import" tab which allows an unregistered service to be viewed in the Portal.
 
 ## Validation profiles
 ### OneGeology profile
