@@ -72,9 +72,26 @@ None received
 1. Issues
    * SLD issues
    
-   NM thinks issues may have been introduced on the addition of new functionality around the option to provide a copy of the applied SLD.  JP reports that not just the exported SLD but the also applied SLD.  
+    NM thinks issues may have been introduced on the addition of new functionality around the option to provide a copy of the applied SLD.  JP reports that not just the exported SLD but the also applied SLD are at issue, and thinks there has been an issue with Age portrayal for a while.  NM will review.
+   
+    JP and NM to discuss how to prioritise reported issues as part of their review of issues task
+
+   * A side discussion was held in relation to GeoNetwork version used by the portal.  Current portal catalogue is GN 3.4.2, latest stable is 3.10.6, but version 4 is out in the next few months, with OGC API records support.  BRGM are working François Prunayre and will check with him how much work to upgrade OneGeology portal to use this next major release.  BRGM to wait for this release rather than migrate twice.  EL reports that many OneGeology service don't work in the current GeoNetwork map viewer, and wasn't sure if we were loading them in incorrectly.  JP speculated that this may be be because GN is using EPSG:3857 as the default projection and OneGeology services may not support it.  OneGeology already recommends use of EPSG:3857 as an alternate CRS, but should probably make a stronger recommendation based on wide support for EPSG:3857 in other clients.
+
+    * Automatic layers
+    
+    NM thinks the list of automatic layers previously circulated is still the up-to-date listing
+
+    Formulate an open policy document to say which layers will automatically show.  NM to have a first stab and writing document, recalls that Agnes says the rule is like one layer by country, by age if available, else lithology, by scale...
+
+    NM thinks we need to have a proper review of which layers are current included. JP notes that this relates to monitoring service activity.
+    FS has scale dependent layers in a service, and we should certainly include scale dependent layers in the automatic layering.
+
+    US would like to add more services
+
 
 1. Requests for assistance
+
 1. AOB
     * It was agreed the next meeting would be online in Spring; JP to send out a poll
 
