@@ -63,7 +63,13 @@ None received
     * AOB: JP to get new help-desk member to contact Magda Roos (South Africa not Brazil as mentioned in meeting) to assist with ESRI service configuration. ~ **no progress**
 
 1. Technical updates and progress reports
-   * NM reports that most work has been in reviewing portal code prior to release as open source code.  Code to be released under CeCILL (https://en.wikipedia.org/wiki/CeCILL) licence.  BRGM would like a final review by BGS prior to release.
+   * NM reports that most work has been in reviewing portal code prior to release as open source code.  Code to be released under CeCILL (https://en.wikipedia.org/wiki/CeCILL) licence.  BRGM would like a final review by BGS prior to release. Still to work out how PULL requests with adding changes to deployed  portal code.  BRGM to liaise with BGS on who this would work in practice.
+   * NM hopes that this year will have a new feature rich updates
+   * JP reports no progress with MapProxy, OneGeology website is being revamped but nothing to show at the moment.
+   * JP reported that a digital twin workshop is planned for 11th February and all technical contacts would be invited.
+   * EL reported on the progress of the responsive web page (mobile app), that is being developed, work currently being done in reskinnning the code base and updating the gazetteer, with a beta release ready for the end of the FY.  Based on opensource tool/portal called TerriaMap software funded by by Australian Government. 
+
+
 
 1. Issues
 1. Requests for assistance
