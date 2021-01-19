@@ -67,11 +67,13 @@ None received
    * NM hopes that this year will have a new feature rich updates
    * JP reports no progress with MapProxy, OneGeology website is being revamped but nothing to show at the moment.
    * JP reported that a digital twin workshop is planned for 11th February and all technical contacts would be invited.
-   * EL reported on the progress of the responsive web page (mobile app), that is being developed, work currently being done in reskinnning the code base and updating the gazetteer, with a beta release ready for the end of the FY.  Based on opensource tool/portal called TerriaMap software funded by by Australian Government. 
-
-
+   * EL reported on the progress of the responsive web page (mobile app), that is being developed, work currently being done in reskinnning the code base and updating the gazetteer, with a beta release ready for the end of the FY.  Based on open source tool/portal called TerriaMap software funded by by Australian Government. 
 
 1. Issues
+   * SLD issues
+   
+   NM thinks issues may have been introduced on the addition of new functionality around the option to provide a copy of the applied SLD.  JP reports that not just the exported SLD but the also applied SLD.  
+
 1. Requests for assistance
 1. AOB
     * It was agreed the next meeting would be online in Spring; JP to send out a poll
