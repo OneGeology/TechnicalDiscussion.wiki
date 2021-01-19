@@ -4,7 +4,7 @@ To make it easier for both OneGeology help desk team and for service providers w
 Ideally, there will be some sort of logging/report storage, so progress can be monitored, or users can reference their report in any correspondence.
 
 ## User story / use cases
-1. At it's simplest a user enters a URL to the service (endpoint),  hits a button and gets a validation report in plain English that details pass/fail all checks.  
+1. At it's simplest a user enters a URL to the service (endpoint),  hits a button and gets a validation report in plain English that details pass/fail all checks. This could be an option on the existing OneGeology Portal "Import" tab which allows an unregistered service to be viewed in the Portal.
 1. At a more detailed level the user might add a link, the type of validation, add a service type, version, other details to tailor their validation.
 
 ## Enhancements
