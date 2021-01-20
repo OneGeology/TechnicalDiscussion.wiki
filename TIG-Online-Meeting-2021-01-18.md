@@ -57,7 +57,7 @@ None received
     * Portal: NM: change portal to ignore the parent geographic areas for services and maintain hierarchy in Portal itself. / https://github.com/OneGeology/TechnicalDiscussion/issues/33 ~ **no progress**   
     * Portal Statistics: NM to ensure that as well as current output also to include most common layers not automatically loaded, and a report of a selection of users showing good behaviour
     
-    NM reported hasn't yet produced reported that doesn't include the automatic layers, latest stats sent to VH for Quarterly and Yearly periods include only automatic layers.    
+    NM reported hasn't yet produced report that doesn't include the automatic layers, latest stats sent to VH for Quarterly and Yearly periods include only automatic layers.    
     
     * Portal Statistics: NM, to test using Google Analytics as well as current tool on the portal, so we can compare outputs. ~ **no progress**
     * AOB: JP to get new help-desk member to contact Magda Roos (South Africa not Brazil as mentioned in meeting) to assist with ESRI service configuration. ~ **no progress**
@@ -92,9 +92,9 @@ None received
 
     * regression issues
 
-    NM thinks the issue is only with backdrop layers that have a hardcoded version in the the URL, bit live loading from catalogue is now 1.3.0, Nm to double check.
+    NM thinks the issue is only with backdrop layers that have a hardcoded version in the the URL, but live loading from catalogue is now 1.3.0, NM to double check.
 
-    NM thinks that the KML issue is also related
+    NM thinks that the KML issue is also related, to hard coding of backdrops
 
     * No other issues were wanted to be discussed by any one on the call.
 
