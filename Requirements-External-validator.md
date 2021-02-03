@@ -27,7 +27,7 @@ Ideally, there will be some sort of logging/report storage, so progress can be m
 * For WMS, if supported for a layer being registered check the GetFeatureInfo response.
 
 ## Implementation
-Solution should be open source and easily configurable. Different aspects of the solution may be provided by different software. Could be an option on the existing OneGeology Portal "Import" tab which allows an unregistered service to be viewed in the Portal.
+Solution should be open source and easily configurable. Different aspects of the solution may be provided by different software. Could be an option on the existing OneGeology Portal "Import" tab which allows an unregistered service to be viewed in the Portal. Existing OGC Team Engine or INSPIRE ETF Validator platforms could be used either customised to include OneGeology Profile tests or perhaps just as standalone instances for checking the OGC service compliance aspect.
 
 ## Validation profiles
 ### OneGeology profile
