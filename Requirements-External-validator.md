@@ -34,8 +34,17 @@ Solution should be open source and easily configurable. Different aspects of the
 
 The essential requirement baked into OneGeology profile is that services **MUST** be valid according to the relevant OWS standard.  The service validator must therefore be able to check validity of the GetCapabilities response of the service.
 
+## Reference material
 
+WMS Profile together with accreditation rating criteria - http://www.onegeology.org/wmsCookbook/2.html
 
+One Geology Profile covering WMS, WFS and WCS services - <https://onegeology.github.io/documentation/providingdata.html#onegeology-profile> (This is intended to be the current version but there still needs to be some proof-reading. The version it is replacing <http://www.onegeology.org/service_provision/onegeology_profile.html> may still need to be consulted in some places where the content hasn't been transferred correctly.)
+
+A checklist style procedure that can be used by helpdesk staff when checking WMS services - <https://github.com/OneGeology/TechnicalDiscussion/wiki/WMS-validation-process-for-OneGeology-registration>
+
+The One Geology Portal (<http://portal.onegeology.org/OnegeologyGlobal/>) allows someone to provide a WMS or WCS service URL using the Datasets Import tab so that we can see whether the service works with the Portal. BRGM are also looking at some validation options to add to the Portal themselves.
+
+<https://github.com/OneGeology/TechnicalDiscussion/issues/13> is on looking into validation options so has a few notes.
 
 
 
