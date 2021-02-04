@@ -5,6 +5,7 @@ Ideally, there will be some sort of logging/report storage, so progress can be m
 
 ## User story / use cases
 1. At it's simplest a user enters a URL to the service (endpoint),  hits a button and gets a validation report in plain English that details pass/fail all checks.
+1. Useful feedback might be to show screenshots of where certain parts of the service metadata would appear in the One Geology Portal and catalogue.
 1. At a more detailed level the user might add a link, the type of validation, add a service type, version, other details to tailor their validation.
 
 ## Enhancements
