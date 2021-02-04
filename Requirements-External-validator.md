@@ -56,6 +56,7 @@ Fees: auto check it is not empty. If it is “none” case insensitive which is 
 Access constraints: similar to Fees can auto check it is not empty and prompt to confirm that it does have what profile requires.
 
 Service keywords: auto check includes OneGeology. Can auto-check for presence of MD* keywords with correct format and valid language and date’s (with dates in reasonable range) to pass (3 star?) or if not, prompt for optional adding.
+
 Contact Information: can auto-check that organisation isn’t empty. Beyond that, prompting for optional entries if other fields aren’t present. Data Provider is just the organisation part of this?
 
 Online resource: can auto-check that this isn’t empty and also that it isn’t the same as the service URL and probably that it is a valid http(s) URL (maybe that it is retrievable). Beyond that ask for confirmation that it is an appropriate URL.
