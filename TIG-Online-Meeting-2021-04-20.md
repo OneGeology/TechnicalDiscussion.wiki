@@ -20,7 +20,7 @@
 |USA|Reston|EDT|07:00-09:00|
 
 ## Invited
-80 technical contacts from the OneGeology administrative database (as of 19/01/2021)
+81 technical contacts from the OneGeology administrative database (as of 17/04/2021)
 
 ## Present / Accepted / Tentative
 * James Passmore (JP) ~ British Geological Survey (BGS)
