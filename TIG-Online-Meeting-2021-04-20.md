@@ -22,15 +22,41 @@
 ## Invited
 80 technical contacts from the OneGeology administrative database (as of 19/01/2021)
 
-## Present
+## Present / Accepted / Tentative
+* James Passmore (JP) ~ British Geological Survey (BGS)
+* Carlo Cipolloni (CC) ~ Istituto Superiore per la Protezione e la Ricerca Ambientale (ISPRA)
+* Carlos Mota (CM) ~ Serviço Geológico do Brasil (CRPM)
+* Lidia Quental (LQ) ~ Geological Survey of Portugal (LNEG)
+* Martin Schiegl (MS) ~ Geologische Bundesanstalt / Geological Survey of Austria (GSA)
+
+
 ## Apologies
+
 ## Agenda
 ### Minutes of last meeting
+Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki/TIG-Online-Meeting-2021-01-18
+
 ### Matters arising
 ### Technical updates and progress reports
+* Mobile app (demo?)
+* 
+
 ### Issues
+### Adding support for OGC API services
+Request by Eric Boisvert (NRCan/RNCan)
+
 ### Requests for assistance
+
 ### AOB
+
 ### Date of next meeting
+July/August online?
+
 ## Discussion
+
 ## Quick links
+* [Production portal](http://portal.onegeology.org/OnegeologyGlobal/)
+* [Staging portal](http://onegeology.brgm-rec.fr/mapClient/)
+* [Catalogue](http://onegeology-geonetwork.brgm.fr/geonetwork3/srv/eng/catalog.search#/home)
+* [Documentation](https://onegeology.github.io/documentation/)
+* [Open Issues](https://github.com/OneGeology/TechnicalDiscussion/issues?q=is%3Aopen+is%3Aissue)
