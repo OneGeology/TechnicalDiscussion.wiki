@@ -80,6 +80,8 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 
 ### Issues
 * SLD Issues (https://github.com/OneGeology/TechnicalDiscussion/labels/SLD%20and%20portrayal)
+* Regression (https://github.com/OneGeology/TechnicalDiscussion/labels/regression)
+
 
 ### Adding support for OGC API services
 Request by Eric Boisvert (NRCan/RNCan)
