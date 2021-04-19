@@ -37,6 +37,7 @@
 * Nicolas Mauroy (NM) ~ Bureau de recherches géologiques et minières (BRGM)
 * Grainne O'Shea (GO) ~ Geological Survey Ireland (GSI)
 * James Passmore (JP) ~ British Geological Survey (BGS)
+* Julio Pinho (JPI) ~ Serviço Geológico do Brasil (CRPM)
 * Lidia Quental (LQ) ~ Geological Survey of Portugal (LNEG)
 * Svea Rautenberg (SR) ~  British Geological Survey (BGS)
 * Magda Roos (MR) ~ Council for Geoscience (CGS)
