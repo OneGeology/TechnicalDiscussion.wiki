@@ -24,10 +24,10 @@
 
 ## Present / Accepted / Tentative
 * Yvonne Marfoa Anokwa (YA) ~ Ghana Geological Survey Authority (GGSA)
-* Eric Boisvert (EB) ~ Natural Resources Canada, Geological Survey of Canada (NRCan/RNCan) 
+* Eric Boisvert (EB) ~ Natural Resources Canada, Geological Survey of Canada (NRCan/RNCan)
 * Carlo Cipolloni (CC) ~ Istituto Superiore per la Protezione e la Ricerca Ambientale (ISPRA)
 * Eveniy Kavalenko (EK) ~ A P Karpinskey Russian Geological Research Institute (VSEGEI)
-* Arto Karttunen (AK) ~ Geological Survey of Finland (GTK) 
+* Arto Karttunen (AK) ~ Geological Survey of Finland (GTK)
 * Jóźwik Katarzyna (JK) ~ Polish Geological Institute - National Research Institute (PGI)
 * Edd Lewis (EL) ~ British Geological Survey (BGS)
 * José Román Hernández Manchado (JM) ~ Instituto Geolo´gico y Minero de España (IGME)
@@ -36,22 +36,18 @@
 * Grainne O'Shea (GO) ~ Geological Survey Ireland (GSI)
 * James Passmore (JP) ~ British Geological Survey (BGS)
 * Lidia Quental (LQ) ~ Geological Survey of Portugal (LNEG)
-* Magda Roos (MR) ~ Council for Geoscience
+* Magda Roos (MR) ~ Council for Geoscience (CGS)
 * Martin Schiegl (MSC) ~ Geologische Bundesanstalt / Geological Survey of Austria (GSA)
 * Frands Schjøth (FS) ~ Geological Survey of Denmark and Greenland (GEUS)
 * Marcus Sen (MS) ~ British Geological Survey (BGS)
 * Shinji Takarada (ST) ~ Research Institute of Earthquake and Volcano Geology (GSJ)
 * Franck Theeten (FT) ~ Royal Museum for Central Africa (RMCA)
 
-
 ## Apologies / Declined
 * John Brock ~ United States Geological Survey (USGS)
 * Rob van Ede ~ Geological Survey of the Netherlands (TNO)
 * Bjørn Ove Grøtan ~ Geological Survey of Norway (NGU)
 * Jouni Vuollo ~ Geological Survey of Finland (GTK)
-
-
-
 
 ## Agenda
 ### Minutes of last meeting
