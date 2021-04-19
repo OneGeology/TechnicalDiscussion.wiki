@@ -69,8 +69,9 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 * Technical updates: Review of portal code prior to release (BGS and BRGM to liaise)
 * Issues: NM will review SLD issues
 * Issues: JP and NM to discuss how to prioritise reported issues as part of their review of issues task
-* Issues: Automatic layers, NM to have a first stab and writing document to say which layers will automatically show
-
+* Issues: Automatic layers, NM to have a first stab at writing document to say which layers will automatically show
+* Requests for assistance: FS will start on trying to register a single service by contacting onegeologyhelp
+* Requests for assistance: JP to look at documentation to better highlight SLDs in new cookbook.
 
 
 ### Technical updates and progress reports
