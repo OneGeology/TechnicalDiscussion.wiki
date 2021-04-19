@@ -23,7 +23,7 @@
 81 technical contacts from the OneGeology administrative database (as of 17/04/2021)
 
 ## Present / Accepted / Tentative
-
+* Yvonne Marfoa Anokwa (YA) ~ Ghana Geological Survey Authority (GGSA)
 * Eric Boisvert (EB) ~ Natural Resources Canada, Geological Survey of Canada (NRCan/RNCan) 
 * Carlo Cipolloni (CC) ~ Istituto Superiore per la Protezione e la Ricerca Ambientale (ISPRA)
 * Eveniy Kavalenko (EK) ~ A P Karpinskey Russian Geological Research Institute (VSEGEI)
