@@ -58,6 +58,16 @@
 Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki/TIG-Online-Meeting-2021-01-18
 
 ### Matters arising
+#### Carried over
+* Issues Migration: JP and NM to do a second pass.
+* Portal: BRGM to look at validator requirements/options / https://github.com/OneGeology/TechnicalDiscussion/issues/13
+* Portal: NM: change portal to ignore the parent geographic areas for services and maintain hierarchy in Portal itself. / https://github.com/OneGeology/TechnicalDiscussion/issues/33
+* Portal Statistics: NM to ensure that as well as current output also to include most common layers not automatically loaded, and a report of a selection of users showing good behaviour
+* Portal Statistics: NM, to test using Google Analytics as well as current tool on the portal, so we can compare outputs.
+* AOB: JP to get new help-desk member to contact Magda Roos (South Africa not Brazil as mentioned in meeting) to assist with ESRI service configuration.
+#### Last meeting
+
+
 ### Technical updates and progress reports
 * Mobile app (demo?)
 * 
