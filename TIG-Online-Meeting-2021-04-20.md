@@ -66,6 +66,11 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 * Portal Statistics: NM, to test using Google Analytics as well as current tool on the portal, so we can compare outputs.
 * AOB: JP to get new help-desk member to contact Magda Roos (South Africa not Brazil as mentioned in meeting) to assist with ESRI service configuration.
 #### Last meeting
+* Technical updates: Review of portal code prior to release (BGS and BRGM to liaise)
+* Issues: NM will review SLD issues
+* Issues: JP and NM to discuss how to prioritise reported issues as part of their review of issues task
+* Issues: Automatic layers, NM to have a first stab and writing document to say which layers will automatically show
+
 
 
 ### Technical updates and progress reports
