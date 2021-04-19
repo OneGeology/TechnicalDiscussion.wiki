@@ -55,7 +55,7 @@ None received
     JP reported that BGS is also looking at external validator as a tool for people registering services (and has a requirements document at https://github.com/OneGeology/TechnicalDiscussion/wiki/Requirements-External-validator).  FS reports that he would welcome such a validator tool, and offer Greenland and Danish service(s) as a test. JP reported that they aim to do the work this FY, but not sure yet whether it could be part of the portal code itself.
 
     * Portal: NM: change portal to ignore the parent geographic areas for services and maintain hierarchy in Portal itself. / https://github.com/OneGeology/TechnicalDiscussion/issues/33 ~ **no progress**   
-    * Portal Statistics: NM to ensure that as well as current output also to include most common layers not automatically loaded, and a report of a selection of users showing good behaviour
+    * Portal Statistics: NM to ensure that as well as current output also to include most common layers not automatically loaded, and a report of a selection of users showing good behaviour ~ **ongoing**
     
     NM reported hasn't yet produced report that doesn't include the automatic layers, latest stats sent to VH for Quarterly and Yearly periods include only automatic layers.    
     
