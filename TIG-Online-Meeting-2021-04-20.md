@@ -79,7 +79,7 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 * 
 
 ### Issues
-* SLD Issues (https://github.com/OneGeology/TechnicalDiscussion/issues?q=is%3Aopen+is%3Aissue+label%3A"SLD+and+portrayal"
+* SLD Issues (https://github.com/OneGeology/TechnicalDiscussion/labels/SLD%20and%20portrayal)
 
 ### Adding support for OGC API services
 Request by Eric Boisvert (NRCan/RNCan)
