@@ -25,7 +25,7 @@
 ## Present / Accepted / Tentative
 * Yvonne Marfoa Anokwa (YA) ~ Ghana Geological Survey Authority (GGSA) (Yes)
 * Eric Boisvert (EB) ~ Natural Resources Canada, Geological Survey of Canada (NRCan/RNCan) (Yes)
-* Carlo Cipolloni (CC) ~ Istituto Superiore per la Protezione e la Ricerca Ambientale (ISPRA) (Yes)
+* Carlo Cipolloni (CC) ~ Istituto Superiore per la Protezione e la Ricerca Ambientale (ISPRA) (Part)
 * Hiran Dias (HD) ~ Serviço Geológico do Brasil (CRPM) (no)
 * Sverre Iversen (SI) ~ Geological Survey of Norway (NGU) (Yes)
 * Héryk Julien (HJ), Natural Resources Canada, Geological Survey of Canada (NRCan/RNCan) (Yes)
@@ -40,7 +40,7 @@
 * James Passmore (JP) ~ British Geological Survey (BGS) (Yes)
 * Julio Pinho (JPI) ~ Serviço Geológico do Brasil (CRPM) (Yes)
 * Svea Rautenberg (SR) ~ British Geological Survey (BGS) (Yes)
-* Magda Roos (MR) ~ Council for Geoscience (CGS) (From 12:50)
+* Magda Roos (MR) ~ Council for Geoscience (CGS) (Part)
 * Martin Schiegl (MSC) ~ Geologische Bundesanstalt / Geological Survey of Austria (GSA) (No)
 * Frands Schjøth (FS) ~ Geological Survey of Denmark and Greenland (GEUS) (Yes)
 * Marcus Sen (MS) ~ British Geological Survey (BGS) (Yes)
@@ -110,7 +110,7 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 
 * Requests for assistance: JP to look at documentation to better highlight SLDs in new cookbook.
 
-    * To be done. Example SLDs have been added to https://github.com/OneGeology/styles as well as referred to from cookbook.
+    * To be done. Example SLDs have been added to https://github.com/OneGeology/styles as well as referred to from cookbook. PGI still need to test.
 
 ### Technical updates and progress reports
 * Admin and help updates
