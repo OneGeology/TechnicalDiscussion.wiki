@@ -87,6 +87,18 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 Request by Eric Boisvert (NRCan/RNCan)
 
 ### Requests for assistance
+#### GeoServer Templating plugin
+We (BRGM) are launching another dev cycle with GeoSolutions to enrich GeoServer feature templating (1) module with XML aspects. The goal is to be able to do what we currently do with the app-schema module just by feeding a XML template in the feature templating module. 
+
+To share thoughts and, if you can free some time on the topic, test, push new needs/corner cases we may have forgotten so that the output of this work is useful to everyone.
+
+The rationale behind the app-schema module has been ‘abstracted’ so that GeoServer can connect to any relational data source without the need to provide an explicit mapping to a given application schema -> SMART data-loader module (2)
+
+Then, feature templating module allows in a “WYSIWYG” approach to specify the payload we want as an output.  This works already well on JSON-LD and GeoJSON. The idea now is to allow to the templating module to configure which GML we want; and also deal with HTML output which is broken in GeoServer when not exposing GeoServer “SimpleFeature”. Of course without losing the querying capacities (is not ‘just’ an XSLT on an output flow, it works both ways) and also the schema validation part should also work.
+
+[Feature templating](https://docs.geoserver.org/stable/en/user/community/features-templating/index.html)
+[SMART DataLoader](https://docs.geoserver.org/stable/en/user/community/smart-data-loader/index.html)
+[A EU webinar that was held by Geosolutions and DataCove on both those topics](https://joinup.ec.europa.eu/collection/elise-european-location-interoperability-solutions-e-government/event/elise-workshop-smart-data-loader-and-templating-geoserver)
 
 ### AOB
 
