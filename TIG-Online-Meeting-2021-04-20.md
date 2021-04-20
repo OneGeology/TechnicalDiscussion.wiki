@@ -156,6 +156,8 @@ Then, feature templating module allows in a “WYSIWYG” approach to specify th
 
 [A EU webinar that was held by Geosolutions and DataCove on both those topics](https://joinup.ec.europa.eu/collection/elise-european-location-interoperability-solutions-e-government/event/elise-workshop-smart-data-loader-and-templating-geoserver)
 
+This looks like it should replace current app-schema GeoServer plugin which we currently document for OneGeology. OneGeology needs to participate to ensure that this works for us.
+
 ### AOB
 
 ### Date of next meeting
