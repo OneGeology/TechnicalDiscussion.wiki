@@ -75,6 +75,7 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 
 
 ### Technical updates and progress reports
+* Admin and help updates
 * Portal updates
 * Mobile app (report and demo?)
 
