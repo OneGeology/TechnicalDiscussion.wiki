@@ -120,7 +120,7 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 
 * Portal updates
 
-    * New version has been released. Changes at https://github.com/OneGeology/OneGeology_Portal/wiki/Changelogs
+    * New version has been released. Changes documented at https://github.com/OneGeology/OneGeology_Portal/wiki/Changelogs. Includes directly finding WFS services and portraying them based on values of feature properties (for simple features). Automatically queries service to get possible values. Need to add to documentation. Can now construct shareable URL to display particular layer.
 
 * Mobile app (report and demo?)
 
