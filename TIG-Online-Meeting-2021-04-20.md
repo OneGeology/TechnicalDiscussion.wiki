@@ -27,6 +27,7 @@
 * Eric Boisvert (EB) ~ Natural Resources Canada, Geological Survey of Canada (NRCan/RNCan)
 * Carlo Cipolloni (CC) ~ Istituto Superiore per la Protezione e la Ricerca Ambientale (ISPRA)
 * Hiran Dias (HD) ~ Serviço Geológico do Brasil (CRPM)
+* Sverre Iversen (SI) ~ Geological Survey of Norway (NGU)
 * Héryk Julien (HJ), Natural Resources Canada, Geological Survey of Canada (NRCan/RNCan)
 * Eveniy Kavalenko (EK) ~ A P Karpinskey Russian Geological Research Institute (VSEGEI)
 * Arto Karttunen (AK) ~ Geological Survey of Finland (GTK)
@@ -38,8 +39,7 @@
 * Grainne O'Shea (GO) ~ Geological Survey Ireland (GSI)
 * James Passmore (JP) ~ British Geological Survey (BGS)
 * Julio Pinho (JPI) ~ Serviço Geológico do Brasil (CRPM)
-* Lidia Quental (LQ) ~ Geological Survey of Portugal (LNEG)
-* Svea Rautenberg (SR) ~  British Geological Survey (BGS)
+* Svea Rautenberg (SR) ~ British Geological Survey (BGS)
 * Magda Roos (MR) ~ Council for Geoscience (CGS)
 * Martin Schiegl (MSC) ~ Geologische Bundesanstalt / Geological Survey of Austria (GSA)
 * Frands Schjøth (FS) ~ Geological Survey of Denmark and Greenland (GEUS)
@@ -51,6 +51,7 @@
 * John Brock ~ United States Geological Survey (USGS)
 * Rob van Ede ~ Geological Survey of the Netherlands (TNO)
 * Bjørn Ove Grøtan ~ Geological Survey of Norway (NGU)
+* Lidia Quental (LQ) ~ Geological Survey of Portugal (LNEG)
 * Jouni Vuollo ~ Geological Survey of Finland (GTK)
 
 ## Agenda
