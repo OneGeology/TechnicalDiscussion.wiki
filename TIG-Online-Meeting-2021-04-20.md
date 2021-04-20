@@ -131,9 +131,12 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 * SLD Issues (https://github.com/OneGeology/TechnicalDiscussion/labels/SLD%20and%20portrayal)
 * Regression (https://github.com/OneGeology/TechnicalDiscussion/labels/regression)
 
+    * Didn't go through the individual issues during meeting.
 
 ### Adding support for OGC API services
 Request by Eric Boisvert (NRCan/RNCan)
+
+EB discussed the work GeoSciML working group is doing to think about a GeoJSON encoding. (https://github.com/opengeospatial/GeoSciML/tree/master/geojson). Modern OGC APIs don't absolutely require JSON encoding but it is generally expected. Focussing on GeoSciML-Lite first, some issues to resolve.
 
 ### Requests for assistance
 #### GeoServer Templating plugin
