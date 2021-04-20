@@ -40,7 +40,7 @@
 * James Passmore (JP) ~ British Geological Survey (BGS) (Yes)
 * Julio Pinho (JPI) ~ Serviço Geológico do Brasil (CRPM) (Yes)
 * Svea Rautenberg (SR) ~ British Geological Survey (BGS) (Yes)
-* Magda Roos (MR) ~ Council for Geoscience (CGS) (No)
+* Magda Roos (MR) ~ Council for Geoscience (CGS) (From 12:50)
 * Martin Schiegl (MSC) ~ Geologische Bundesanstalt / Geological Survey of Austria (GSA) (No)
 * Frands Schjøth (FS) ~ Geological Survey of Denmark and Greenland (GEUS) (Yes)
 * Marcus Sen (MS) ~ British Geological Survey (BGS) (Yes)
@@ -105,7 +105,12 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
     * Some layers are automatically shown (with automatic layers display option) depending on which part of the world you are looking at. We want to make the selection of these automatic layers transparent by documenting which have been chosen. Not ready yet.
 
 * Requests for assistance: FS will start on trying to register a single service by contacting onegeologyhelp
+
+    * To be done.
+
 * Requests for assistance: JP to look at documentation to better highlight SLDs in new cookbook.
+
+    * To be done.
 
 
 ### Technical updates and progress reports
