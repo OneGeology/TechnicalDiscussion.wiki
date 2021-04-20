@@ -114,10 +114,14 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 
 ### Technical updates and progress reports
 
-(JP reported - will send notes for minutes post-meeting.)
-
 * Admin and help updates
+
+    * (JP reported - will send notes for minutes post-meeting.)
+
 * Portal updates
+
+    * New version has been released. Changes at https://github.com/OneGeology/OneGeology_Portal/wiki/Changelogs
+
 * Mobile app (report and demo?)
 
 
