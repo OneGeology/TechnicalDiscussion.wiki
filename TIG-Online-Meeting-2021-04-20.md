@@ -140,6 +140,8 @@ EB discussed the work GeoSciML working group is doing to think about a GeoJSON e
 
 Shouldn't be too difficult for service providers to provide OGC API services (e.g. GeoServer can do this already) but it could be significant work to make Portal use these services?
 
+Discussed having a workshop to resolve these issues.
+
 ### Requests for assistance
 #### GeoServer Templating plugin
 We (BRGM) are launching another dev cycle with GeoSolutions to enrich GeoServer feature templating (1) module with XML aspects. The goal is to be able to do what we currently do with the app-schema module just by feeding a XML template in the feature templating module. 
@@ -156,7 +158,7 @@ Then, feature templating module allows in a “WYSIWYG” approach to specify th
 
 [A EU webinar that was held by Geosolutions and DataCove on both those topics](https://joinup.ec.europa.eu/collection/elise-european-location-interoperability-solutions-e-government/event/elise-workshop-smart-data-loader-and-templating-geoserver)
 
-This looks like it should replace current app-schema GeoServer plugin which we currently document for OneGeology. OneGeology needs to participate to ensure that this works for us.
+This looks like it should replace current app-schema GeoServer plugin which we currently document for OneGeology. OneGeology needs to participate to ensure that this works for us. If anyone is interested in evaluating this JP can put you in touch with the relevant people.
 
 ### AOB
 
