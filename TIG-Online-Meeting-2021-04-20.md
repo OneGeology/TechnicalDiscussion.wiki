@@ -49,8 +49,8 @@
 * Franck Theeten (FT) ~ Royal Museum for Central Africa (RMCA) (Yes)
 * JongGyu Han (JH) ~ KIGAM (added in meeting)
 * Jenna Shelton (JS) ~ USGS NCGMP (added in meeting)
-* Mesfin Gebremichael ~ African Minerals and Geoscience Centre (Part)
-* Kristine Asch (at end)
+* Mesfin Gebremichael (MG) ~ African Minerals and Geoscience Centre (Part)
+* Kristine Asch (KA) ~ BGR (at end)
 
 ## Apologies / Declined
 * John Brock ~ United States Geological Survey (USGS)
