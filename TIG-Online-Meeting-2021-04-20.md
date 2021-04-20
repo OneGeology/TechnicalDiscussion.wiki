@@ -68,7 +68,7 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 * Portal: BRGM to look at validator requirements/options / https://github.com/OneGeology/TechnicalDiscussion/issues/13
  * BRGM have put an initial demo on staging platform at https://onegeology.brgm-rec.fr/mapClient. There is a new tab called WMS validator which lists some rule evaluations for supplied URL. BGS have also been developing one internally. Need to look at both and decide best way forward. Will review after meeting and get comments on staging server version before moving to production portal.
 * Portal: NM: change portal to ignore the parent geographic areas for services and maintain hierarchy in Portal itself. / https://github.com/OneGeology/TechnicalDiscussion/issues/33
- * In progress. 
+ * In progress. Not ready to change instructions for adding geographic keywords in documentation yet. Discussed what sources of authority (ISO / UN) should be used for list of areas.
 * Portal Statistics: NM to ensure that as well as current output also to include most common layers not automatically loaded, and a report of a selection of users showing good behaviour
 * Portal Statistics: NM, to test using Google Analytics as well as current tool on the portal, so we can compare outputs.
 * AOB: JP to get new help-desk member to contact Magda Roos (South Africa not Brazil as mentioned in meeting) to assist with ESRI service configuration.
