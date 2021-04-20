@@ -136,7 +136,7 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 ### Adding support for OGC API services
 Request by Eric Boisvert (NRCan/RNCan)
 
-EB discussed the work GeoSciML working group is doing to think about a GeoJSON encoding. (https://github.com/opengeospatial/GeoSciML/tree/master/geojson). Modern OGC APIs don't absolutely require JSON encoding but it is generally expected. Focussing on GeoSciML-Lite first, some issues to resolve.
+EB discussed the work GeoSciML working group is doing to think about a GeoJSON encoding. (https://github.com/opengeospatial/GeoSciML/tree/master/geojson). Modern OGC APIs don't absolutely require JSON encoding but it is generally expected. Focussing on GeoSciML-Lite first, some issues to resolve. Does OneGeology have any views on requirements for this or future GeoSciML-Basic encodings. Can OneGeology members review the above link and comment.
 
 ### Requests for assistance
 #### GeoServer Templating plugin
