@@ -113,6 +113,9 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
     * To be done. Example SLDs have been added to https://github.com/OneGeology/styles as well as referred to from cookbook. PGI still need to test.
 
 ### Technical updates and progress reports
+
+(JP reported - will send notes for minutes post-meeting.)
+
 * Admin and help updates
 * Portal updates
 * Mobile app (report and demo?)
