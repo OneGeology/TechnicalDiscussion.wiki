@@ -30,6 +30,7 @@
 * Sverre Iversen (SI) ~ Geological Survey of Norway (NGU)
 * Héryk Julien (HJ), Natural Resources Canada, Geological Survey of Canada (NRCan/RNCan)
 * Eveniy Kavalenko (EK) ~ A P Karpinskey Russian Geological Research Institute (VSEGEI)
+* Eugene Kovalenko 
 * Arto Karttunen (AK) ~ Geological Survey of Finland (GTK)
 * Jóźwik Katarzyna (JK) ~ Polish Geological Institute - National Research Institute (PGI)
 * Edd Lewis (EL) ~ British Geological Survey (BGS)
@@ -44,6 +45,7 @@
 * Martin Schiegl (MSC) ~ Geologische Bundesanstalt / Geological Survey of Austria (GSA)
 * Frands Schjøth (FS) ~ Geological Survey of Denmark and Greenland (GEUS)
 * Marcus Sen (MS) ~ British Geological Survey (BGS)
+* Urszula Stepien (US) ~ Polish Geological Institute - National Research Institute (PGI)
 * Shinji Takarada (ST) ~ Research Institute of Earthquake and Volcano Geology (GSJ)
 * Franck Theeten (FT) ~ Royal Museum for Central Africa (RMCA)
 
