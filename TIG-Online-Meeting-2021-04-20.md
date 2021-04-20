@@ -75,8 +75,9 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 
 
 ### Technical updates and progress reports
-* Mobile app (demo?)
-* 
+* Portal updates
+* Mobile app (report and demo?)
+
 
 ### Issues
 * SLD Issues (https://github.com/OneGeology/TechnicalDiscussion/labels/SLD%20and%20portrayal)
