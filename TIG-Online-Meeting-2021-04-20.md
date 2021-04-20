@@ -49,6 +49,7 @@
 * Franck Theeten (FT) ~ Royal Museum for Central Africa (RMCA) (Yes)
 * JongGyu Han (JH) ~ KIGAM (added in meeting)
 * Jenna Shelton (JS) ~ USGS NCGMP (added in meeting)
+* Mesfin Gebremichael ~ African Minerals and Geoscience Centre (Part)
 
 ## Apologies / Declined
 * John Brock ~ United States Geological Survey (USGS)
@@ -124,6 +125,7 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 
 * Mobile app (report and demo?)
 
+    * EL demoed a mobile friendly portal using TerriaMap library. Not yet available externally but will do and will put code on GitHub. JH noted TerriaMap used also in KIGAM.
 
 ### Issues
 * SLD Issues (https://github.com/OneGeology/TechnicalDiscussion/labels/SLD%20and%20portrayal)
