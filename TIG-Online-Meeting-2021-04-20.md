@@ -97,7 +97,13 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
     * Some have been resolved, others underway.
 
 * Issues: JP and NM to discuss how to prioritise reported issues as part of their review of issues task
+
+    * Not done yet. NM has added a "fixed in staging" label to issues to flag which should be ready to move to production platform.
+
 * Issues: Automatic layers, NM to have a first stab at writing document to say which layers will automatically show
+
+    * Some layers are automatically shown (with automatic layers display option) depending on which part of the world you are looking at. We want to make the selection of these automatic layers transparent by documenting which have been chosen. Not ready yet.
+
 * Requests for assistance: FS will start on trying to register a single service by contacting onegeologyhelp
 * Requests for assistance: JP to look at documentation to better highlight SLDs in new cookbook.
 
