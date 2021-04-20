@@ -138,6 +138,8 @@ Request by Eric Boisvert (NRCan/RNCan)
 
 EB discussed the work GeoSciML working group is doing to think about a GeoJSON encoding. (https://github.com/opengeospatial/GeoSciML/tree/master/geojson). Modern OGC APIs don't absolutely require JSON encoding but it is generally expected. Focussing on GeoSciML-Lite first, some issues to resolve. Does OneGeology have any views on requirements for this or future GeoSciML-Basic encodings. Can OneGeology members review the above link and comment.
 
+Shouldn't be too difficult for service providers to provide OGC API services (e.g. GeoServer can do this already) but it could be significant work to make Portal use these services?
+
 ### Requests for assistance
 #### GeoServer Templating plugin
 We (BRGM) are launching another dev cycle with GeoSolutions to enrich GeoServer feature templating (1) module with XML aspects. The goal is to be able to do what we currently do with the app-schema module just by feeding a XML template in the feature templating module. 
