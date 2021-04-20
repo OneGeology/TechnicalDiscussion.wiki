@@ -50,6 +50,7 @@
 * JongGyu Han (JH) ~ KIGAM (added in meeting)
 * Jenna Shelton (JS) ~ USGS NCGMP (added in meeting)
 * Mesfin Gebremichael ~ African Minerals and Geoscience Centre (Part)
+* Kristine Asch (at end)
 
 ## Apologies / Declined
 * John Brock ~ United States Geological Survey (USGS)
