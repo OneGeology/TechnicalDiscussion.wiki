@@ -24,7 +24,7 @@
 
 ## Present / Accepted / Tentative
 * Yvonne Marfoa Anokwa (YA) ~ Ghana Geological Survey Authority (GGSA) (Yes)
-* Eric Boisvert (EB) ~ Natural Resources Canada, Geological Survey of Canada (NRCan/RNCan)
+* Eric Boisvert (EB) ~ Natural Resources Canada, Geological Survey of Canada (NRCan/RNCan) (Yes)
 * Carlo Cipolloni (CC) ~ Istituto Superiore per la Protezione e la Ricerca Ambientale (ISPRA) (Yes)
 * Hiran Dias (HD) ~ Serviço Geológico do Brasil (CRPM) (no)
 * Sverre Iversen (SI) ~ Geological Survey of Norway (NGU) (Yes)
@@ -34,7 +34,7 @@
 * Jóźwik Katarzyna (JK) ~ Polish Geological Institute - National Research Institute (PGI) (Yes)
 * Edd Lewis (EL) ~ British Geological Survey (BGS) (Yes)
 * José Román Hernández Manchado (JM) ~ Instituto Geolo´gico y Minero de España (IGME) (No)
-* Carlos Mota (CM) ~ Serviço Geológico do Brasil (CRPM) (No)
+* Carlos Mota (CM) ~ Serviço Geológico do Brasil (CRPM) (Yes)
 * Nicolas Mauroy (NM) ~ Bureau de recherches géologiques et minières (BRGM) (Yes)
 * Grainne O'Shea (GO) ~ Geological Survey Ireland (GSI) (No)
 * James Passmore (JP) ~ British Geological Survey (BGS) (Yes)
@@ -46,9 +46,9 @@
 * Marcus Sen (MS) ~ British Geological Survey (BGS) (Yes)
 * Urszula Stepien (US) ~ Polish Geological Institute - National Research Institute (PGI) (Yes)
 * Shinji Takarada (ST) ~ Research Institute of Earthquake and Volcano Geology (GSJ) (Yes)
-* Franck Theeten (FT) ~ Royal Museum for Central Africa (RMCA) (No)
+* Franck Theeten (FT) ~ Royal Museum for Central Africa (RMCA) (Yes)
 * JongGyu Han (JH) ~ KIGAM (added in meeting)
-* 
+* Jenna Shelton (JS) ~ USGS NCGMP (added in meeting)
 
 ## Apologies / Declined
 * John Brock ~ United States Geological Survey (USGS)
