@@ -110,8 +110,7 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 
 * Requests for assistance: JP to look at documentation to better highlight SLDs in new cookbook.
 
-    * To be done.
-
+    * To be done. Example SLDs have been added to https://github.com/OneGeology/styles as well as referred to from cookbook.
 
 ### Technical updates and progress reports
 * Admin and help updates
