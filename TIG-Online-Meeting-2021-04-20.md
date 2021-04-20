@@ -23,31 +23,32 @@
 81 technical contacts from the OneGeology administrative database (as of 17/04/2021)
 
 ## Present / Accepted / Tentative
-* Yvonne Marfoa Anokwa (YA) ~ Ghana Geological Survey Authority (GGSA)
+* Yvonne Marfoa Anokwa (YA) ~ Ghana Geological Survey Authority (GGSA) (Yes)
 * Eric Boisvert (EB) ~ Natural Resources Canada, Geological Survey of Canada (NRCan/RNCan)
-* Carlo Cipolloni (CC) ~ Istituto Superiore per la Protezione e la Ricerca Ambientale (ISPRA)
-* Hiran Dias (HD) ~ Serviço Geológico do Brasil (CRPM)
-* Sverre Iversen (SI) ~ Geological Survey of Norway (NGU)
-* Héryk Julien (HJ), Natural Resources Canada, Geological Survey of Canada (NRCan/RNCan)
-* Eveniy Kavalenko (EK) ~ A P Karpinskey Russian Geological Research Institute (VSEGEI)
-* Eugene Kovalenko 
-* Arto Karttunen (AK) ~ Geological Survey of Finland (GTK)
-* Jóźwik Katarzyna (JK) ~ Polish Geological Institute - National Research Institute (PGI)
-* Edd Lewis (EL) ~ British Geological Survey (BGS)
-* José Román Hernández Manchado (JM) ~ Instituto Geolo´gico y Minero de España (IGME)
-* Carlos Mota (CM) ~ Serviço Geológico do Brasil (CRPM)
-* Nicolas Mauroy (NM) ~ Bureau de recherches géologiques et minières (BRGM)
-* Grainne O'Shea (GO) ~ Geological Survey Ireland (GSI)
-* James Passmore (JP) ~ British Geological Survey (BGS)
-* Julio Pinho (JPI) ~ Serviço Geológico do Brasil (CRPM)
-* Svea Rautenberg (SR) ~ British Geological Survey (BGS)
-* Magda Roos (MR) ~ Council for Geoscience (CGS)
-* Martin Schiegl (MSC) ~ Geologische Bundesanstalt / Geological Survey of Austria (GSA)
-* Frands Schjøth (FS) ~ Geological Survey of Denmark and Greenland (GEUS)
-* Marcus Sen (MS) ~ British Geological Survey (BGS)
-* Urszula Stepien (US) ~ Polish Geological Institute - National Research Institute (PGI)
-* Shinji Takarada (ST) ~ Research Institute of Earthquake and Volcano Geology (GSJ)
-* Franck Theeten (FT) ~ Royal Museum for Central Africa (RMCA)
+* Carlo Cipolloni (CC) ~ Istituto Superiore per la Protezione e la Ricerca Ambientale (ISPRA) (Yes)
+* Hiran Dias (HD) ~ Serviço Geológico do Brasil (CRPM) (no)
+* Sverre Iversen (SI) ~ Geological Survey of Norway (NGU) (Yes)
+* Héryk Julien (HJ), Natural Resources Canada, Geological Survey of Canada (NRCan/RNCan) (Yes)
+* Eveniy Kavalenko (Eugene Kovalenko) (EK) ~ A P Karpinskey Russian Geological Research Institute (VSEGEI) (Yes)
+* Arto Karttunen (AK) ~ Geological Survey of Finland (GTK) (Yes)
+* Jóźwik Katarzyna (JK) ~ Polish Geological Institute - National Research Institute (PGI) (Yes)
+* Edd Lewis (EL) ~ British Geological Survey (BGS) (Yes)
+* José Román Hernández Manchado (JM) ~ Instituto Geolo´gico y Minero de España (IGME) (No)
+* Carlos Mota (CM) ~ Serviço Geológico do Brasil (CRPM) (No)
+* Nicolas Mauroy (NM) ~ Bureau de recherches géologiques et minières (BRGM) (Yes)
+* Grainne O'Shea (GO) ~ Geological Survey Ireland (GSI) (No)
+* James Passmore (JP) ~ British Geological Survey (BGS) (Yes)
+* Julio Pinho (JPI) ~ Serviço Geológico do Brasil (CRPM) (Yes)
+* Svea Rautenberg (SR) ~ British Geological Survey (BGS) (Yes)
+* Magda Roos (MR) ~ Council for Geoscience (CGS) (No)
+* Martin Schiegl (MSC) ~ Geologische Bundesanstalt / Geological Survey of Austria (GSA) (No)
+* Frands Schjøth (FS) ~ Geological Survey of Denmark and Greenland (GEUS) (Yes)
+* Marcus Sen (MS) ~ British Geological Survey (BGS) (Yes)
+* Urszula Stepien (US) ~ Polish Geological Institute - National Research Institute (PGI) (Yes)
+* Shinji Takarada (ST) ~ Research Institute of Earthquake and Volcano Geology (GSJ) (Yes)
+* Franck Theeten (FT) ~ Royal Museum for Central Africa (RMCA) (No)
+* JongGyu Han (JH) ~ KIGAM (added in meeting)
+* 
 
 ## Apologies / Declined
 * John Brock ~ United States Geological Survey (USGS)
@@ -63,8 +64,11 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 ### Matters arising
 #### Carried over
 * Issues Migration: JP and NM to do a second pass.
+ * In progress, still updating. Some issues have been closed. NM will carry on.
 * Portal: BRGM to look at validator requirements/options / https://github.com/OneGeology/TechnicalDiscussion/issues/13
+ * BRGM have put an initial demo on staging platform at https://onegeology.brgm-rec.fr/mapClient. There is a new tab called WMS validator which lists some rule evaluations for supplied URL. BGS have also been developing one internally. Need to look at both and decide best way forward. Will review after meeting and get comments on staging server version before moving to production portal.
 * Portal: NM: change portal to ignore the parent geographic areas for services and maintain hierarchy in Portal itself. / https://github.com/OneGeology/TechnicalDiscussion/issues/33
+ * In progress. 
 * Portal Statistics: NM to ensure that as well as current output also to include most common layers not automatically loaded, and a report of a selection of users showing good behaviour
 * Portal Statistics: NM, to test using Google Analytics as well as current tool on the portal, so we can compare outputs.
 * AOB: JP to get new help-desk member to contact Magda Roos (South Africa not Brazil as mentioned in meeting) to assist with ESRI service configuration.
