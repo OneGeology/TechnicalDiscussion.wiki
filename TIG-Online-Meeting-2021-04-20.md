@@ -120,7 +120,7 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 
 * Portal updates
 
-    * New version has been released. Changes documented at https://github.com/OneGeology/OneGeology_Portal/wiki/Changelogs. Highlights include directly finding WFS services and portraying them based on values of feature properties (for simple features). Will look at listing WFS directly in next. Automatically queries service to get possible values. Need to add to documentation. Can now construct shareable URL to display particular layer. New "Open Topo Map" base map added.
+    * New version has been released. Changes documented at https://github.com/OneGeology/OneGeology_Portal/wiki/Changelogs. Highlights include directly finding WFS services and portraying them based on values of feature properties (for simple features). Will look at listing WFS directly in list of layers next. Automatically queries service to get possible values. Need to add to documentation. Can now construct shareable URL to display particular layer. New "Open Topo Map" base map added.
 
 * Mobile app (report and demo?)
 
