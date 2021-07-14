@@ -162,6 +162,7 @@ This looks like it should replace current app-schema GeoServer plugin which we c
 
 ### Date of next meeting
 July/August online?
+Next meeting will be [12th August 2021](https://github.com/OneGeology/TechnicalDiscussion/wiki/TIG-Online-Meeting-2021-08-12)
 
 ## Discussion
 
