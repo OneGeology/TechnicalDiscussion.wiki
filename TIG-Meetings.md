@@ -9,3 +9,4 @@ Meeting details and notes taken during and edited just after the meetings are he
 ## 2021
 * [[18th January 2021 online meeting|TIG-Online-Meeting-2021-01-18]]
 * [[20th April 2021 online meeting|TIG-Online-Meeting-2021-04-20]]
+* [[12th August 2021 online meeting|TIG-Online-Meeting-2021-08-12]]
