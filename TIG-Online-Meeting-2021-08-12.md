@@ -72,20 +72,20 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 1. JP to look at documentation to better highlight SLDs in new cookbook.
 
 ### Technical updates and progress reports
-* Admin and help updates
+1. Admin and help updates
    * Request for comments on current cookbook documentation  ~ https://onegeology.github.io/documentation/index.html
-* Portal updates
-* Mobile app
-* Open sourcing the portal code
-* Digital Twins
+1. Portal updates
+1. Mobile app
+1. Open sourcing the portal code
+1. Digital Twins
 
 https://github.com/OneGeology/TechnicalDiscussion/wiki/OneGeology-Digital-Twin-Working-Group-Terms-of-Reference-objectives-(draft-for-comment)
 
 Related issue ~ https://github.com/OneGeology/TechnicalDiscussion/issues/39
 
-* Adding support for OGC API services
-* GeoSciML GeoJSON encoding, workshop?
-* GeoServer Templating plugin
+6. Adding support for OGC API services
+1. GeoSciML GeoJSON encoding, workshop?
+1. GeoServer Templating plugin
 
 ### Issues
 
