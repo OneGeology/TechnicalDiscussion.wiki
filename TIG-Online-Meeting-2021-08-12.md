@@ -82,6 +82,8 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 
 https://github.com/OneGeology/TechnicalDiscussion/wiki/OneGeology-Digital-Twin-Working-Group-Terms-of-Reference-objectives-(draft-for-comment)
 
+Related issue ~ https://github.com/OneGeology/TechnicalDiscussion/issues/39
+
 ### Issues
 
 ### Requests for assistance
