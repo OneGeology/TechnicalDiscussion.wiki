@@ -30,7 +30,7 @@
 * Héryk Julien (HJ), Natural Resources Canada, Geological Survey of Canada (NRCan/RNCan) (Yes)
 * Eveniy Kavalenko (Eugene Kovalenko) (EK) ~ A P Karpinskey Russian Geological Research Institute (VSEGEI) (Yes)
 * Arto Karttunen (AK) ~ Geological Survey of Finland (GTK) (Yes)
-* Jóźwik Katarzyna (JK) ~ Polish Geological Institute - National Research Institute (PGI) (Yes)
+* Katarzyna Jóźwik (KJ) ~ Polish Geological Institute - National Research Institute (PGI) (Yes)
 * Edd Lewis (EL) ~ British Geological Survey (BGS) (Yes)
 * Carlos Mota (CM) ~ Serviço Geológico do Brasil (CRPM) (Yes)
 * Nicolas Mauroy (NM) ~ Bureau de recherches géologiques et minières (BRGM) (Yes)
