@@ -42,6 +42,7 @@
 * Marcus Sen (MS) ~ British Geological Survey (BGS)
 * Jenna Shelton (JS) ~ United States Geological Survey ~ NCGMP (USGS)
 * Viktor Snezhko (VS) ~ A P Karpinskey Russian Geological Research Institute (VSEGEI)
+* Franck Theeten (FT) ~ 
 * David Soller (DS) ~ United States Geological Survey (USGS)
 * Shinji Takarada (ST) ~ Research Institute of Earthquake and Volcano Geology (GSJ)
 
