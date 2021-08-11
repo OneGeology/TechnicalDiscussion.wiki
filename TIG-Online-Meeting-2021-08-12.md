@@ -53,7 +53,7 @@
 * Lidia Quental ~ Geological Survey of Portugal (LNEG)
 
 ### Minutes of last meeting
-Minutes of last meeting ~ 
+Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki/TIG-Online-Meeting-2021-04-20
 
 ### Matters arising
 #### Carried over
@@ -67,6 +67,7 @@ Minutes of last meeting ~
 ### AOB
 
 ### Date of next meeting
+December 2021?
 
 ## Quick links
 * [Production portal](http://portal.onegeology.org/OnegeologyGlobal/)
