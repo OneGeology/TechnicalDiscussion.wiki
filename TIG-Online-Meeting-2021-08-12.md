@@ -42,7 +42,7 @@
 * Marcus Sen (MS) ~ British Geological Survey (BGS)
 * Jenna Shelton (JS) ~ United States Geological Survey ~ NCGMP (USGS)
 * Viktor Snezhko (VS) ~ A P Karpinskey Russian Geological Research Institute (VSEGEI)
-* Franck Theeten (FT) ~ 
+* Franck Theeten (FT) ~ Africa Museum
 * David Soller (DS) ~ United States Geological Survey (USGS)
 * Shinji Takarada (ST) ~ Research Institute of Earthquake and Volcano Geology (GSJ)
 
@@ -62,6 +62,8 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 
 ### Technical updates and progress reports
 * Admin and help updates
+   * Request for comments on current cookbook documentation  ~ https://onegeology.github.io/documentation/index.html
+
 * Portal updates
 * Mobile app
 * Open sourcing the portal code
