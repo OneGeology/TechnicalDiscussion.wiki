@@ -93,18 +93,33 @@ Related issue ~ https://github.com/OneGeology/TechnicalDiscussion/issues/39
 
 ### AOB
 1. OGC [Geoscience.DWG] Invitation to a joint technical seminar on geoscience ontology and knowledge graph : September 9, 2021, 10 UTC
+
+For _Members and friends of relevant CGI, DDE, and Loop working groups, as well as within partners such as OGC, OneGeology, and CGMW_:
+
 > Draft agenda
+
 > 1000 UTC          Opening remarks by partner agencies arranged by Harvey Thorleifson
+
 > 1015 UTC          CGI overview arranged by Mark Rattenbury, focus on GeoSciML Lite Ontology
+
 > 1030 UTC          Brief questions
+
 > 1035 UTC          DDE overview arranged by Zhang Minghua, focus on Knowledge System/Graph
+
 > 1050 UTC          Brief questions
+
 > 1055 UTC          Loop overview arranged by Boyan Brodaric, focus on GeoScience Ontology
+
 > 1110 UTC          Brief questions
+
 > 1115 UTC          Panel discussion – supplementary comments by each speaker
+
 > 1135 UTC          General discussion
+
 > 1155 UTC          Focus on coordination and next steps
+
 > 1215 UTC          Summary and wrap-up
+
 > 1230 UTC          Adjourn
 
 
