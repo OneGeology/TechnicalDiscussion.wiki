@@ -182,6 +182,18 @@ Next meeting will be [12th August 2021](https://github.com/OneGeology/TechnicalD
 
 ## Actions
 
+1. Action NM to progress issues migration
+(https://github.com/OneGeology/TechnicalDiscussion/issues?q=is%3Aopen+is%3Aissue+label%3Amigrated)
+1. Action NM to change portal to ignore the parent geographic areas for services and maintain hierarchy in Portal itself. 
+(https://github.com/OneGeology/TechnicalDiscussion/issues/33)
+1. Action NM to ensure that as well as current output also to include most common layers not automatically loaded, and a report of a selection of users showing good behaviour
+1. Action NM, to test using Google Analytics as well as current tool on the portal, so we can compare outputs.
+1. Action BGS to review portal code prior to release
+1. Action NM to review SLD issues
+1. Action JP and NM to discuss how to prioritise reported issues as part of their review of issues task
+1. Action NM to have a first stab at writing document to say which layers will automatically show
+1. Action JP to look at documentation to better highlight SLDs in new cookbook.
+
 ## Quick links
 * [Production portal](http://portal.onegeology.org/OnegeologyGlobal/)
 * [Staging portal](http://onegeology.brgm-rec.fr/mapClient/)
