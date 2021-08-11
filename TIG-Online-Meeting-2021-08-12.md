@@ -81,6 +81,18 @@ https://github.com/OneGeology/TechnicalDiscussion/wiki/OneGeology-Digital-Twin-W
 December 2021?
 
 ## Actions
+1. NM to progress issues migration
+(https://github.com/OneGeology/TechnicalDiscussion/issues?q=is%3Aopen+is%3Aissue+label%3Amigrated)
+1. NM to change portal to ignore the parent geographic areas for services and maintain hierarchy in Portal itself. 
+(https://github.com/OneGeology/TechnicalDiscussion/issues/33)
+1. NM to ensure that as well as current output also to include most common layers not automatically loaded, and a report of a selection of users showing good behaviour
+1. NM, to test using Google Analytics as well as current tool on the portal, so we can compare outputs.
+1. BGS to review portal code prior to release
+1. NM to review SLD issues
+1. JP and NM to discuss how to prioritise reported issues as part of their review of issues task
+1. NM to have a first stab at writing document to say which layers will automatically show
+1. FS will start on trying to register a single service by contacting onegeologyhelp
+1. JP to look at documentation to better highlight SLDs in new cookbook.
 
 ## Quick links
 * [Production portal](http://portal.onegeology.org/OnegeologyGlobal/)
