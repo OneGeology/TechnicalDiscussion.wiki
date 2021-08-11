@@ -111,10 +111,27 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
     * To be done. Example SLDs have been added to https://github.com/OneGeology/styles as well as referred to from cookbook. PGI still need to test.
 
 ### Technical updates and progress reports
+* Digital Twins 
+    * Workshop  took place on 11 Feb 2021, 46 delegates, Presentations had been given by TNO, ANDRA (French national radioactive waste management agency) and AARNet (Australia’s Academic and Research Network)
+
+    * Agenda: http://www.onegeology.org/docs/workshops/OneGeology-Digital-Twin-Workshop-agenda.pdf
+    * Notes: http://www.onegeology.org/docs/workshops/OneGeology-Digital-Twin-Workshop.pdf
+
+    * The main conclusion from the day was that OneGeology should indeed be involved in Digital Twins, and that this  message should be fed back to the OneGeology Strategic Steering Committee (OSSC) at their next meeting.
 
 * Admin and help updates
+    * JP reports no progress with MapProxy, OneGeology website is being revamped but nothing to show at the moment (No updates)
+    * JP reported the following activities 
+        * Contact has been made with those registering details to provide data, from organizations in Tunisia, Germany, Turkey, France, Algeria, India.
+        * A request was made by Brazil to look at getting new services up. This is being used as a training exercise with our new BGS help desk member
+        * Meeting with South Africa was held to discuss getting the South Africa, Botswana, Mozambique and SADC data and services back online (migrating from mapserver to ArcGIS).
+        * Request received from a commercial educator on how to use services (Geofieldwork Ltd provides high quality, residential fieldwork for GCSE, iGCSE, A Level, IBDP and Scottish Higher Level Geography and Geology in the UK and Spain. )
+        * Links to geology content supplied by members of public have been added to the web site
+        * Replied to requests for Greek data from 'Laboratory of Forest Management and Economics Institute of Mediterranean and Forest Ecosystems Hellenic Agricultural Organization'
+        * There have been requests for global soil data. JP suggested members consider if access to soils data should be provided
+        * Requests have been received for data download and data use from a Chinese researcher
+      * BGS had two developers working to create a Python API to the internal management database, with HTML/JavaScript front end, to help Admin better manage requests by new potential members wishing to be involved in OneGeology. Previously, data was viewed in a static form page which made it difficult to manage responses.
 
-    * (JP reported - will send notes for minutes post-meeting.)
 
 * Portal updates
 
