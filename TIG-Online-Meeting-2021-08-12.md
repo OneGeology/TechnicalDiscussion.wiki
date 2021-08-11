@@ -52,11 +52,12 @@
 * Sophie Preteseille ~ Geological Survey Ireland
 * Lidia Quental ~ Geological Survey of Portugal (LNEG)
 
+## Agenda
 ### Minutes of last meeting
 Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki/TIG-Online-Meeting-2021-04-20
 
 ### Matters arising
-#### Carried over
+### Carried over
 
 ### Technical updates and progress reports
 * Admin and help updates
@@ -75,6 +76,8 @@ https://github.com/OneGeology/TechnicalDiscussion/wiki/OneGeology-Digital-Twin-W
 
 ### Date of next meeting
 December 2021?
+
+## Actions
 
 ## Quick links
 * [Production portal](http://portal.onegeology.org/OnegeologyGlobal/)
