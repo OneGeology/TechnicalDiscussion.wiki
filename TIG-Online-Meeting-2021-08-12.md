@@ -41,6 +41,7 @@
 * Frands Schjøth (FS) ~ Geological Survey of Denmark and Greenland (GEUS)
 * Marcus Sen (MS) ~ British Geological Survey (BGS)
 * Jenna Shelton (JS) ~ United States Geological Survey ~ NCGMP (USGS)
+* Viktor Snezhko (VS) ~ A P Karpinskey Russian Geological Research Institute (VSEGEI)
 * David Soller (DS) ~ United States Geological Survey ~ NCGMP (USGS)
 * Shinji Takarada (ST) ~ Research Institute of Earthquake and Volcano Geology (GSJ)
 
