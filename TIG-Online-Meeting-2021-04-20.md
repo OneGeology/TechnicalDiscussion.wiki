@@ -147,7 +147,7 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 
     * Didn't go through the individual issues during meeting.
 
-### Adding support for OGC API services
+#### Adding support for OGC API services
 Request by Eric Boisvert (NRCan/RNCan)
 
 EB discussed the work GeoSciML working group is doing to think about a GeoJSON encoding. (https://github.com/opengeospatial/GeoSciML/tree/master/geojson). Modern OGC APIs don't absolutely require JSON encoding but it is generally expected. Focussing on GeoSciML-Lite first, some issues to resolve. Does OneGeology have any views on requirements for this or future GeoSciML-Basic encodings. Can OneGeology members review the above link and comment.
@@ -180,7 +180,7 @@ This looks like it should replace current app-schema GeoServer plugin which we c
 July/August online?
 Next meeting will be [12th August 2021](https://github.com/OneGeology/TechnicalDiscussion/wiki/TIG-Online-Meeting-2021-08-12)
 
-## Discussion
+## Actions
 
 ## Quick links
 * [Production portal](http://portal.onegeology.org/OnegeologyGlobal/)
@@ -188,3 +188,4 @@ Next meeting will be [12th August 2021](https://github.com/OneGeology/TechnicalD
 * [Catalogue](http://onegeology-geonetwork.brgm.fr/geonetwork3/srv/eng/catalog.search#/home)
 * [Documentation](https://onegeology.github.io/documentation/)
 * [Open Issues](https://github.com/OneGeology/TechnicalDiscussion/issues?q=is%3Aopen+is%3Aissue)
+
