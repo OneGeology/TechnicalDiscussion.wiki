@@ -36,7 +36,7 @@
 * James Passmore (JP) ~ British Geological Survey (BGS)
 * Julio Pinho (JPI) ~ Serviço Geológico do Brasil (CRPM)
 * Svea Rautenberg (SR) ~ British Geological Survey (BGS)
-* Oliver Raymond (OR) ~ 
+* Oliver Raymond (OR) ~ Geoscience Australia
 * Martin Schiegl (MS) ~ Geologische Bundesanstalt / Geological Survey of Austria 
 * Frands Schjøth (FS) ~ Geological Survey of Denmark and Greenland (GEUS)
 * Marcus Sen (MS) ~ British Geological Survey (BGS)
@@ -59,6 +59,9 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 #### Carried over
 
 ### Technical updates and progress reports
+#### Open sourcing the portal code
+#### Digital Twins
+
 
 ### Issues
 
