@@ -4,6 +4,20 @@
 
 |Region|City|Zone|Meeting|
 |------|----|----|-------|
+|Australia|Canberra|AEST|20:00-22:00|
+|Brazil|Rio de Janeiro|BRT|07:00-09:00|
+|Canada|Ottawa|EDT|06:00-08:00|
+|Finland|Rovaniemi (use Helsinki)|EEST|13:00-15:00|
+|France|Orleans|CEST|12:00-14:00|
+|Ireland|Dublin|IST|11:00-13:00|
+|Japan|Tsukuba (use Tokyo)|JST|19:00-21:00|
+|Korea|Daejeon (use Seoul)|KST|29:00-21:00|
+|Netherlands|(use Amsterdam)|CEST|12:00-14:00|
+|Portugal|(use Lisbon)|WEST|11:00-13:00|
+|Russia|Saint Petersburg|MSK|13:00-15:00|
+|Sweden|Uppsala|CEST|12:00-14:00|
+|UK|Nottingham|BST|11:00-13:00|
+|USA|Reston|EDT|06:00-08:00|
 
 ## Invited
 81 technical contacts from the OneGeology administrative database (as of 13/07/2021)
