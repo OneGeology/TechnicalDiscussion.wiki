@@ -1,6 +1,6 @@
 # OneGeology Technical Implementation Group Online Meeting ~ Thursday 12th August 2021
 
-11:00 - 13:00 
+**10:00 - 12:00 UTC**
 
 |Region|City|Zone|Meeting|
 |------|----|----|-------|
