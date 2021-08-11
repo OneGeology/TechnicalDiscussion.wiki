@@ -62,6 +62,7 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 #### Open sourcing the portal code
 #### Digital Twins
 
+https://github.com/OneGeology/TechnicalDiscussion/wiki/OneGeology-Digital-Twin-Working-Group-Terms-of-Reference-objectives-(draft-for-comment)
 
 ### Issues
 
