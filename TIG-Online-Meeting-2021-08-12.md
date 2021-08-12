@@ -111,6 +111,8 @@ https://github.com/OneGeology/TechnicalDiscussion/wiki/OneGeology-Digital-Twin-W
 
 Related issue ~ https://github.com/OneGeology/TechnicalDiscussion/issues/39
 
+A separate working group is being set up. The TIG may still be consulted on technical matters. Please review the above Terms of Reference and send any comments to JP.
+
 6. Adding support for OGC API services
 1. GeoSciML GeoJSON encoding, workshop?
 1. GeoServer Templating plugin
