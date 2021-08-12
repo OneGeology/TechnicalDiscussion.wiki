@@ -82,7 +82,9 @@ To do.
 1. NM to have a first stab at writing document to say which layers will automatically show
 NM has sent JP an initial document. Can discuss whether this is correct or not later, just need to make public the way it is done currently to start with. Could make this information available on the portal if it is short enough, otherwise could put in cookbook use of portal documentation or separate snippet somewhere?
 1. FS will start on trying to register a single service by contacting onegeologyhelp
+Not followed up.
 1. JP to look at documentation to better highlight SLDs in new cookbook.
+Not done.
 
 ### Technical updates and progress reports
 1. Admin and help updates
