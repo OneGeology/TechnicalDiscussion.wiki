@@ -96,6 +96,11 @@ Not done.
    * Looking at re-developing the www.onegeology.org web site. Would welcome comments on any good/bad points with current web site.
    * Request for comments on current cookbook documentation  ~ https://onegeology.github.io/documentation/index.html now contains all content from http://www.onegeology.org/service_provision/home.html and http://www.onegeology.org/use/home.html (partly re-organised) as well as some content from other pages on www.onegeology.org. Now needs structuring and updates of individual sections that were written for older versions of software.
 1. Portal updates
+   * NM demonstrated some updates in progress. 
+      * Helping users generatee URLs. 
+      * Working on WMS validator (checking services against OneGeology Profile).
+      * Fixed some issues with WCS export.
+      * Added ability to label services WMS or related WFS and see the parameters you can pass to WFS to create new queries.
 1. Mobile app
 1. Open sourcing the portal code
 1. Digital Twins
