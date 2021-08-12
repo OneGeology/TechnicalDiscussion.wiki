@@ -33,7 +33,7 @@
 * Eugene Kovalenko (EK) ~ A P Karpinskey Russian Geological Research Institute (VSEGEI) ~ YES
 * Edd Lewis (EL) ~ British Geological Survey (BGS) ~ YES 
 * Nicolas Mauroy (NM) ~ Bureau de recherches géologiques et minières (BRGM) ~ YES
-* Carlos Mota (CM) ~ Serviço Geológico do Brasil (CRPM)
+* Carlos Mota (CM) ~ Serviço Geológico do Brasil (CRPM) ~ YES
 * James Passmore (JP) ~ British Geological Survey (BGS) ~ YES
 * Julio Pinho (JPI) ~ Serviço Geológico do Brasil (CRPM) ~ YES
 * Svea Rautenberg (SR) ~ British Geological Survey (BGS) ~ YES
@@ -44,7 +44,7 @@
 * Urszula Stępień (US) ~ Polish Geological Institute - National Research Institute (PGI) ~ YES
 * Marcus Sen (MS) ~ British Geological Survey (BGS) ~ YES
 * Jenna Shelton (JS) ~ United States Geological Survey ~ NCGMP (USGS) ~ YES
-* Franck Theeten (FT) ~ Africa Museum
+* Franck Theeten (FT) ~ Africa Museum ~ YES
 * David Soller (DS) ~ United States Geological Survey (USGS)
 * Shinji Takarada (ST) ~ Research Institute of Earthquake and Volcano Geology (GSJ)
 
