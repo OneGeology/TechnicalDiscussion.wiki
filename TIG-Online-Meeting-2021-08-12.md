@@ -48,6 +48,7 @@
 * Shinji Takarada (ST) ~ Research Institute of Earthquake and Volcano Geology (GSJ)
 
 ## Apologies / Declined
+* Kristine Asch (KA) ~ BGR
 * John Brock ~ United States Geological Survey (USGS)
 * Rob van Ede ~ Geological Survey of the Netherlands (TNO)
 * Pasquale DiDonato ~ Swisstopo
