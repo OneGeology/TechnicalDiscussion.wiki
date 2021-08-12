@@ -87,7 +87,13 @@ Not followed up.
 Not done.
 
 ### Technical updates and progress reports
-1. Admin and help updates
+1. Recent activities
+   * Updating layers with broader themes.
+   * Looking at MapProxy to put 1G metadata on existing services - not progressed
+   * Removed some orphaned WFS services from Portal
+   * Adding some extra services
+   * Continue to respond to user queries about how to use the data from the Portal. Discussion on how to improve documentation on how to do that. Perhaps more people just want a pre-packaged download link. Maybe we should ask for providers to put this in DataURL as well as documentation on how to point QGIS etc. at WFS to download? For large data sets don't necessarily want people querying WFS for whole data set.
+   * Looking at re-developing the www.onegeology.org web site. Would welcome comments on any good/bad points with current web site.
    * Request for comments on current cookbook documentation  ~ https://onegeology.github.io/documentation/index.html
 1. Portal updates
 1. Mobile app
