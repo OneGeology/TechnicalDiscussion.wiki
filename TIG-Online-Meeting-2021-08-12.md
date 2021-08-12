@@ -25,23 +25,23 @@
 ## Present / Accepted / Tentative
 * Jarna Alexandra (JA) ~ Geological Survey of Norway/Norges Geologiske Undersøkelse (NGU)
 * Yvonne Marfoa Anokwa (YA) ~ Ghana Geological Survey Authority (GGSA)
-* Eric Boisvert (EB) ~ Natural Resources Canada, Geological Survey of Canada (NRCan/RNCan)
+* Eric Boisvert (EB) ~ Natural Resources Canada, Geological Survey of Canada (NRCan/RNCan) ~ YES
 * Carlo Cipolloni (CC) ~ Istituto Superiore per la Protezione e la Ricerca Ambientale (ISPRA)
 * Hiran Dias (HD) ~ Serviço Geológico do Brasil (CRPM)
 * Katarzyna Jóźwik (KJ) ~ Polish Geological Institute - National Research Institute (PGI)
 * Arto Karttunen (AK) ~ Geological Survey of Finland (GTK)
-* Eugene Kovalenko (EK) ~ A P Karpinskey Russian Geological Research Institute (VSEGEI)
+* Eugene Kovalenko (EK) ~ A P Karpinskey Russian Geological Research Institute (VSEGEI) ~ YES
 * Edd Lewis (EL) ~ British Geological Survey (BGS)
 * Nicolas Mauroy (NM) ~ Bureau de recherches géologiques et minières (BRGM)
 * Carlos Mota (CM) ~ Serviço Geológico do Brasil (CRPM)
-* James Passmore (JP) ~ British Geological Survey (BGS)
+* James Passmore (JP) ~ British Geological Survey (BGS) ~ YES
 * Julio Pinho (JPI) ~ Serviço Geológico do Brasil (CRPM)
 * Svea Rautenberg (SR) ~ British Geological Survey (BGS)
 * Oliver Raymond (OR) ~ Geoscience Australia
 * Magda Roos (MR) ~ Council for Geoscience (CGS)
 * Martin Schiegl (MS) ~ Geologische Bundesanstalt / Geological Survey of Austria 
 * Frands Schjøth (FS) ~ Geological Survey of Denmark and Greenland (GEUS)
-* Marcus Sen (MS) ~ British Geological Survey (BGS)
+* Marcus Sen (MS) ~ British Geological Survey (BGS) ~ YES
 * Jenna Shelton (JS) ~ United States Geological Survey ~ NCGMP (USGS)
 * Franck Theeten (FT) ~ Africa Museum
 * David Soller (DS) ~ United States Geological Survey (USGS)
