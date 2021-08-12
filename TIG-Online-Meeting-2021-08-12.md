@@ -64,8 +64,10 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 ### Matters arising
 1. NM to progress issues migration
 (https://github.com/OneGeology/TechnicalDiscussion/issues?q=is%3Aopen+is%3Aissue+label%3Amigrated)
+ NM done migration, next step to review the issues on GitHub. Will schedule meeting for some date + 3 weeks from now.
 1. NM to change portal to ignore the parent geographic areas for services and maintain hierarchy in Portal itself. 
 (https://github.com/OneGeology/TechnicalDiscussion/issues/33)
+ Done in staging, when deployed to live we can update cookbook documentation so service providers are not required to put the parent areas in their services.
 1. NM to ensure that as well as current output also to include most common layers not automatically loaded, and a report of a selection of users showing good behaviour
 1. NM, to test using Google Analytics as well as current tool on the portal, so we can compare outputs.
 1. BGS to review portal code prior to release
