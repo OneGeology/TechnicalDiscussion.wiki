@@ -80,7 +80,7 @@ NM thought done. JP said there was one outstanding (https://github.com/OneGeolog
 1. JP and NM to discuss how to prioritise reported issues as part of their review of issues task
 To do.
 1. NM to have a first stab at writing document to say which layers will automatically show
-NM has sent JP an initial document. Can discuss whether this is correct or not later, just need to make public the way it is done currently to start with.
+NM has sent JP an initial document. Can discuss whether this is correct or not later, just need to make public the way it is done currently to start with. Could make this information available on the portal if it is short enough, otherwise put in cookbook use of portal documentation.
 1. FS will start on trying to register a single service by contacting onegeologyhelp
 1. JP to look at documentation to better highlight SLDs in new cookbook.
 
