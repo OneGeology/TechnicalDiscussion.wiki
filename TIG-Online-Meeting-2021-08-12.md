@@ -23,12 +23,7 @@
 81 technical contacts from the OneGeology administrative database (as of 13/07/2021)
 
 ## Present / Accepted / Tentative
-* Jarna Alexandra (JA) ~ Geological Survey of Norway/Norges Geologiske Undersøkelse (NGU)
-* Yvonne Marfoa Anokwa (YA) ~ Ghana Geological Survey Authority (GGSA)
 * Eric Boisvert (EB) ~ Natural Resources Canada, Geological Survey of Canada (NRCan/RNCan) ~ YES
-* Carlo Cipolloni (CC) ~ Istituto Superiore per la Protezione e la Ricerca Ambientale (ISPRA)
-* Hiran Dias (HD) ~ Serviço Geológico do Brasil (CRPM)
-* Katarzyna Jóźwik (KJ) ~ Polish Geological Institute - National Research Institute (PGI)
 * Arto Karttunen (AK) ~ Geological Survey of Finland (GTK) ~ YES
 * Eugene Kovalenko (EK) ~ A P Karpinskey Russian Geological Research Institute (VSEGEI) ~ YES
 * Edd Lewis (EL) ~ British Geological Survey (BGS) ~ YES 
@@ -37,16 +32,10 @@
 * James Passmore (JP) ~ British Geological Survey (BGS) ~ YES
 * Julio Pinho (JPI) ~ Serviço Geológico do Brasil (CRPM) ~ YES
 * Svea Rautenberg (SR) ~ British Geological Survey (BGS) ~ YES
-* Oliver Raymond (OR) ~ Geoscience Australia
-* Magda Roos (MR) ~ Council for Geoscience (CGS)
-* Martin Schiegl (MS) ~ Geologische Bundesanstalt / Geological Survey of Austria 
-* Frands Schjøth (FS) ~ Geological Survey of Denmark and Greenland (GEUS)
 * Urszula Stępień (US) ~ Polish Geological Institute - National Research Institute (PGI) ~ YES
 * Marcus Sen (MS) ~ British Geological Survey (BGS) ~ YES
 * Jenna Shelton (JS) ~ United States Geological Survey ~ NCGMP (USGS) ~ YES
 * Franck Theeten (FT) ~ Africa Museum ~ YES
-* David Soller (DS) ~ United States Geological Survey (USGS)
-* Shinji Takarada (ST) ~ Research Institute of Earthquake and Volcano Geology (GSJ)
 
 ## Apologies / Declined
 * Kristine Asch (KA) ~ BGR
