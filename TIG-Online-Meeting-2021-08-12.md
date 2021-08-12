@@ -94,7 +94,7 @@ Not done.
    * Adding some extra services
    * Continue to respond to user queries about how to use the data from the Portal. Discussion on how to improve documentation on how to do that. Perhaps more people just want a pre-packaged download link. Maybe we should ask for providers to put this in DataURL as well as documentation on how to point QGIS etc. at WFS to download? For large data sets don't necessarily want people querying WFS for whole data set.
    * Looking at re-developing the www.onegeology.org web site. Would welcome comments on any good/bad points with current web site.
-   * Request for comments on current cookbook documentation  ~ https://onegeology.github.io/documentation/index.html
+   * Request for comments on current cookbook documentation  ~ https://onegeology.github.io/documentation/index.html now contains all content from http://www.onegeology.org/service_provision/home.html and http://www.onegeology.org/use/home.html (partly re-organised) as well as some content from other pages on www.onegeology.org. Now needs structuring and updates of individual sections that were written for older versions of software.
 1. Portal updates
 1. Mobile app
 1. Open sourcing the portal code
