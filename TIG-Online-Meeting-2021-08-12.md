@@ -110,10 +110,10 @@ Not done.
    * Related issue ~ https://github.com/OneGeology/TechnicalDiscussion/issues/39
    * A separate working group is being set up. The TIG may still be consulted on technical matters. Please review the above Terms of Reference and send any comments to JP.
 1. Adding support for OGC API services
-   * FT mentioned some issues with OpenLayers using GeoJSON so can be very powerful but sometimes JQuery with OpenMLayer to connect to WFS works 1. Creating a downloadable template package for service providers for GeoSciML and ERML Lite OGC API services
+   * FT mentioned some issues with OpenLayers using GeoJSON so can be very powerful but sometimes JQuery with OpenMLayer to connect to WFS works better?
+1. Creating a downloadable template package for service providers for GeoSciML and ERML Lite OGC API services
    * EB described some work where they have designed a pre-canned appliance with a GeoPackage that providers can add their own data to with GeoServer already configured to deliver services with OGC API after that. GeoSolutions are just starting on implementing this scheduled to be complete by December.
 1. GeoSciML GeoJSON encoding, workshop?
-better?
 1. GeoServer Templating plugin
 
 ### Issues
