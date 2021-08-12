@@ -31,7 +31,7 @@
 * Katarzyna Jóźwik (KJ) ~ Polish Geological Institute - National Research Institute (PGI)
 * Arto Karttunen (AK) ~ Geological Survey of Finland (GTK) ~ YES
 * Eugene Kovalenko (EK) ~ A P Karpinskey Russian Geological Research Institute (VSEGEI) ~ YES
-* Edd Lewis (EL) ~ British Geological Survey (BGS)
+* Edd Lewis (EL) ~ British Geological Survey (BGS) ~ YES 
 * Nicolas Mauroy (NM) ~ Bureau de recherches géologiques et minières (BRGM) ~ YES
 * Carlos Mota (CM) ~ Serviço Geológico do Brasil (CRPM)
 * James Passmore (JP) ~ British Geological Survey (BGS) ~ YES
@@ -41,6 +41,7 @@
 * Magda Roos (MR) ~ Council for Geoscience (CGS)
 * Martin Schiegl (MS) ~ Geologische Bundesanstalt / Geological Survey of Austria 
 * Frands Schjøth (FS) ~ Geological Survey of Denmark and Greenland (GEUS)
+* Urszula Stępień (US) ~ Polish Geological Institute - National Research Institute (PGI) ~ YES
 * Marcus Sen (MS) ~ British Geological Survey (BGS) ~ YES
 * Jenna Shelton (JS) ~ United States Geological Survey ~ NCGMP (USGS) ~ YES
 * Franck Theeten (FT) ~ Africa Museum
