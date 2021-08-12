@@ -106,14 +106,10 @@ Not done.
 1. Open sourcing the portal code
    * Discussed above under matters arising. Will be put on GitHub after BGS review.
 1. Digital Twins
-
-https://github.com/OneGeology/TechnicalDiscussion/wiki/OneGeology-Digital-Twin-Working-Group-Terms-of-Reference-objectives-(draft-for-comment)
-
-Related issue ~ https://github.com/OneGeology/TechnicalDiscussion/issues/39
-
-A separate working group is being set up. The TIG may still be consulted on technical matters. Please review the above Terms of Reference and send any comments to JP.
-
-6. Adding support for OGC API services
+   * https://github.com/OneGeology/TechnicalDiscussion/wiki/OneGeology-Digital-Twin-Working-Group-Terms-of-Reference-objectives-(draft-for-comment)
+   * Related issue ~ https://github.com/OneGeology/TechnicalDiscussion/issues/39
+   * A separate working group is being set up. The TIG may still be consulted on technical matters. Please review the above Terms of Reference and send any comments to JP.
+1. Adding support for OGC API services
 1. GeoSciML GeoJSON encoding, workshop?
 1. GeoServer Templating plugin
 
