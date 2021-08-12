@@ -69,9 +69,13 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 (https://github.com/OneGeology/TechnicalDiscussion/issues/33)
  Done in staging, when deployed to live we can update cookbook documentation so service providers are not required to put the parent areas in their services.
 1. NM to ensure that as well as current output also to include most common layers not automatically loaded, and a report of a selection of users showing good behaviour
+? Didn't catch answer ?
 1. NM, to test using Google Analytics as well as current tool on the portal, so we can compare outputs.
+Experimented with Google Analytics but didn't have access to LAYER names used. Wanted to know when users added particular layers. Would welcome any input from others who may have ideas. EB suggested using a dynamically generated page with layer name in it.
 1. BGS to review portal code prior to release
+BGS have tried but can't build with code currently supplied. NM will send extra required configuration files.
 1. NM to review SLD issues
+Done
 1. JP and NM to discuss how to prioritise reported issues as part of their review of issues task
 1. NM to have a first stab at writing document to say which layers will automatically show
 1. FS will start on trying to register a single service by contacting onegeologyhelp
