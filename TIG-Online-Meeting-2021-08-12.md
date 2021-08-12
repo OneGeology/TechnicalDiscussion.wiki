@@ -42,7 +42,7 @@
 * Martin Schiegl (MS) ~ Geologische Bundesanstalt / Geological Survey of Austria 
 * Frands Schjøth (FS) ~ Geological Survey of Denmark and Greenland (GEUS)
 * Marcus Sen (MS) ~ British Geological Survey (BGS) ~ YES
-* Jenna Shelton (JS) ~ United States Geological Survey ~ NCGMP (USGS)
+* Jenna Shelton (JS) ~ United States Geological Survey ~ NCGMP (USGS) ~ YES
 * Franck Theeten (FT) ~ Africa Museum
 * David Soller (DS) ~ United States Geological Survey (USGS)
 * Shinji Takarada (ST) ~ Research Institute of Earthquake and Volcano Geology (GSJ)
