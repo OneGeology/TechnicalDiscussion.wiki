@@ -30,6 +30,7 @@
 * Hiran Dias (HD) ~ Serviço Geológico do Brasil (CRPM)
 * Katarzyna Jóźwik (KJ) ~ Polish Geological Institute - National Research Institute (PGI)
 * Arto Karttunen (AK) ~ Geological Survey of Finland (GTK)
+* Eveniy Kavalenko (Eugene Kovalenko) (EK) ~ A P Karpinskey Russian Geological Research Institute (VSEGEI)
 * Edd Lewis (EL) ~ British Geological Survey (BGS)
 * Nicolas Mauroy (NM) ~ Bureau de recherches géologiques et minières (BRGM)
 * Carlos Mota (CM) ~ Serviço Geológico do Brasil (CRPM)
@@ -37,6 +38,7 @@
 * Julio Pinho (JPI) ~ Serviço Geológico do Brasil (CRPM)
 * Svea Rautenberg (SR) ~ British Geological Survey (BGS)
 * Oliver Raymond (OR) ~ Geoscience Australia
+* Magda Roos (MR) ~ Council for Geoscience (CGS)
 * Martin Schiegl (MS) ~ Geologische Bundesanstalt / Geological Survey of Austria 
 * Frands Schjøth (FS) ~ Geological Survey of Denmark and Greenland (GEUS)
 * Marcus Sen (MS) ~ British Geological Survey (BGS)
