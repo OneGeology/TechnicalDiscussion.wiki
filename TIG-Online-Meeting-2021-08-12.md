@@ -114,6 +114,8 @@ Not done.
 1. Creating a downloadable template package for service providers for GeoSciML and ERML Lite OGC API services
    * EB described some work where they have designed a pre-canned appliance with a GeoPackage that providers can add their own data to with GeoServer already configured to deliver services with OGC API after that. GeoSolutions are just starting on implementing this scheduled to be complete by December.
 1. GeoSciML GeoJSON encoding, workshop?
+   * EB arranged a webinar in June and created a work area on OGC GitHub (https://github.com/opengeospatial/GeoSciML/tree/master/geojson
+) to work on this but it hasn't progressed since then. There are a few design decisions that need to be made on how to encode things. Volunteers to work on it needed.
 1. GeoServer Templating plugin
 
 ### Issues
