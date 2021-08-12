@@ -43,7 +43,6 @@
 * Frands Schjøth (FS) ~ Geological Survey of Denmark and Greenland (GEUS)
 * Marcus Sen (MS) ~ British Geological Survey (BGS)
 * Jenna Shelton (JS) ~ United States Geological Survey ~ NCGMP (USGS)
-* Viktor Snezhko (VS) ~ A P Karpinskey Russian Geological Research Institute (VSEGEI)
 * Franck Theeten (FT) ~ Africa Museum
 * David Soller (DS) ~ United States Geological Survey (USGS)
 * Shinji Takarada (ST) ~ Research Institute of Earthquake and Volcano Geology (GSJ)
@@ -54,6 +53,7 @@
 * Pasquale DiDonato ~ Swisstopo
 * Sophie Preteseille ~ Geological Survey Ireland
 * Lidia Quental ~ Geological Survey of Portugal (LNEG)
+* Viktor Snezhko (VS) ~ A P Karpinskey Russian Geological Research Institute (VSEGEI)
 
 ## Agenda
 ### Minutes of last meeting
