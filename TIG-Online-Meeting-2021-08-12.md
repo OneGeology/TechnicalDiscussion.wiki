@@ -30,7 +30,7 @@
 * Hiran Dias (HD) ~ Serviço Geológico do Brasil (CRPM)
 * Katarzyna Jóźwik (KJ) ~ Polish Geological Institute - National Research Institute (PGI)
 * Arto Karttunen (AK) ~ Geological Survey of Finland (GTK)
-* Eveniy Kavalenko (Eugene Kovalenko) (EK) ~ A P Karpinskey Russian Geological Research Institute (VSEGEI)
+* Eugene Kovalenko (EK) ~ A P Karpinskey Russian Geological Research Institute (VSEGEI)
 * Edd Lewis (EL) ~ British Geological Survey (BGS)
 * Nicolas Mauroy (NM) ~ Bureau de recherches géologiques et minières (BRGM)
 * Carlos Mota (CM) ~ Serviço Geológico do Brasil (CRPM)
