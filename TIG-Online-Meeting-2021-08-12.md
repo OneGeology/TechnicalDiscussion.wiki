@@ -100,9 +100,11 @@ Not done.
       * Helping users generatee URLs. 
       * Working on WMS validator (checking services against OneGeology Profile).
       * Fixed some issues with WCS export.
-      * Added ability to label services WMS or related WFS and see the parameters you can pass to WFS to create new queries.
+      * Adding ability to see services labelled as WMS with related WFS and see the parameters you can pass to WFS to create new filter queries. This uses DescribeFeature to find the fields to query so don't need to standardize fields for this to work.
 1. Mobile app
+   * EL needs to catch up with dev working on this but it is progressing.
 1. Open sourcing the portal code
+   * Discussed above under matters arising. Will be put on GitHub after BGS review.
 1. Digital Twins
 
 https://github.com/OneGeology/TechnicalDiscussion/wiki/OneGeology-Digital-Twin-Working-Group-Terms-of-Reference-objectives-(draft-for-comment)
