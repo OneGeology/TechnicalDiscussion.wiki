@@ -120,10 +120,16 @@ Not done.
 
 ### Issues
 
+Not going through all issues on issues board but, as a standing item, TIG members can mention any particular ones they would like to discuss at any TIG meeting.
+
 ### Requests for assistance
+
+None.
 
 ### AOB
 1. OGC [Geoscience.DWG] Invitation to a joint technical seminar on geoscience ontology and knowledge graph : September 9, 2021, 10 UTC
+
+JP can supply meeting link if you haven't received invitation already.
 
 For _Members and friends of relevant CGI, DDE, and Loop working groups, as well as within partners such as OGC, OneGeology, and CGMW_:
 
@@ -155,7 +161,7 @@ For _Members and friends of relevant CGI, DDE, and Loop working groups, as well 
 
 
 ### Date of next meeting
-December 2021?
+December 2021? - no dissent.
 
 ## Actions
 
