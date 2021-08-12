@@ -75,9 +75,12 @@ Experimented with Google Analytics but didn't have access to LAYER names used. W
 1. BGS to review portal code prior to release
 BGS have tried but can't build with code currently supplied. NM will send extra required configuration files.
 1. NM to review SLD issues
-Done
+NM thought done. JP said there was one outstanding (https://github.com/OneGeology/TechnicalDiscussion/issues/53
+) but maybe that isn't strictly an SLD issue but to do with detecting the type of service.
 1. JP and NM to discuss how to prioritise reported issues as part of their review of issues task
+To do.
 1. NM to have a first stab at writing document to say which layers will automatically show
+NM has sent JP an initial document. Can discuss whether this is correct or not later, just need to make public the way it is done currently to start with.
 1. FS will start on trying to register a single service by contacting onegeologyhelp
 1. JP to look at documentation to better highlight SLDs in new cookbook.
 
