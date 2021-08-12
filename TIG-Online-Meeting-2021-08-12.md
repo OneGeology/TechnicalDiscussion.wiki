@@ -29,14 +29,14 @@
 * Carlo Cipolloni (CC) ~ Istituto Superiore per la Protezione e la Ricerca Ambientale (ISPRA)
 * Hiran Dias (HD) ~ Serviço Geológico do Brasil (CRPM)
 * Katarzyna Jóźwik (KJ) ~ Polish Geological Institute - National Research Institute (PGI)
-* Arto Karttunen (AK) ~ Geological Survey of Finland (GTK)
+* Arto Karttunen (AK) ~ Geological Survey of Finland (GTK) ~ YES
 * Eugene Kovalenko (EK) ~ A P Karpinskey Russian Geological Research Institute (VSEGEI) ~ YES
 * Edd Lewis (EL) ~ British Geological Survey (BGS)
-* Nicolas Mauroy (NM) ~ Bureau de recherches géologiques et minières (BRGM)
+* Nicolas Mauroy (NM) ~ Bureau de recherches géologiques et minières (BRGM) ~ YES
 * Carlos Mota (CM) ~ Serviço Geológico do Brasil (CRPM)
 * James Passmore (JP) ~ British Geological Survey (BGS) ~ YES
-* Julio Pinho (JPI) ~ Serviço Geológico do Brasil (CRPM)
-* Svea Rautenberg (SR) ~ British Geological Survey (BGS)
+* Julio Pinho (JPI) ~ Serviço Geológico do Brasil (CRPM) ~ YES
+* Svea Rautenberg (SR) ~ British Geological Survey (BGS) ~ YES
 * Oliver Raymond (OR) ~ Geoscience Australia
 * Magda Roos (MR) ~ Council for Geoscience (CGS)
 * Martin Schiegl (MS) ~ Geologische Bundesanstalt / Geological Survey of Austria 
