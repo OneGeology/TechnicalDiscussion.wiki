@@ -11,6 +11,7 @@
 |||||
 |Finland|Rovaniemi (use Helsinki)|EET/EEST|EEST (UTC+3) used March to October, switchover dates vary. EET (UTC+2)|
 |||||
+|Austria|Vienna|CET/CEST|CEST (UTC+2) used March to October, switchover dates vary. CET (UTC+1)|
 |France|Orleans|CET/CEST|CEST (UTC+2) used March to October, switchover dates vary. CET (UTC+1)|
 |Netherlands|(use Amsterdam)|CET/CEST|CEST (UTC+2) used March to October, switchover dates vary. CET (UTC+1)|
 |Sweden|Uppsala|CET/CEST|CEST (UTC+2) used March to October, switchover dates vary. CET (UTC+1)|
