@@ -36,3 +36,10 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 ### Requests for assistance
 
 ### AOB
+
+## Quick links
+* [Production portal](http://portal.onegeology.org/OnegeologyGlobal/)
+* [Staging portal](http://onegeology.brgm-rec.fr/mapClient/)
+* [Catalogue](http://onegeology-geonetwork.brgm.fr/geonetwork3/srv/eng/catalog.search#/home)
+* [Documentation](https://onegeology.github.io/documentation/)
+* [Open Issues](https://github.com/OneGeology/TechnicalDiscussion/issues?q=is%3Aopen+is%3Aissue)
