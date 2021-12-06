@@ -6,17 +6,22 @@
 78 technical contacts from the OneGeology administrative database (as of 06/12/2021)
 
 ## Present / Accepted / Tentative
-* Eric Boisvert (EB) ~ Natural Resources Canada, Geological Survey of Canada (NRCan/RNCan) 
+* Eric Boisvert (EB) ~ Natural Resources Canada, Geological Survey of Canada (NRCan/RNCan)
+* Carlo Cipolloni (CC) ~ Istituto Superiore per la Protezione e la Ricerca Ambientale (ISPRA)
+* Mesfin Gebremichael (MG) ~ African Minerals and Geoscience Centre
 * Arto Karttunen (AK) ~ Geological Survey of Finland (GTK) 
 * Nicolas Mauroy (NM) ~ Bureau de recherches géologiques et minières (BRGM)
 * James Passmore (JP) ~ British Geological Survey (BGS)
+* Lidia Quental (LQ) ~ Geological Survey of Portugal (LNEG)
 * Svea Rautenberg (SR) ~ British Geological Survey (BGS)
-* Urszula Stępień (US) ~ Polish Geological Institute - National Research Institute (PGI)
 * Marcus Sen (MS) ~ British Geological Survey (BGS)
-...
-others to add 
+* Jasna Šinigoj ~ Geological Survey of Slovenia (GeoZS)
+* Urszula Stępień (US) ~ Polish Geological Institute - National Research Institute (PGI)
+* Shinji Takarada (ST) ~ Research Institute of Earthquake and Volcano Geology (GSJ)
 
 ## Apologies / Declined
+* Hiran Silva Dias (HD) ~ Serviço Geológico do Brasil (CRPM)
+* Rob van Ede ~ Geological Survey of the Netherlands (TNO)
 
 ## Agenda
 ### Minutes of last meeting
