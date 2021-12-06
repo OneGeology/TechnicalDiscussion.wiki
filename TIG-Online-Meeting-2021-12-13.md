@@ -14,13 +14,14 @@
 * James Passmore (JP) ~ British Geological Survey (BGS)
 * Lidia Quental (LQ) ~ Geological Survey of Portugal (LNEG)
 * Svea Rautenberg (SR) ~ British Geological Survey (BGS)
+* Martin Schiegl (MC) ~ Geological Survey of Austria (GSA)
 * Marcus Sen (MS) ~ British Geological Survey (BGS)
-* Jasna Šinigoj ~ Geological Survey of Slovenia (GeoZS)
+* Jasna Šinigoj (JS) ~ Geological Survey of Slovenia (GeoZS)
 * Urszula Stępień (US) ~ Polish Geological Institute - National Research Institute (PGI)
 * Shinji Takarada (ST) ~ Research Institute of Earthquake and Volcano Geology (GSJ)
 
 ## Apologies / Declined
-* Hiran Silva Dias (HD) ~ Serviço Geológico do Brasil (CRPM)
+* Hiran Silva Dias ~ Serviço Geológico do Brasil (CRPM)
 * Rob van Ede ~ Geological Survey of the Netherlands (TNO)
 
 ## Agenda
