@@ -1,6 +1,7 @@
 # Listing of TIG meetings
 
 ## 2021
+* [[13th December 2021 online meeting|TIG-Online-Meeting-2021-12-13]]
 * [[12th August 2021 online meeting|TIG-Online-Meeting-2021-08-12]]
 * [[20th April 2021 online meeting|TIG-Online-Meeting-2021-04-20]]
 * [[18th January 2021 online meeting|TIG-Online-Meeting-2021-01-18]]
@@ -11,4 +12,4 @@
 * [[22nd November 2019 online meeting|TIG-Online-Meeting-2019-11-22]]
 * [[28th June 2019 face to face meeting|TIG-Meeting-Belgium-2019-06-28]]
 
-Official published minutes of TIG face to face meetings are on the main OneGeology [web site](http://www.onegeology.org/meetings/technical_meetings.html)
+Official published minutes of TIG **face to face** meetings are on the main OneGeology [web site](http://www.onegeology.org/meetings/technical_meetings.html)
