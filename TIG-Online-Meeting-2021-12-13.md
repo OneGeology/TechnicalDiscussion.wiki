@@ -21,11 +21,13 @@
 * Jasna Šinigoj (JS) ~ Geological Survey of Slovenia (GeoZS)
 * Urszula Stępień (US) ~ Polish Geological Institute - National Research Institute (PGI)
 * Shinji Takarada (ST) ~ Research Institute of Earthquake and Volcano Geology (GSJ)
+* Franck Theeten (FT) ~ Royal Museum for Central Africa (RMCA)
 
 
 ## Apologies / Declined
 
 * Rob van Ede ~ Geological Survey of the Netherlands (TNO)
+* Edd Lewis ~ British Geological Survey (BGS)
 
 ## Agenda
 ### Minutes of last meeting
