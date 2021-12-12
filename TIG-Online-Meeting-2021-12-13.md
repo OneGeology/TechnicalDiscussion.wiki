@@ -5,7 +5,7 @@
 # Cities/Time zones for principal members
 
 |Region|City|Local Time|
-|------|----|----|-------|
+|------|----|----------|
 |Australia|Canberra|22:00 - 00:00|
 |||||
 |Japan|Tsukuba (use Tokyo)|20:00 - 22:00|
