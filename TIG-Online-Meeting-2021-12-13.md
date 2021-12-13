@@ -57,20 +57,21 @@
 Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki/TIG-Online-Meeting-2021-08-1
 
 ### Matters arising
-1. Issues ~ NM to progress issues migration (https://github.com/OneGeology/TechnicalDiscussion/issues?q=is%3Aopen+is%3Aissue+label%3Amigrated) NM done migration, next step to review the issues on GitHub. Will schedule meeting for some date + 3 weeks from now. **done**
+1. Issues ~ NM to progress issues migration (https://github.com/OneGeology/TechnicalDiscussion/issues?q=is%3Aopen+is%3Aissue+label%3Amigrated) NM done migration, next step to review the issues on GitHub. Will schedule meeting for some date + 3 weeks from now. ~ **done**
 1. Portal ~ NM to change portal to ignore the parent geographic areas for services and maintain hierarchy in Portal itself. (https://github.com/OneGeology/TechnicalDiscussion/issues/33) Done in staging, when deployed to live we can update cookbook documentation so service providers are not required to put the parent areas in their services.
-1. Statistics ~ NM to ensure that as well as current output also to include most common layers not automatically loaded, and a report of a selection of users showing good behaviour ?
+1. Statistics ~ NM to ensure that as well as current output also to include most common layers not automatically loaded, and a report of a selection of users showing good behaviour ? ~ **done**
 1. Portal ~ NM, to test using Google Analytics as well as current tool on the portal, so we can compare outputs. Experimented with Google Analytics but didn't have access to LAYER names used. Wanted to know when users added particular layers. Would welcome any input from others who may have ideas. EB suggested using a dynamically generated page with layer name in it.
-1. Portal ~ BGS to review portal code prior to release BGS have tried but can't build with code currently supplied. NM will send extra required configuration files.
+1. Portal ~ BGS to review portal code prior to release BGS have tried but can't build with code currently supplied. NM will send extra required configuration files. ~ **done**
 1. Portal ~ NM to review SLD issues NM thought done. JP said there was one outstanding (https://github.com/OneGeology/TechnicalDiscussion/issues/53 ) but maybe that isn't strictly an SLD issue but to do with detecting the type of service.
-1. Issues ~ JP and NM to discuss how to prioritise reported issues as part of their review of issues task 
+1. Issues ~ JP and NM to discuss how to prioritise reported issues as part of their review of issues task ~ **ongoing**
 1. Documentation ~ NM to have a first stab at writing document to say which layers will automatically show NM has sent JP an initial document. Can discuss whether this is correct or not later, just need to make public the way it is done currently to start with. Could make this information available on the portal if it is short enough, otherwise could put in cookbook use of portal documentation or separate snippet somewhere?
-1. JP to look at documentation to better highlight SLDs in new cookbook
-1. Website ~ comments on any good/bad points with current web site.
-1. Documentation ~ Request for comments on current cookbook documentation
-1. Digital twins ~ Review the Terms of Reference (https://github.com/OneGeology/TechnicalDiscussion/wiki/OneGeology-Digital-Twin-Working-Group-Terms-of-Reference-objectives-(draft-for-comment) and send any comments to JP.
+1. JP to look at documentation to better highlight SLDs in new cookbook ~ **ongoing**
+1. Website ~ comments on any good/bad points with current web site. ~ **ongoing**
+1. Documentation ~ Request for comments on current cookbook documentation ~ **ongoing**
+1. Digital twins ~ Review the Terms of Reference (https://github.com/OneGeology/TechnicalDiscussion/wiki/OneGeology-Digital-Twin-Working-Group-Terms-of-Reference-objectives-(draft-for-comment) and send any comments to JP. ~ **ongoing**
 
 ### Technical updates and progress reports
+Portal code is now available as open source
 
 ### Versioning portal code
 
