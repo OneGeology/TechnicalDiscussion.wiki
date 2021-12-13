@@ -74,17 +74,23 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 Portal code is now available as open source
 
 ### Versioning portal code
+NM and MS to discuss production / staging and development branches. Will eventually need documentation
 
 ### Updating Cookbooks/Documentation
 Issues ~ https://github.com/OneGeology/TechnicalDiscussion/issues?q=is%3Aopen+is%3Aissue+label%3A"Cookbooks+and+documentation"
 
 Issues ~ https://github.com/OneGeology/documentation/issues
 
+It was decided to use `OneGeology/documentation/issues` for documentation specific issues over `OneGeology/TechnicalDiscussion/issues`
+
 * docker / sphinx
+FT expressed interest in tutorial on using the docker / sphinx to help contribute to OneGeology documentation/translations.  It was felt that one to one sessions were better than a workshop as part of a TIG meeting.  JP to organise.
+
 * kids pages
+No knowledge on whether kids pages with embedded JavaScript could be created with markdown.  No great enthusiasm to transferring kids pages on GitHub
 
 ### Issues
-Outstanding issues were reviewd
+Outstanding issues were reviewed ~ https://github.com/OneGeology/TechnicalDiscussion/issues
 
 ### Requests for assistance
 No requests
@@ -97,6 +103,8 @@ No requests/interest to have a LOOP meeting/workshop for TIG. It was felt that L
 ### Date of next meeting
 
 It was decided that the next meeting would be online at beginning of April 2022.  At that meeting will decide whether to have a face-to-face meeting in Orleans end of May/June to coincide with planned BRGM hosted meeting.
+
+11:00 to 13:00 UTC seems like the best time according to [World clock meeting planner](https://www.timeanddate.com/worldclock/meetingtime.html?year=2022&month=4&day=6&p1=1323&p2=57&p3=248&p4=352&p5=101&p6=195&p7=458&p8=188&iv=0)
 
 ## Quick links
 * [Production portal](http://portal.onegeology.org/OnegeologyGlobal/)
