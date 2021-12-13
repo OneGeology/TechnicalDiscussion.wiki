@@ -76,7 +76,7 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 1. JP to look at documentation to better highlight SLDs in new cookbook
 1. Website ~ comments on any good/bad points with current web site.
 1. Documentation ~ Request for comments on current cookbook documentation
-1. Digital twins ~ Review the Terms of Reference and send any comments to JP.
+1. Digital twins ~ Review the Terms of Reference (https://github.com/OneGeology/TechnicalDiscussion/wiki/OneGeology-Digital-Twin-Working-Group-Terms-of-Reference-objectives-(draft-for-comment) and send any comments to JP.
 
 ### Technical updates and progress reports
 
