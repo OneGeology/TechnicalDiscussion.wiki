@@ -83,6 +83,8 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 ### Versioning portal code
 
 ### Updating Cookbooks/Documentation
+* docker / sphinx
+* kids pages
 
 ### Issues
 
