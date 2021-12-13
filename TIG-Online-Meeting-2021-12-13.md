@@ -33,27 +33,18 @@
 ## Invited
 78 technical contacts from the OneGeology administrative database (as of 06/12/2021)
 
-## Present / Accepted / Tentative
-* Eric Boisvert (EB) ~ Natural Resources Canada, Geological Survey of Canada (NRCan/RNCan)
-* Carlo Cipolloni (CC) ~ Istituto Superiore per la Protezione e la Ricerca Ambientale (ISPRA)
-* Hiran Silva Dias (HD) ~ Serviço Geológico do Brasil (CRPM)
-* Mesfin Gebremichael (MG) ~ African Minerals and Geoscience Centre
+## Present
 * Arto Karttunen (AK) ~ Geological Survey of Finland (GTK)
 * Eveniy Kavalenko (Eugene Kovalenko) (EK) ~ A P Karpinskey Russian Geological Research Institute (VSEGEI)
 * Nicolas Mauroy (NM) ~ Bureau de recherches géologiques et minières (BRGM)
-* Carlos Mota (CM) ~ Serviço Geológico do Brasil (CRPM)
 * James Passmore (JP) ~ British Geological Survey (BGS)
-* Julio Pinho (JPi) ~ Serviço Geológico do Brasil (CRPM)
 * Svea Rautenberg (SR) ~ British Geological Survey (BGS)
-* Martin Schiegl (MSc) ~ Geological Survey of Austria (GSA)
 * Marcus Sen (MS) ~ British Geological Survey (BGS)
-* Jenna Shelton (JSh) ~ USGS NCGMP
-* Jasna Šinigoj (JS) ~ Geological Survey of Slovenia (GeoZS)
 * Urszula Stępień (US) ~ Polish Geological Institute - National Research Institute (PGI)
 * Shinji Takarada (ST) ~ Research Institute of Earthquake and Volcano Geology (GSJ)
 * Franck Theeten (FT) ~ Royal Museum for Central Africa (RMCA)
 
-## Apologies / Declined
+## Apologies
 * John Brock (JB) ~ United States Geological Survey (USGS)
 * Rob van Ede (RE) ~ Geological Survey of the Netherlands (TNO)
 * Edd Lewis (EL) ~ British Geological Survey (BGS)
@@ -66,7 +57,7 @@
 Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki/TIG-Online-Meeting-2021-08-1
 
 ### Matters arising
-1. Issues ~ NM to progress issues migration (https://github.com/OneGeology/TechnicalDiscussion/issues?q=is%3Aopen+is%3Aissue+label%3Amigrated) NM done migration, next step to review the issues on GitHub. Will schedule meeting for some date + 3 weeks from now.
+1. Issues ~ NM to progress issues migration (https://github.com/OneGeology/TechnicalDiscussion/issues?q=is%3Aopen+is%3Aissue+label%3Amigrated) NM done migration, next step to review the issues on GitHub. Will schedule meeting for some date + 3 weeks from now. **done**
 1. Portal ~ NM to change portal to ignore the parent geographic areas for services and maintain hierarchy in Portal itself. (https://github.com/OneGeology/TechnicalDiscussion/issues/33) Done in staging, when deployed to live we can update cookbook documentation so service providers are not required to put the parent areas in their services.
 1. Statistics ~ NM to ensure that as well as current output also to include most common layers not automatically loaded, and a report of a selection of users showing good behaviour ?
 1. Portal ~ NM, to test using Google Analytics as well as current tool on the portal, so we can compare outputs. Experimented with Google Analytics but didn't have access to LAYER names used. Wanted to know when users added particular layers. Would welcome any input from others who may have ideas. EB suggested using a dynamically generated page with layer name in it.
