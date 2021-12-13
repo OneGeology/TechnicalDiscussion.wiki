@@ -84,6 +84,10 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 ### Versioning portal code
 
 ### Updating Cookbooks/Documentation
+
+Issues ~ https://github.com/OneGeology/TechnicalDiscussion/issues?q=is%3Aopen+is%3Aissue+label%3A"Cookbooks+and+documentation"
+
+Issues ~ https://github.com/OneGeology/documentation/issues
 * docker / sphinx
 * kids pages
 
