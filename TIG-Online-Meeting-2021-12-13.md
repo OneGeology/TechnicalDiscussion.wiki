@@ -54,11 +54,12 @@
 * Franck Theeten (FT) ~ Royal Museum for Central Africa (RMCA)
 
 ## Apologies / Declined
-* John Brock ~ United States Geological Survey (USGS)
-* Rob van Ede ~ Geological Survey of the Netherlands (TNO)
-* Edd Lewis ~ British Geological Survey (BGS)
+* John Brock (JB) ~ United States Geological Survey (USGS)
+* Rob van Ede (RE) ~ Geological Survey of the Netherlands (TNO)
+* Edd Lewis (EL) ~ British Geological Survey (BGS)
+* Tomas Lindberg (TL) ~ Swedish Geological Survey (SGU)
 * Lidia Quental (LQ) ~ Geological Survey of Portugal (LNEG)
-* Lars-Kristian Stölen ~ Swedish Geological Survey (SGU)
+* Lars-Kristian Stölen (LS) ~ Swedish Geological Survey (SGU)
 
 ## Agenda
 ### Minutes of last meeting
@@ -91,6 +92,7 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 ### Requests for assistance
 
 ### AOB
+ * LOOP
 
 ## Quick links
 * [Production portal](http://portal.onegeology.org/OnegeologyGlobal/)
