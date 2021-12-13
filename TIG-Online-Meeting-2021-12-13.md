@@ -75,19 +75,27 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 ### Versioning portal code
 
 ### Updating Cookbooks/Documentation
-
 Issues ~ https://github.com/OneGeology/TechnicalDiscussion/issues?q=is%3Aopen+is%3Aissue+label%3A"Cookbooks+and+documentation"
 
 Issues ~ https://github.com/OneGeology/documentation/issues
+
 * docker / sphinx
 * kids pages
 
 ### Issues
+Outstanding issues were reviewd
 
 ### Requests for assistance
+No requests
 
 ### AOB
- * LOOP
+ * LOOP ~ should we have a workshop?
+
+No requests/interest to have a LOOP meeting/workshop for TIG. It was felt that LOOP audience were geologists rather than technicians.
+
+### Date of next meeting
+
+It was decided that the next meeting would be online at beginning of April 2022.  At that meeting will decide whether to have a face-to-face meeting in Orleans end of May/June to coincide with planned BRGM hosted meeting.
 
 ## Quick links
 * [Production portal](http://portal.onegeology.org/OnegeologyGlobal/)
