@@ -84,9 +84,11 @@ Issues ~ https://github.com/OneGeology/documentation/issues
 It was decided to use `OneGeology/documentation/issues` for documentation specific issues over `OneGeology/TechnicalDiscussion/issues`
 
 * docker / sphinx
+
 FT expressed interest in tutorial on using the docker / sphinx to help contribute to OneGeology documentation/translations.  It was felt that one to one sessions were better than a workshop as part of a TIG meeting.  JP to organise.
 
 * kids pages
+
 No knowledge on whether kids pages with embedded JavaScript could be created with markdown.  No great enthusiasm to transferring kids pages on GitHub
 
 ### Issues
