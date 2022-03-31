@@ -28,12 +28,13 @@
 |USA|Reston|06:00 - 08:00|
 
 ## Invited
-technical contacts from the OneGeology administrative database
+81 technical contacts from the OneGeology administrative database (as of 14/02/2021)
 
 ## Present (accepted)
 * Yvonne Marfoa Anokwa (YA) ~ Ghana Geological Survey Authority (GGSA)
 * Stephan Gruijters (SG) ~ Geological Survey of the Netherlands (TNO)
 * Arto Karttunen (AK) ~ Geological Survey of Finland (GTK)
+* Eveniy Kavalenko (Eugene Kovalenko) (EK) ~ A P Karpinskey Russian Geological Research Institute (VSEGEI) <sup>[1]</sup>
 * Katarzyna Jóźwik (KJ) ~ Polish Geological Institute - National Research Institute (PGI)
 * Nicolas Mauroy (NM) ~ Bureau de Recherches Géologiques et Minières (BRGM)
 * Carlos Mota (CM) ~ Serviço Geológico do Brasil (CRPM)
@@ -57,6 +58,8 @@ technical contacts from the OneGeology administrative database
 * Edd Lewis (EL) ~ British Geological Survey (BGS)
 
 ## Agenda
+### Statement on Ukraine
+[International Union of Geological Science (IUGS) statement in reaction to the invasion of Ukraine by the Russian Federation](https://www.iugs.org/_files/ugd/f1fc07_81667d65fb6f43febe8604b038f609fa.pdf?index=true).
 
 ### Minutes of last meeting
 Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki/TIG-Online-Meeting-2021-12-13
