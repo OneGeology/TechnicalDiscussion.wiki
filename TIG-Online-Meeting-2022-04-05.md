@@ -62,6 +62,7 @@ technical contacts from the OneGeology administrative database
 Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki/TIG-Online-Meeting-2021-12-13
 
 ### Matters arising
+* Portal ~ NM to change portal to ignore the parent geographic areas for services and maintain hierarchy in Portal itself. (https://github.com/OneGeology/TechnicalDiscussion/issues/33) reported done in staging, when deployed to live we can update cookbook documentation so service providers are not required to put the parent areas in their services.
 
 ### Technical updates and progress reports
 
