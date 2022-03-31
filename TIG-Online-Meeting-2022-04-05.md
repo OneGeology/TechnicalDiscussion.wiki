@@ -72,7 +72,7 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 ### AOB
 
 ### Date of next meeting
-_Note: Digital Geoscience Workshop that was planned for June (in Paris/Orleans) is now delayed_
+_Note: Digital Geoscience Workshop that was planned for June 2022 (in Paris/Orleans) is now delayed_
 
 ## Quick links
 * [Production portal](https://portal.onegeology.org/OnegeologyGlobal/)
