@@ -70,6 +70,8 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 * Web site ~ [ALL] comments on any good/bad points with current web site.
 * Documentation ~ [ALL] Request for comments on current cookbook documentation
 * Digital twins ~ [ALL] Review the Terms of Reference (https://github.com/OneGeology/TechnicalDiscussion/wiki/OneGeology-Digital-Twin-Working-Group-Terms-of-Reference-objectives-(draft-for-comment) and send any comments to JP
+* NM and MS to discuss production / staging and development branches. Will eventually need documentation
+* JP organise tutorial on using the docker / sphinx to help contribute to OneGeology documentation/translations. It was felt that one to one sessions were better than a workshop as part of a TIG meeting.
 
 ### Technical updates and progress reports
 #### Portal
