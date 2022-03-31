@@ -31,6 +31,27 @@
 technical contacts from the OneGeology administrative database
 
 ## Present (accepted)
+* Yvonne Marfoa Anokwa (YA) ~ Ghana Geological Survey Authority (GGSA)
+* Stephan Gruijters (SG) ~ Geological Survey of the Netherlands (TNO)
+* Arto Karttunen (AK) ~ Geological Survey of Finland (GTK)
+* Katarzyna Jóźwik (KJ) ~ Polish Geological Institute - National Research Institute (PGI)
+* Nicolas Mauroy (NM) ~ Bureau de Recherches Géologiques et Minières (BRGM)
+* Carlos Mota (CM) ~ Serviço Geológico do Brasil (CRPM)
+* James Passmore (JP) ~ British Geological Survey (BGS)
+* Julio Pinho (JPI) ~ Serviço Geológico do Brasil (CRPM) 
+* Lidia Quental (LQ) ~ Geological Survey of Portugal (LNEG)
+* Frands Schjøth (FS) ~ Geological Survey of Denmark and Greenland (GEUS)
+* Shinji Takarada (ST) ~ Research Institute of Earthquake and Volcano Geology (GSJ)
 
 ## Tentative
+* Eric Boisvert (EB) ~ Natural Resources Canada, Geological Survey of Canada (NRCan/RNCan)
+* José Román Hernández Manchado (JM) ~ Instituto Geológico y Minero de España (IGME)
+* Martin Schiegl (MSH) ~ Geologische Bundesanstalt / Geological Survey of Austria 
+* Marcus Sen (MS) ~ British Geological Survey (BGS)
+* Jasna Šinigoj (JS) ~ Geological Survey of Slovenia (GeoZS)
+
 ## Apologies (declined)
+* John Brock (JB) ~ United States Geological Survey (USGS)
+* Rob van Ede ~ ex Geological Survey of the Netherlands (TNO)
+* Solvoll Jacob (SJ) ~ Geological Survey of Norway (NGU)
+* Edd Lewis (EL) ~ British Geological Survey (BGS)
