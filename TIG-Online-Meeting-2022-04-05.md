@@ -55,3 +55,30 @@ technical contacts from the OneGeology administrative database
 * Rob van Ede ~ ex Geological Survey of the Netherlands (TNO)
 * Solvoll Jacob (SJ) ~ Geological Survey of Norway (NGU)
 * Edd Lewis (EL) ~ British Geological Survey (BGS)
+
+## Agenda
+
+### Minutes of last meeting
+Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki/TIG-Online-Meeting-2021-12-13
+
+### Matters arising
+
+### Technical updates and progress reports
+
+### Issues
+
+### Requests for assistance
+
+### AOB
+
+### Date of next meeting
+_Note: Digital Geoscience Workshop that was planned for June (in Paris/Orleans) is now delayed_
+
+## Quick links
+* [Production portal](https://portal.onegeology.org/OnegeologyGlobal/)
+* [Staging portal](https://onegeology.brgm-rec.fr/mapClient/)
+* [Catalogue](http://onegeology-geonetwork.brgm.fr/geonetwork3/srv/eng/catalog.search#/home)
+* [Documentation](https://onegeology.github.io/documentation/)
+* [Web site](https://onegeology.org)
+* [Open issues (documentation)](https://github.com/OneGeology/documentation/issues)
+* [Open issues (technical)](https://github.com/OneGeology/TechnicalDiscussion/issues)
