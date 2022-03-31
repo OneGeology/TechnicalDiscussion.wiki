@@ -44,6 +44,9 @@
 * Frands Schjøth (FS) ~ Geological Survey of Denmark and Greenland (GEUS)
 * Shinji Takarada (ST) ~ Research Institute of Earthquake and Volcano Geology (GSJ)
 
+<sup>[1]</sup>
+Invite was sent on 14th Feb 2022, and accepted on 15th Feb 2022.  EK was uninvited on 31st Mar 2022; to align with policy (IUGS and BGS) to suspend relationships with scientists from Russian institutions.
+
 ## Tentative
 * Eric Boisvert (EB) ~ Natural Resources Canada, Geological Survey of Canada (NRCan/RNCan)
 * José Román Hernández Manchado (JM) ~ Instituto Geológico y Minero de España (IGME)
