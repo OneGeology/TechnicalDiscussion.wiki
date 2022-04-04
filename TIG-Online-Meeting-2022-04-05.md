@@ -59,6 +59,8 @@ Invite was sent on 14th Feb 2022, and accepted on 15th Feb 2022.  EK was uninvit
 * Rob van Ede ~ ex Geological Survey of the Netherlands (TNO)
 * Solvoll Jacob (SJ) ~ Geological Survey of Norway (NGU)
 * Edd Lewis (EL) ~ British Geological Survey (BGS)
+* Tomas Lindberg (TL) ~ Swedish Geological Survey (SGU)
+* Lars-Kristian Stölen (LS) ~ Swedish Geological Survey (SGU)
 
 ## Agenda
 ### Statement on Ukraine
