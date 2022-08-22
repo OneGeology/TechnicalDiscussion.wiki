@@ -10,7 +10,7 @@ Using the [WMS](https://github.com/OneGeology/TechnicalDiscussion/wiki/Glossary#
 
 ### VALIDATION (service)
 
-Does the WMS show any layers / information when imported as an external service in the [portal](http://portal.onegeology.org/OnegeologyGlobal/)?
+Does the WMS show any layers / information when imported as an external service in the [portal](https://portal.onegeology.org/OnegeologyGlobal/)?
 
 YES (service is public, has valid GetCapabilities and using correct ports)
 
