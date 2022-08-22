@@ -110,7 +110,7 @@ _Thematic keywords_
 
 thematic@value
 
-One or more from http://www.onegeology.org/wmsCookbook/appendixI.html using exact spelling (correct case).
+One or more from https://onegeology.org/wmsCookbook/appendixI.html using exact spelling (correct case).
 
 _Portrayal keywords (as appropriate)_
 
