@@ -14,4 +14,4 @@
 * [[22nd November 2019 online meeting|TIG-Online-Meeting-2019-11-22]]
 * [[28th June 2019 face to face meeting|TIG-Meeting-Belgium-2019-06-28]]
 
-Official published minutes of TIG **face to face** meetings are on the main OneGeology [web site](http://www.onegeology.org/meetings/technical_meetings.html)
+Official published minutes of TIG **face to face** meetings are on the main OneGeology [web site](https://onegeology.org/about/meetings.html)
