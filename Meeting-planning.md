@@ -7,8 +7,6 @@
 |Japan|Tsukuba (use Tokyo)|JST|UTC+9, used all year|
 |Korea|Daejeon (use Seoul)|KST|UTC+9, used all year|
 |||||
-|Russia|Saint Petersburg|MSK|UTC+3, used all year|
-|||||
 |Finland|Rovaniemi (use Helsinki)|EET/EEST|EEST (UTC+3) used March to October, switchover dates vary. EET (UTC+2)|
 |||||
 |Austria|Vienna|CET/CEST|CEST (UTC+2) used March to October, switchover dates vary. CET (UTC+1)|
@@ -20,8 +18,4 @@
 |Portugal|(use Lisbon)|WET/WEST|WEST (UTC+1) used March to October, switchover dates vary. WET (UTC)|
 |UK|Nottingham|GMT/BST|BST (UTC+1) used March to October, switchover dates vary. GMT (UTC)|
 |||||
-|Brazil|Rio de Janeiro|BRT|UTC-3, used all year|
-|||||
-|Canada|Ottawa|EST/EDT|EDT (UTC-4) used March to November, switchover dates vary. EST (UTC-5)|
-|USA|Reston|EST/EDT|EDT (UTC-4) used March to November, switchover dates vary. EST (UTC-5)|
 
