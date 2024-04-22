@@ -1,5 +1,7 @@
 # OneGeology Technical Implementation Group Online Meeting ~ Wednesday 15th May 2024
 
+**UTC 07:00 09:00**
+
 ## Invited
 ... technical contacts from the OneGeology administrative database (as of 23/04/2024)
 
@@ -14,6 +16,9 @@
 ### Minutes of last meeting
 
 ### Matters arising/ongoing
+
+### IGC Korea
+
 ### Technical updates and progress reports
 #### Portal
 #### Catalogue
