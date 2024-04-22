@@ -1,10 +1,11 @@
 # Listing of TIG meetings
 
 ## 2024
+* [[15th May 2024 online meeting|TIG-Online-Meeting-2024-05-15]]
 ## 2023
 * None held
 ## 2022
-* [[5th April 2022 online meeting|TIG-Online-Meeting-2022-04-05]] has been postponed
+* [[5th April 2022 online meeting|TIG-Online-Meeting-2022-04-05]] was postponed indefinitely
 ## 2021
 * [[13th December 2021 online meeting|TIG-Online-Meeting-2021-12-13]]
 * [[12th August 2021 online meeting|TIG-Online-Meeting-2021-08-12]]
