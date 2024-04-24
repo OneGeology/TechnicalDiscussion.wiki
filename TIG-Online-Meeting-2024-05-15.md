@@ -18,8 +18,19 @@
 ## Agenda
 
 ### Minutes of last meeting
+Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki/TIG-Online-Meeting-2021-12-13
 
 ### Matters arising/ongoing
+* Portal ~ NM to change portal to ignore the parent geographic areas for services and maintain hierarchy in Portal itself. (https://github.com/OneGeology/TechnicalDiscussion/issues/33) reported done in staging, when deployed to live we can update cookbook documentation so service providers are not required to put the parent areas in their services.
+* Portal ~ NM, to test using Google Analytics as well as current tool on the portal, so we can compare outputs. Experimented with Google Analytics but didn't have access to LAYER names used. Wanted to know when users added particular layers. Would welcome any input from others who may have ideas. EB suggested using a dynamically generated page with layer name in it. _Still relevant?_
+* Issues ~ JP and NM to discuss how to prioritise reported issues as part of their review of issues task
+* Documentation ~ NM to have a first stab at writing document to say which layers will automatically show NM has sent JP an initial document. Can discuss whether this is correct or not later, just need to make public the way it is done currently to start with. Could make this information available on the portal if it is short enough, otherwise could put in cookbook use of portal documentation or separate snippet somewhere?
+* Documentation ~ JP to look at documentation to better highlight SLDs in new cookbook
+* Web site ~ [ALL] comments on any good/bad points with current web site.
+* Documentation ~ [ALL] Request for comments on current cookbook documentation
+* Digital twins ~ [ALL] Review the Terms of Reference (https://github.com/OneGeology/TechnicalDiscussion/wiki/OneGeology-Digital-Twin-Working-Group-Terms-of-Reference-objectives-(draft-for-comment) and send any comments to JP
+* NM and MS to discuss production / staging and development branches. Will eventually need documentation
+* JP organise tutorial on using the docker / sphinx to help contribute to OneGeology documentation/translations. It was felt that one to one sessions were better than a workshop as part of a TIG meeting.
 
 ### IGC Korea
 
