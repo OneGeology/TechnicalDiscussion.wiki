@@ -3,13 +3,17 @@
 **UTC 07:00 09:00**
 
 ## Invited
-... technical contacts from the OneGeology administrative database (as of 23/04/2024)
+76 technical contacts from the OneGeology administrative database (as of 23/04/2024)
 
 ## Present (accepted)
+* Carlo Cipolloni (CC) ~ 
+* James Passmore (JP) ~ British Geological Survey (BGS)
+* Marcus Sen (MS) ~ British Geological Survey (BGS)
 
 ## Tentative
 
 ## Apologies (declined)
+* Martin Schiegl (MSH) ~ Geologische Bundesanstalt / Geological Survey of Austria
 
 ## Agenda
 
