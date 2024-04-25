@@ -6,7 +6,7 @@
 76 technical contacts from the OneGeology administrative database (as of 23/04/2024)
 
 ## Present (accepted)
-* Carlo Cipolloni (CC) ~ 
+* Carlo Cipolloni (CC) ~ Institute for Environmental Protection and Research (ISPRA) (Geological Survey of Italy)
 * James Passmore (JP) ~ British Geological Survey (BGS)
 * Marcus Sen (MS) ~ British Geological Survey (BGS)
 
