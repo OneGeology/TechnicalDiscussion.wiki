@@ -14,6 +14,7 @@
 
 ## Apologies (declined)
 * Martin Schiegl (MSH) ~ Geologische Bundesanstalt / Geological Survey of Austria
+* Andrew Zaffos ~ Arizona
 
 ## Agenda
 
