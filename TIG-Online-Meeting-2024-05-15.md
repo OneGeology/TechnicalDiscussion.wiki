@@ -40,14 +40,16 @@ _Note: NM no longer works in a role at BRGM supporting OneGeology_
 * JP organise tutorial on using the docker / sphinx to help contribute to OneGeology documentation/translations. It was felt that one to one sessions were better than a workshop as part of a TIG meeting.
 
 ### IGC Korea
-
+* Configuring a 'Climate Action' layer
 
 ### Technical updates and progress reports
 #### Portal
 #### Catalogue
 #### Web site
+ * https://onegeology.org/
 #### Documentation
 #### Digital twins
+ * https://onegeology.org/specialist-projects/digital-twin.html
 
 
 ### Issues
