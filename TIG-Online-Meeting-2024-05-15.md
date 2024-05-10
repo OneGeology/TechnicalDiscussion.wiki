@@ -41,6 +41,7 @@ _Note: NM no longer works in a role at BRGM supporting OneGeology_
 
 ### IGC Korea
 * Configuring a `Climate Action` layer and a `GeoHazards` layer for the OneGeology portal to showcase OneGeology members activites/projects in those areas. To be released in time for the IGC 2024 T22 (GIS and Remote Sensing) / Session 4 - OneGeology: Digital Geosciences for a Better Future session see https://www.igc2024korea.org/content/14403 for details.  James Johnson (Geoscience Australia) will give a presentation `entitled  “OneGeology Projects: Climate Action, Geohazards and of course, the Global Geological Map”`
+1. Suggest to use the IUGS GTWG draft geoscienceThematicKeywords codelist (which originates from the OneGeology picklist of terms initally developed by the IOneGeology-Europe project); any other candidates?
 
 
 ### Technical updates and progress reports
