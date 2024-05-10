@@ -40,7 +40,7 @@ _Note: NM no longer works in a role at BRGM supporting OneGeology_
 * JP organise tutorial on using the docker / sphinx to help contribute to OneGeology documentation/translations. It was felt that one to one sessions were better than a workshop as part of a TIG meeting.
 
 ### IGC Korea
-* Configuring a 'Climate Action' layer
+* Configuring a `Climate Action` layer and a `GeoHazards` layer for the OneGeology portal to showcase OneGeology members activites/projects in those areas. To be released in time for the IGC 2024 T22 (GIS and Remote Sensing) / Session 4 - OneGeology: Digital Geosciences for a Better Future session see https://www.igc2024korea.org/content/14403 for details.  James Johnson (Geoscience Australia) will give a presentation `entitled  “OneGeology Projects: Climate Action, Geohazards and of course, the Global Geological Map”`
 
 ### Technical updates and progress reports
 #### Portal
