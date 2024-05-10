@@ -6,15 +6,19 @@
 76 technical contacts from the OneGeology administrative database (as of 23/04/2024)
 
 ## Present (accepted)
+* Amaya Fuenzalida Velasco (AV) ~ Bureau de Recherches Géologiques et Minières (BRGM)
 * Carlo Cipolloni (CC) ~ Institute for Environmental Protection and Research (ISPRA) (Geological Survey of Italy)
 * James Passmore (JP) ~ British Geological Survey (BGS)
 * Marcus Sen (MS) ~ British Geological Survey (BGS)
 
 ## Tentative
+* Edd Lewis (EL) ~ British Geological Survey (BGS)
+* José Román Hernández Manchado (JM) ~ Instituto Geológico y Minero de España (IGME)
 
 ## Apologies (declined)
-* Martin Schiegl (MSH) ~ Geologische Bundesanstalt / Geological Survey of Austria
-* Andrew Zaffos ~ Arizona
+* Heryk Julien ~ Natural Resources Canada, Geological Survey of Canada (NRCan/RNCan)
+* Martin Schiegl ~ Geologische Bundesanstalt / Geological Survey of Austria (GSA)
+* Andrew Zaffos ~ Arizona Geological Survey (AGS)
 
 ## Agenda
 
@@ -36,6 +40,7 @@ _Note: NM no longer works in a role at BRGM supporting OneGeology_
 * JP organise tutorial on using the docker / sphinx to help contribute to OneGeology documentation/translations. It was felt that one to one sessions were better than a workshop as part of a TIG meeting.
 
 ### IGC Korea
+
 
 ### Technical updates and progress reports
 #### Portal
