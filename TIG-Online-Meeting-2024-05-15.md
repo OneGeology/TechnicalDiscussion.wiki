@@ -7,7 +7,7 @@
 
 ## Present (accepted)
 * Carlo Cipolloni (CC) ~ Institute for Environmental Protection and Research (ISPRA) (Geological Survey of Italy)
-* Carlos Eduardo Miranda Mota (CM) ~ 
+* Carlos Eduardo Miranda Mota (CM) ~ Serviço Geológico do Brasil (CRPM)
 * James Passmore (JP) ~ British Geological Survey (BGS)
 * Marcus Sen (MS) ~ British Geological Survey (BGS)
 * Amaya Fuenzalida Velasco (AV) ~ Bureau de Recherches Géologiques et Minières (BRGM)
