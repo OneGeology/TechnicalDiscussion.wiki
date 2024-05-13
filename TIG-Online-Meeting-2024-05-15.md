@@ -6,10 +6,11 @@
 76 technical contacts from the OneGeology administrative database (as of 23/04/2024)
 
 ## Present (accepted)
-* Amaya Fuenzalida Velasco (AV) ~ Bureau de Recherches Géologiques et Minières (BRGM)
 * Carlo Cipolloni (CC) ~ Institute for Environmental Protection and Research (ISPRA) (Geological Survey of Italy)
+* Carlos Eduardo Miranda Mota (CM) ~ 
 * James Passmore (JP) ~ British Geological Survey (BGS)
 * Marcus Sen (MS) ~ British Geological Survey (BGS)
+* Amaya Fuenzalida Velasco (AV) ~ Bureau de Recherches Géologiques et Minières (BRGM)
 
 ## Tentative
 * Edd Lewis (EL) ~ British Geological Survey (BGS)
