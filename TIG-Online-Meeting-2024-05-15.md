@@ -8,11 +8,12 @@
 ## Present (accepted)
 * Carlo Cipolloni (CC) ~ Institute for Environmental Protection and Research (ISPRA) (Geological Survey of Italy)
 * Carlos Eduardo Miranda Mota (CM) ~ Serviço Geológico do Brasil (CRPM)
+* Tomas Lindberg (TL) ~ Swedish Geological Survey (SGU)
 * James Passmore (JP) ~ British Geological Survey (BGS)
 * Marcus Sen (MS) ~ British Geological Survey (BGS)
 * Amaya Fuenzalida Velasco (AV) ~ Bureau de Recherches Géologiques et Minières (BRGM)
 
-## Tentative
+## (tentative)
 * Edd Lewis (EL) ~ British Geological Survey (BGS)
 * José Román Hernández Manchado (JM) ~ Instituto Geológico y Minero de España (IGME)
 
