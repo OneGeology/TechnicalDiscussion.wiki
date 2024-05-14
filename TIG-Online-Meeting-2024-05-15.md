@@ -19,7 +19,7 @@
 ## Apologies (declined)
 * Heryk Julien ~ Natural Resources Canada, Geological Survey of Canada (NRCan/RNCan)
 * Martin Schiegl ~ Geologische Bundesanstalt / Geological Survey of Austria (GSA)
-* Lena Seternes ~ (NGU)
+* Lena Seternes ~ Norges Geologiske Undersokelse / Geological Survey of Norway (NGU)
 * Andrew Zaffos ~ Arizona Geological Survey (AGS)
 
 
