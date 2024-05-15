@@ -40,7 +40,7 @@ Don't know yet whether this now deployed.  MS unable to say from his deploy of c
 
 * _Portal ~ NM, to test using Google Analytics as well as current tool on the portal, so we can compare outputs. Experimented with Google Analytics but didn't have access to LAYER names used. Wanted to know when users added particular layers. Would welcome any input from others who may have ideas. EB suggested using a dynamically generated page with layer name in it. is this still relevant?_
 
-Better reporting is still wanted, but think this issue is currently dead considering NM no longer works at BRGM, and because as reported by DL Google Analytics has moved on to another version (4.0) which is significantly different from previous versions so any investigatinos carried out by NM would no longer be implementable. ~ **closed**
+Better reporting is still wanted, but think this issue is currently dead considering NM no longer works at BRGM, and because as reported by DL Google Analytics has moved on to another version (4.0) which is significantly different from previous versions so any investigationo carried out by NM would no longer be implementable. ~ **closed**
 
 * _Issues ~ JP and NM to discuss how to prioritise reported issues as part of their review of issues task_
 
@@ -49,11 +49,24 @@ NM moved on at BRGM before this discussion could occur (and has now left).  JP a
 * Documentation ~ NM to have a first stab at writing document to say which layers will automatically show. NM has sent JP an initial document. Can discuss whether this is correct or not later, just need to make public the way it is done currently to start with. Could make this information available on the portal if it is short enough, otherwise could put in cookbook use of portal documentation or separate snippet somewhere?
 
 * Documentation ~ JP to look at documentation to better highlight SLDs in new cookbook
-* Web site ~ [ALL] comments on any good/bad points with current web site.
-* Documentation ~ [ALL] Request for comments on current cookbook documentation
-* Digital twins ~ [ALL] Review the Terms of Reference (https://github.com/OneGeology/TechnicalDiscussion/wiki/OneGeology-Digital-Twin-Working-Group-Terms-of-Reference-objectives-(draft-for-comment) and send any comments to JP
+* _Web site ~ [ALL] comments on any good/bad points with current web site._
+
+New web site was released, so comments about old site no longer relevant ~ **closed**
+
+* _Documentation ~ [ALL] Request for comments on current cookbook documentation_
+
+This issue was particularly relevant at previous TIG meeting over new github based documentation, which has now been released for a while now. Any comments recieved should now be incorporated, or be listed in documentation issues (https://github.com/OneGeology/documentation/issues). Any new comments  should be raised in issues ~ **closed**
+
+* _Digital twins ~ [ALL] Review the Terms of Reference (https://github.com/OneGeology/TechnicalDiscussion/wiki/OneGeology-Digital-Twin-Working-Group-Terms-of-Reference-objectives-(draft-for-comment) and send any comments to JP_
+
+Some comments were received, and a OneGeology Digital Twin Group (ODTG) was set up, though currently not active.  DL reported from his activities in a similar group to OneGeology that there isn't currently much digital twin activity.  ~ **closed**
+
 * NM and MS to discuss production / staging and development branches. Will eventually need documentation
-* JP organise tutorial on using the docker / sphinx to help contribute to OneGeology documentation/translations. It was felt that one to one sessions were better than a workshop as part of a TIG meeting.
+
+
+* _JP organise tutorial on using the docker / sphinx to help contribute to OneGeology documentation/translations. It was felt that one to one sessions were better than a workshop as part of a TIG meeting._
+
+Not actioned  ~ **ongoing**
 
 ### IGC Korea (25 - 31 August 2024)
 * Configuring a `Climate Action` layer and a `GeoHazards` layer for the OneGeology portal to showcase OneGeology members activites/projects in those areas. To be released in time for the IGC 2024 T22 (GIS and Remote Sensing) / Session 4 - OneGeology: Digital Geosciences for a Better Future session see https://www.igc2024korea.org/content/14403 for details.  James Johnson (Geoscience Australia) will give a presentation `entitled  “OneGeology Projects: Climate Action, Geohazards and of course, the Global Geological Map”`
