@@ -23,7 +23,6 @@
 * Lena Seternes ~ Norges Geologiske Undersokelse / Geological Survey of Norway (NGU)
 * Andrew Zaffos ~ Arizona Geological Survey (AGS)
 
-
 ## Agenda
 
 ### Minutes of last meeting
@@ -43,22 +42,30 @@ _Note: NM no longer works in a role at BRGM supporting OneGeology_
 * NM and MS to discuss production / staging and development branches. Will eventually need documentation
 * JP organise tutorial on using the docker / sphinx to help contribute to OneGeology documentation/translations. It was felt that one to one sessions were better than a workshop as part of a TIG meeting.
 
-### IGC Korea
+### IGC Korea (25 - 31 August 2024)
 * Configuring a `Climate Action` layer and a `GeoHazards` layer for the OneGeology portal to showcase OneGeology members activites/projects in those areas. To be released in time for the IGC 2024 T22 (GIS and Remote Sensing) / Session 4 - OneGeology: Digital Geosciences for a Better Future session see https://www.igc2024korea.org/content/14403 for details.  James Johnson (Geoscience Australia) will give a presentation `entitled  “OneGeology Projects: Climate Action, Geohazards and of course, the Global Geological Map”`
 1. Suggest to use the IUGS GTWG draft geoscienceThematicKeywords codelist (which originates from the OneGeology picklist of terms initally developed by the IOneGeology-Europe project) ~ https://docs.google.com/spreadsheets/d/1pPLrj2mkLdVepvCVzmc7TtTOV7zB2PQUnvWOWJWd6rU/edit?usp=sharing; any other candidates?
+2. Should we have an IGC2024 tag to highlight issues that should be solved/resolved before IGC
+3. Internal deadlines.
 
+
+### Portal code collaboration
 
 ### Technical updates and progress reports
 #### Portal
+
 #### Catalogue
+
 #### Web site
- * https://onegeology.org/
+
 #### Documentation
+
 #### Digital twins
  * https://onegeology.org/specialist-projects/digital-twin.html
 
-
 ### Issues
+Cookbook/Documentation ~ https://github.com/OneGeology/documentation/issues
+Technical ~ https://github.com/OneGeology/TechnicalDiscussion/issues
 
 ### Requests for assistance
 
