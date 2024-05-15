@@ -52,6 +52,8 @@ _Note: NM no longer works in a role at BRGM supporting OneGeology_
 
 ### Portal code collaboration
 
+### OGC APIs
+
 ### Technical updates and progress reports
 #### Portal
 
