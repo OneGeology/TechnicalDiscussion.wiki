@@ -100,6 +100,8 @@ AV reports that should leave no less than 2 weeks before Busan to register any n
 
 #### Web site
 
+New web site was released
+
 #### Documentation
 
 #### Digital twins
@@ -107,13 +109,22 @@ AV reports that should leave no less than 2 weeks before Busan to register any n
 
 ### Issues
 Cookbook/Documentation ~ https://github.com/OneGeology/documentation/issues
+
 Technical ~ https://github.com/OneGeology/TechnicalDiscussion/issues
 
 ### Requests for assistance
 
+None recieved
+
 ### AOB
 
+AV to provide JP with list of all BRGM technical contacts so they can be added to the OneGeology administrative database and therefore recieve direct invites to future TIGs
+
 ### Date of next meeting
+
+AV suggested end of June beginning of July to avoid holidays
+
+JP to circulate poll
 
 ## Quick links
 * [Production portal](https://portal.onegeology.org/OnegeologyGlobal/)
