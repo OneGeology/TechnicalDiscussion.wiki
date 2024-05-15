@@ -27,15 +27,27 @@
 ## Agenda
 
 ### Minutes of last meeting
-Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki/TIG-Online-Meeting-2021-12-13
+_Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki/TIG-Online-Meeting-2021-12-13_
+
+Minutes of previous meeting were accepted
 
 ### Matters arising/ongoing
 _Note: NM no longer works at BRGM_
 
-* Portal ~ NM to change portal to ignore the parent geographic areas for services and maintain hierarchy in Portal itself. (https://github.com/OneGeology/TechnicalDiscussion/issues/33) reported done in staging, when deployed to live we can update cookbook documentation so service providers are not required to put the parent areas in their services.
-* Portal ~ NM, to test using Google Analytics as well as current tool on the portal, so we can compare outputs. Experimented with Google Analytics but didn't have access to LAYER names used. Wanted to know when users added particular layers. Would welcome any input from others who may have ideas. EB suggested using a dynamically generated page with layer name in it. _Still relevant?_
-* Issues ~ JP and NM to discuss how to prioritise reported issues as part of their review of issues task
-* Documentation ~ NM to have a first stab at writing document to say which layers will automatically show NM has sent JP an initial document. Can discuss whether this is correct or not later, just need to make public the way it is done currently to start with. Could make this information available on the portal if it is short enough, otherwise could put in cookbook use of portal documentation or separate snippet somewhere?
+* _Portal ~ NM to change portal to ignore the parent geographic areas for services and maintain hierarchy in Portal itself. (https://github.com/OneGeology/TechnicalDiscussion/issues/33) reported done in staging, when deployed to live we can update cookbook documentation so service providers are not required to put the parent areas in their services._
+
+Don't know yet whether this now deployed.  MS unable to say from his deploy of code; no BRGM technical team available to comment ~ **ongoing**
+
+* _Portal ~ NM, to test using Google Analytics as well as current tool on the portal, so we can compare outputs. Experimented with Google Analytics but didn't have access to LAYER names used. Wanted to know when users added particular layers. Would welcome any input from others who may have ideas. EB suggested using a dynamically generated page with layer name in it. is this still relevant?_
+
+Better reporting is still wanted, but think this issue is currently dead considering NM no longer works at BRGM, and because as reported by DL Google Analytics has moved on to another version (4.0) which is significantly different from previous versions so any investigatinos carried out by NM would no longer be implementable. ~ **closed**
+
+* _Issues ~ JP and NM to discuss how to prioritise reported issues as part of their review of issues task_
+
+NM moved on at BRGM before this discussion could occur (and has now left).  JP and AV (New OneGeology technical lead at BRGM) did a review of open issues and did some prioritization, but a fuller discussion still needs to happen.  ~ **ongoing**
+
+* Documentation ~ NM to have a first stab at writing document to say which layers will automatically show. NM has sent JP an initial document. Can discuss whether this is correct or not later, just need to make public the way it is done currently to start with. Could make this information available on the portal if it is short enough, otherwise could put in cookbook use of portal documentation or separate snippet somewhere?
+
 * Documentation ~ JP to look at documentation to better highlight SLDs in new cookbook
 * Web site ~ [ALL] comments on any good/bad points with current web site.
 * Documentation ~ [ALL] Request for comments on current cookbook documentation
