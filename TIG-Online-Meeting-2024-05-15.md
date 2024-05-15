@@ -49,6 +49,9 @@ NM moved on at BRGM before this discussion could occur (and has now left).  JP a
 * Documentation ~ NM to have a first stab at writing document to say which layers will automatically show. NM has sent JP an initial document. Can discuss whether this is correct or not later, just need to make public the way it is done currently to start with. Could make this information available on the portal if it is short enough, otherwise could put in cookbook use of portal documentation or separate snippet somewhere?
 
 * Documentation ~ JP to look at documentation to better highlight SLDs in new cookbook
+
+Not knowingly actioned
+
 * _Web site ~ [ALL] comments on any good/bad points with current web site._
 
 New web site was released, so comments about old site no longer relevant ~ **closed**
@@ -66,13 +69,24 @@ Some comments were received, and a OneGeology Digital Twin Group (ODTG) was set 
 
 * _JP organise tutorial on using the docker / sphinx to help contribute to OneGeology documentation/translations. It was felt that one to one sessions were better than a workshop as part of a TIG meeting._
 
-Not actioned  ~ **ongoing**
+Not actioned will address if there is a need ~ **ongoing**
 
 ### IGC Korea (25 - 31 August 2024)
 * Configuring a `Climate Action` layer and a `GeoHazards` layer for the OneGeology portal to showcase OneGeology members activites/projects in those areas. To be released in time for the IGC 2024 T22 (GIS and Remote Sensing) / Session 4 - OneGeology: Digital Geosciences for a Better Future session see https://www.igc2024korea.org/content/14403 for details.  James Johnson (Geoscience Australia) will give a presentation `entitled  “OneGeology Projects: Climate Action, Geohazards and of course, the Global Geological Map”`
-1. Suggest to use the IUGS GTWG draft geoscienceThematicKeywords codelist (which originates from the OneGeology picklist of terms initally developed by the IOneGeology-Europe project) ~ https://docs.google.com/spreadsheets/d/1pPLrj2mkLdVepvCVzmc7TtTOV7zB2PQUnvWOWJWd6rU/edit?usp=sharing; any other candidates?
-2. Should we have an IGC2024 tag to highlight issues that should be solved/resolved before IGC
-3. Internal deadlines.
+
+_1. Suggest to use the IUGS GTWG draft geoscienceThematicKeywords codelist (which originates from the OneGeology picklist of terms initally developed by the OneGeology-Europe project) ~ https://docs.google.com/spreadsheets/d/1pPLrj2mkLdVepvCVzmc7TtTOV7zB2PQUnvWOWJWd6rU/edit?usp=sharing; any other candidates?_
+
+MS Not sure if we should include terms Bushfires in geology codelist
+
+EL Suggested DDE hierachical list https://opencode.deep-time.org/dde/dde-medata/-/blob/main/release20231107/DDE_metadata_standard_release_2023-11-07.pdf as an alternative approach
+
+_2. Should we have an IGC2024 tag to highlight issues that should be solved/resolved before IGC_
+
+No decision
+
+_3. Internal deadlines._
+
+AV reports that should leave no less than 2 weeks before Busan to register any new services
 
 
 ### Portal code collaboration
