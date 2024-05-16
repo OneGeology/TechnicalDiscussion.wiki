@@ -83,9 +83,13 @@ The intention discussed in the OOG is to send around a spreadsheet/template to a
 
 _1. JP suggests to use the IUGS GTWG draft geoscienceThematicKeywords codelist (which originates from the OneGeology picklist of terms initally developed by the OneGeology-Europe project) ~ https://docs.google.com/spreadsheets/d/1pPLrj2mkLdVepvCVzmc7TtTOV7zB2PQUnvWOWJWd6rU/edit?usp=sharing; any other candidates?_
 
-MS Not sure if we should include terms Bushfires in geology codelist
+Several activities in the GA list do not fit within Geology scope such as bushfires and coral bleacing, and MS feels should not be included a geology codelist.  There is though a request from the OSSC to include such activities, so some codelist would be nice.
 
-EL Suggested DDE hierachical list https://opencode.deep-time.org/dde/dde-medata/-/blob/main/release20231107/DDE_metadata_standard_release_2023-11-07.pdf as an alternative approach
+EL Suggested DDE hierachical list https://opencode.deep-time.org/dde/dde-medata/-/blob/main/release20231107/DDE_metadata_standard_release_2023-11-07.pdf as an alternative approach.
+
+JP will review code lists and come up with spreadsheet for data collection.
+
+JP has created a prototype service along the lines of the digital twins catalogue service and will investigate various ways to group/show GSO data provided.
 
 _2. Should we have an IGC2024 tag to highlight issues that should be solved/resolved before IGC_
 
