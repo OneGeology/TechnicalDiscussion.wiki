@@ -75,7 +75,7 @@ As NM has left BRGM this will be discussed with the new team of BRGM developers 
 Not actioned will address if there is a need ~ **ongoing**
 
 ### IGC Korea (25 - 31 August 2024)
-A straw poll of attendees found that GA, BGS, PKI will have some representation at IGC 2024.  Others still confirming, or cannot attend.
+A poll of attendees found that GA, BGS, PKI will have some representation at IGC 2024.  Others still confirming, or cannot attend.
 
 * Configuring a `Climate Action` layer and a `GeoHazards` layer for the OneGeology portal to showcase OneGeology members activites/projects in those areas. To be released in time for the IGC 2024 T22 (GIS and Remote Sensing) / Session 4 - OneGeology: Digital Geosciences for a Better Future session see https://www.igc2024korea.org/content/14403 for details.  James Johnson (Geoscience Australia) will give a presentation `entitled  “OneGeology Projects: Climate Action, Geohazards and of course, the Global Geological Map”`
 
@@ -99,9 +99,11 @@ AV reports that should leave no less than 2 weeks before Busan to register any n
 The Portal code to date has been developed within BRGM. It was agreed by the consortium to publish the Portal code under an Open Source licence to enable wider collaborative development. The first step has been taken by publishing the code at https://github.com/OneGeology/OneGeology_Portal under the CeCILL FREE SOFTWARE LICENSE. BGS have confirmed that they can build and deploy the Portal internally and update dependencies to modern versions. There are various ideas of improvements that could be made to the code such as automated assistance in checking services against the OneGeology Profile and enabling use of newer OGC API services, for example. Therefore, we are asking other participants whether they have developers who might be able to join in contributing to Portal development. It has an HTML/Javascript front-end using libraries such as OpenLayers and a Java back-end.
 
 ### OGC APIs
-A straw poll of attendees found that most organizations are not yet using the new OGC APIs to provide access to data.  DL reported some investigation of use of OGC API features using PyGeoAPI. Geoscience Australia is still heavily invested in use of complex feature WFS to power their applications, though external demand is low.  BGS is actively using OGC API features as part of it's data access offerings.
+A poll of attendees found that most organizations are not yet using the new OGC APIs to provide access to data.  DL reported some investigation of use of OGC API features using PyGeoAPI. Geoscience Australia is still heavily invested in use of complex feature WFS to power their applications, though external demand is low.  BGS is actively using OGC API features as part of it's data access offerings.
 
 EL reported that OpenLayers JavaScript library (used by the Portal) supports Features and tiles (vector and raster).
+
+Felt we should investigate the possibility of adding ability to use the OGC APIs in the portal especially tiles.  Possibly somthing that could be investigated through collaborative portal code development 
 
 ### Technical updates and progress reports
 #### Portal
