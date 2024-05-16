@@ -97,6 +97,9 @@ AV reports that should leave no less than 2 weeks before Busan to register any n
 The Portal code to date has been developed within BRGM. It was agreed by the consortium to publish the Portal code under an Open Source licence to enable wider collaborative development. The first step has been taken by publishing the code at https://github.com/OneGeology/OneGeology_Portal under the CeCILL FREE SOFTWARE LICENSE. BGS have confirmed that they can build and deploy the Portal internally and update dependencies to modern versions. There are various ideas of improvements that could be made to the code such as automated assistance in checking services against the OneGeology Profile and enabling use of newer OGC API services, for example. Therefore, we are asking other participants whether they have developers who might be able to join in contributing to Portal development. It has an HTML/Javascript front-end using libraries such as OpenLayers and a Java back-end.
 
 ### OGC APIs
+A straw poll of attendees found that most organizations are not yet using the new OGC APIs to provide access to data.  DL reported some investigation of use of OGC API features using PyGeoAPI. Geoscience Australia is still heavily invested in use of complex feature WFS to power their applications, though external demand is low.  BGS is actively using OGC API features as part of it's data access offerings.
+
+EL reported that OpenLayers JavaScript library (used by the Portal) supports Features and tiles (vector and raster).
 
 ### Technical updates and progress reports
 #### Portal
@@ -121,7 +124,7 @@ JP gave a quick demo of Digital twin page/service showing the paper study result
 
 ### Issues
 
-Neither Cookbook/Documentation issues (https://github.com/OneGeology/documentation/issues) or technical issues (https://github.com/OneGeology/TechnicalDiscussion/issues) were discussed.  Most deemed too technical for the majority of the attendees.
+Neither Cookbook/Documentation issues or technical issues were discussed.  Most deemed too technical for the majority of the attendees.
 
 ### Requests for assistance
 
