@@ -34,7 +34,7 @@ Minutes of previous meeting were accepted
 ### Matters arising/ongoing
 _Note: NM no longer works at BRGM_
 
-* _Portal ~ NM to change portal to ignore the parent geographic areas for services and maintain hierarchy in Portal itself. (https://github.com/OneGeology/TechnicalDiscussion/issues/33) reported done in staging, when deployed to live we can update cookbook documentation so service providers are not required to put the parent areas in their services._
+* _Portal ~ NM to change portal to ignore the parent geographic areas for services and maintain hierarchy in Portal itself. (https://github.com/OneGeology/TechnicalDiscussion/issues/33) reported done in staging, when deployed to live we can update cookbook documentation, so service providers are not required to put the parent areas in their services._
 
 Don't know yet whether this now deployed.  MS unable to say from his deploy of code; no BRGM technical team available to comment ~ **ongoing**
 
@@ -48,7 +48,7 @@ NM moved on at BRGM before this discussion could occur (and has now left).  JP a
 
 * _Documentation ~ NM to have a first stab at writing document to say which layers will automatically show. NM has sent JP an initial document. Can discuss whether this is correct or not later, just need to make public the way it is done currently to start with. Could make this information available on the portal if it is short enough, otherwise could put in cookbook use of portal documentation or separate snippet somewhere?_
 
-The list of auto layers is avaialble through the portal code repository (https://github.com/OneGeology/OneGeology_Portal/blob/master/src/main/webapp/data/autolayer.xml) but an explanatory documet as to policy around which layers are included is not yet developed/available.  JP to discuss with AV and BRGM developers ~ **ongoing**
+The list of auto layers is availalble through the portal code repository (https://github.com/OneGeology/OneGeology_Portal/blob/master/src/main/webapp/data/autolayer.xml) but an explanatory document as to policy around which layers are included is not yet developed/available.  JP to discuss with AV and BRGM developers ~ **ongoing**
 
 * _Documentation ~ JP to look at documentation to better highlight SLDs in new cookbook_
 
@@ -60,7 +60,7 @@ New web site was released, so comments about old site no longer relevant ~ **clo
 
 * _Documentation ~ [ALL] Request for comments on current cookbook documentation_
 
-This issue was particularly relevant at previous TIG meeting over new github based documentation, which has now been released for a while now. Any comments recieved should now be incorporated, or be listed in documentation issues (https://github.com/OneGeology/documentation/issues). Any new comments  should be raised in issues ~ **closed**
+This issue was particularly relevant at previous TIG meeting over new GitHub based documentation, which has now been released for a while now. Any comments received should now be incorporated, or be listed in documentation issues (https://github.com/OneGeology/documentation/issues). Any new comments should be raised in issues ~ **closed**
 
 * _Digital twins ~ [ALL] Review the Terms of Reference (https://github.com/OneGeology/TechnicalDiscussion/wiki/OneGeology-Digital-Twin-Working-Group-Terms-of-Reference-objectives-(draft-for-comment) and send any comments to JP_
 
@@ -75,17 +75,17 @@ As NM has left BRGM this will be discussed with the new team of BRGM developers 
 Not actioned will address if there is a need ~ **ongoing**
 
 ### IGC Korea (25 - 31 August 2024)
-A poll of attendees found that GA, BGS, PKI will have some representation at IGC 2024.  Others still confirming, or cannot attend.
+A poll of attendees found that GA, BGS, PKI will have some representation at IGC 2024.  Others still confirming or cannot attend.
 
-_Configuring a `Climate Action` layer and a `GeoHazards` layer for the OneGeology portal to showcase OneGeology members activites/projects in those areas. To be released in time for the IGC 2024 T22 (GIS and Remote Sensing) / Session 4 - OneGeology: Digital Geosciences for a Better Future session see https://www.igc2024korea.org/content/14403 for details.  James Johnson (Geoscience Australia) will give a presentation `entitled  “OneGeology Projects: Climate Action, Geohazards and of course, the Global Geological Map”`_
+_Configuring a `Climate Action` layer and a `Geohazards` layer for the OneGeology portal to showcase OneGeology members activities/projects in those areas. To be released in time for the IGC 2024 T22 (GIS and Remote Sensing) / Session 4 - OneGeology: Digital Geosciences for a Better Future session see https://www.igc2024korea.org/content/14403 for details.  James Johnson (Geoscience Australia) will give a presentation `entitled  “OneGeology Projects: Climate Action, Geohazards and of course, the Global Geological Map”`_
 
-The intention discussed in the OOG is to send around a spreadsheet/template to all GSOs to provide an index of `Climate Action` and `GeoHazards` projects and activities to be able to create some layers that can be shown on the OneGeology portal.  The OOG/TIG were to select appropriate code lists to attribute these activites to allow filtering/map symbology.  No decision has been made on code lists by the OGG, in the meantime GSJ and GA have produced documents for their activities (with no codelist attribution).
+The intention discussed in the OOG is to send around a spreadsheet/template to all GSOs to provide an index of `Climate Action` and `Geohazards` projects and activities to be able to create some layers that can be shown on the OneGeology portal.  The OOG/TIG were to select appropriate code lists to attribute these activities to allow filtering/map symbology.  No decision has been made on code lists by the OGG, in the meantime GSJ and GA have produced documents for their activities (with no codelist attribution).
 
-_1. JP suggests to use the IUGS GTWG draft geoscienceThematicKeywords codelist (which originates from the OneGeology picklist of terms initally developed by the OneGeology-Europe project) ~ https://docs.google.com/spreadsheets/d/1pPLrj2mkLdVepvCVzmc7TtTOV7zB2PQUnvWOWJWd6rU/edit?usp=sharing; any other candidates?_
+_1. JP suggests using the IUGS GTWG draft geoscienceThematicKeywords codelist (which originates from the OneGeology picklist of terms initially developed by the OneGeology-Europe project) ~ https://docs.google.com/spreadsheets/d/1pPLrj2mkLdVepvCVzmc7TtTOV7zB2PQUnvWOWJWd6rU/edit?usp=sharing; any other candidates?_
 
-Several activities in the GA list do not fit within Geology scope such as bushfires and coral bleacing, and MS feels should not be included a geology codelist.  There is though a request from the OSSC to include such activities, so some codelist would be nice.
+Several activities in the GA list do not fit within Geology scope such as bushfires and coral bleaching, and MS feels should not be included a geology codelist.  There is though a request from the OSSC to include such activities, so some codelist would be nice.
 
-EL Suggested DDE hierachical list https://opencode.deep-time.org/dde/dde-medata/-/blob/main/release20231107/DDE_metadata_standard_release_2023-11-07.pdf as an alternative approach.
+EL Suggested DDE hierarchical list https://opencode.deep-time.org/dde/dde-medata/-/blob/main/release20231107/DDE_metadata_standard_release_2023-11-07.pdf as an alternative approach.
 
 JP will review code lists and come up with spreadsheet for data collection.
 
@@ -102,14 +102,14 @@ AV reports that should leave no less than 2 weeks before Busan to register any n
 
 ### Portal code collaboration
 
-The Portal code to date has been developed within BRGM. It was agreed by the consortium to publish the Portal code under an Open Source licence to enable wider collaborative development. The first step has been taken by publishing the code at https://github.com/OneGeology/OneGeology_Portal under the CeCILL FREE SOFTWARE LICENSE. BGS have confirmed that they can build and deploy the Portal internally and update dependencies to modern versions. There are various ideas of improvements that could be made to the code such as automated assistance in checking services against the OneGeology Profile and enabling use of newer OGC API services, for example. Therefore, we are asking other participants whether they have developers who might be able to join in contributing to Portal development. It has an HTML/Javascript front-end using libraries such as OpenLayers and a Java back-end.
+The Portal code to date has been developed within BRGM. It was agreed by the consortium to publish the Portal code under an Open Source licence to enable wider collaborative development. The first step has been taken by publishing the code at https://github.com/OneGeology/OneGeology_Portal under the CeCILL FREE SOFTWARE LICENSE. BGS have confirmed that they can build and deploy the Portal internally and update dependencies to modern versions. There are various ideas of improvements that could be made to the code such as automated assistance in checking services against the OneGeology Profile and enabling use of newer OGC API services, for example. Therefore, we are asking other participants whether they have developers who might be able to join in contributing to Portal development. It has an HTML/JavaScript front-end using libraries such as OpenLayers and a Java back-end.
 
 ### OGC APIs
-A poll of attendees found that most organizations are not yet using the new OGC APIs to provide access to data.  DL reported some investigation of use of OGC API features using PyGeoAPI. Geoscience Australia is still heavily invested in use of complex feature WFS to power their applications, though external demand is low.  BGS is actively using OGC API features as part of it's data access offerings.
+A poll of attendees found that most organizations are not yet using the new OGC APIs to provide access to data.  DL reported some investigation of use of OGC API features using pygeoapi. Geoscience Australia is still heavily invested in use of complex feature WFS to power their applications, though external demand is low.  BGS is actively using OGC API features as part of its data access offerings.
 
 EL reported that OpenLayers JavaScript library (used by the Portal) supports Features and tiles (vector and raster).
 
-Felt we should investigate the possibility of adding ability to use the OGC APIs in the portal especially tiles.  Possibly somthing that could be investigated through collaborative portal code development 
+Felt we should investigate the possibility of adding ability to use the OGC APIs in the portal especially tiles.  Possibly something that could be investigated through collaborative portal code development 
 
 ### Technical updates and progress reports
 #### Portal
@@ -129,12 +129,12 @@ New web site was released
 No report
 
 #### Digital twins
-JP gave a quick demo of Digital twin page/service showing the paper study results of the OneGeology Digital Twin Group (ODTG), as a indicator of what might also be  developed for the `Climate Action` and `GeoHazards` index layers (for IGC 2024)
+JP gave a quick demo of Digital twin page/service showing the paper study results of the OneGeology Digital Twin Group (ODTG), as an indicator of what might also be developed for the `Climate Action` and `Geohazards` index layers (for IGC 2024)
  * https://onegeology.org/specialist-projects/digital-twin.html
 
 ### Issues
 
-Neither Cookbook/Documentation issues or technical issues were discussed.  Most deemed too technical for the majority of the attendees.
+Neither Cookbook/Documentation issues nor technical issues were discussed.  Most deemed too technical for the majority of the attendees.
 
 ### Requests for assistance
 
