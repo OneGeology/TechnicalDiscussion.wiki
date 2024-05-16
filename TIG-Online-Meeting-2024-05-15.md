@@ -40,7 +40,7 @@ Don't know yet whether this now deployed.  MS unable to say from his deploy of c
 
 * _Portal ~ NM, to test using Google Analytics as well as current tool on the portal, so we can compare outputs. Experimented with Google Analytics but didn't have access to LAYER names used. Wanted to know when users added particular layers. Would welcome any input from others who may have ideas. EB suggested using a dynamically generated page with layer name in it. is this still relevant?_
 
-Better reporting is still wanted, but think this issue is currently dead considering NM no longer works at BRGM, and because as reported by DL Google Analytics has moved on to another version (4.0) which is significantly different from previous versions so any investigationo carried out by NM would no longer be implementable. ~ **closed**
+Better reporting is still wanted, but think this issue is currently dead considering NM no longer works at BRGM, and because as reported by DL Google Analytics has moved on to another version (4.0) which is significantly different from previous versions so any investigation carried out by NM would no longer be implementable. ~ **closed**
 
 * _Issues ~ JP and NM to discuss how to prioritise reported issues as part of their review of issues task_
 
@@ -66,7 +66,7 @@ Some comments were received, and a OneGeology Digital Twin Group (ODTG) was set 
 
 * NM and MS to discuss production / staging and development branches. Will eventually need documentation
 
-As NM has left BRGM this will be discussed with the new team of BRGM developers once they have time allocated.
+As NM has left BRGM this will be discussed with the new team of BRGM developers once they have time allocated.  ~ **ongoing**
 
 * _JP organise tutorial on using the docker / sphinx to help contribute to OneGeology documentation/translations. It was felt that one to one sessions were better than a workshop as part of a TIG meeting._
 
@@ -99,13 +99,19 @@ The Portal code to date has been developed within BRGM. It was agreed by the con
 ### Technical updates and progress reports
 #### Portal
 
+No report
+
 #### Catalogue
+
+No report
 
 #### Web site
 
 New web site was released
 
 #### Documentation
+
+No report
 
 #### Digital twins
  * https://onegeology.org/specialist-projects/digital-twin.html
