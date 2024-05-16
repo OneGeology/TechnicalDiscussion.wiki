@@ -79,7 +79,9 @@ A poll of attendees found that GA, BGS, PKI will have some representation at IGC
 
 _Configuring a `Climate Action` layer and a `GeoHazards` layer for the OneGeology portal to showcase OneGeology members activites/projects in those areas. To be released in time for the IGC 2024 T22 (GIS and Remote Sensing) / Session 4 - OneGeology: Digital Geosciences for a Better Future session see https://www.igc2024korea.org/content/14403 for details.  James Johnson (Geoscience Australia) will give a presentation `entitled  “OneGeology Projects: Climate Action, Geohazards and of course, the Global Geological Map”`_
 
-_1. Suggest to use the IUGS GTWG draft geoscienceThematicKeywords codelist (which originates from the OneGeology picklist of terms initally developed by the OneGeology-Europe project) ~ https://docs.google.com/spreadsheets/d/1pPLrj2mkLdVepvCVzmc7TtTOV7zB2PQUnvWOWJWd6rU/edit?usp=sharing; any other candidates?_
+The intention discussed in the OOG is to send around a spreadsheet/template to all GSOs to provide an index of `Climate Action` and `GeoHazards` projects and activities to be able to create some layers that can be shown on the OneGeology portal.  The OOG/TIG were to select appropriate code lists to attribute these activites to allow filtering/map symbology.  No decision has been made on code lists by the OGG, in the meantime GSJ and GA have produced documents for their activities (with no codelist attribution).
+
+_1. JP suggests to use the IUGS GTWG draft geoscienceThematicKeywords codelist (which originates from the OneGeology picklist of terms initally developed by the OneGeology-Europe project) ~ https://docs.google.com/spreadsheets/d/1pPLrj2mkLdVepvCVzmc7TtTOV7zB2PQUnvWOWJWd6rU/edit?usp=sharing; any other candidates?_
 
 MS Not sure if we should include terms Bushfires in geology codelist
 
