@@ -77,7 +77,7 @@ Not actioned will address if there is a need ~ **ongoing**
 ### IGC Korea (25 - 31 August 2024)
 A poll of attendees found that GA, BGS, PKI will have some representation at IGC 2024.  Others still confirming, or cannot attend.
 
-* Configuring a `Climate Action` layer and a `GeoHazards` layer for the OneGeology portal to showcase OneGeology members activites/projects in those areas. To be released in time for the IGC 2024 T22 (GIS and Remote Sensing) / Session 4 - OneGeology: Digital Geosciences for a Better Future session see https://www.igc2024korea.org/content/14403 for details.  James Johnson (Geoscience Australia) will give a presentation `entitled  “OneGeology Projects: Climate Action, Geohazards and of course, the Global Geological Map”`
+_Configuring a `Climate Action` layer and a `GeoHazards` layer for the OneGeology portal to showcase OneGeology members activites/projects in those areas. To be released in time for the IGC 2024 T22 (GIS and Remote Sensing) / Session 4 - OneGeology: Digital Geosciences for a Better Future session see https://www.igc2024korea.org/content/14403 for details.  James Johnson (Geoscience Australia) will give a presentation `entitled  “OneGeology Projects: Climate Action, Geohazards and of course, the Global Geological Map”`_
 
 _1. Suggest to use the IUGS GTWG draft geoscienceThematicKeywords codelist (which originates from the OneGeology picklist of terms initally developed by the OneGeology-Europe project) ~ https://docs.google.com/spreadsheets/d/1pPLrj2mkLdVepvCVzmc7TtTOV7zB2PQUnvWOWJWd6rU/edit?usp=sharing; any other candidates?_
 
