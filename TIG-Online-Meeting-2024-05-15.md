@@ -66,6 +66,7 @@ Some comments were received, and a OneGeology Digital Twin Group (ODTG) was set 
 
 * NM and MS to discuss production / staging and development branches. Will eventually need documentation
 
+As NM has left BRGM this will be discussed with the new team of BRGM developers once they have time allocated.
 
 * _JP organise tutorial on using the docker / sphinx to help contribute to OneGeology documentation/translations. It was felt that one to one sessions were better than a workshop as part of a TIG meeting._
 
@@ -91,6 +92,8 @@ AV reports that should leave no less than 2 weeks before Busan to register any n
 
 ### Portal code collaboration
 
+The Portal code to date has been developed within BRGM. It was agreed by the consortium to publish the Portal code under an Open Source licence to enable wider collaborative development. The first step has been taken by publishing the code at https://github.com/OneGeology/OneGeology_Portal under the CeCILL FREE SOFTWARE LICENSE. BGS have confirmed that they can build and deploy the Portal internally and update dependencies to modern versions. There are various ideas of improvements that could be made to the code such as automated assistance in checking services against the OneGeology Profile and enabling use of newer OGC API services, for example. Therefore, we are asking other participants whether they have developers who might be able to join in contributing to Portal development. It has an HTML/Javascript front-end using libraries such as OpenLayers and a Java back-end.
+
 ### OGC APIs
 
 ### Technical updates and progress reports
@@ -114,11 +117,11 @@ Technical ~ https://github.com/OneGeology/TechnicalDiscussion/issues
 
 ### Requests for assistance
 
-None recieved
+None received
 
 ### AOB
 
-AV to provide JP with list of all BRGM technical contacts so they can be added to the OneGeology administrative database and therefore recieve direct invites to future TIGs
+AV to provide JP with list of all BRGM technical contacts so they can be added to the OneGeology administrative database and therefore receive direct invites to future TIGs
 
 ### Date of next meeting
 
