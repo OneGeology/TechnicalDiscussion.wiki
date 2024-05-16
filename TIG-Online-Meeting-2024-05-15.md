@@ -46,11 +46,13 @@ Better reporting is still wanted, but think this issue is currently dead conside
 
 NM moved on at BRGM before this discussion could occur (and has now left).  JP and AV (New OneGeology technical lead at BRGM) did a review of open issues and did some prioritization, but a fuller discussion still needs to happen.  ~ **ongoing**
 
-* Documentation ~ NM to have a first stab at writing document to say which layers will automatically show. NM has sent JP an initial document. Can discuss whether this is correct or not later, just need to make public the way it is done currently to start with. Could make this information available on the portal if it is short enough, otherwise could put in cookbook use of portal documentation or separate snippet somewhere?
+* _Documentation ~ NM to have a first stab at writing document to say which layers will automatically show. NM has sent JP an initial document. Can discuss whether this is correct or not later, just need to make public the way it is done currently to start with. Could make this information available on the portal if it is short enough, otherwise could put in cookbook use of portal documentation or separate snippet somewhere?_
 
-* Documentation ~ JP to look at documentation to better highlight SLDs in new cookbook
+The list of auto layers is avaialble through the portal code repository (https://github.com/OneGeology/OneGeology_Portal/blob/master/src/main/webapp/data/autolayer.xml) but an explanatory documet as to policy around which layers are included is not yet developed/available.  JP to discuss with AV and BRGM developers ~ **ongoing**
 
-Not knowingly actioned
+* _Documentation ~ JP to look at documentation to better highlight SLDs in new cookbook_
+
+Not knowingly actioned (documentation) ~ **ongoing**
 
 * _Web site ~ [ALL] comments on any good/bad points with current web site._
 
@@ -114,12 +116,12 @@ New web site was released
 No report
 
 #### Digital twins
+JP gave a quick demo of Digital twin page/service showing the paper study results of the OneGeology Digital Twin Group (ODTG), as a indicator of what might also be  developed for the `Climate Action` and `GeoHazards` index layers (for IGC 2024)
  * https://onegeology.org/specialist-projects/digital-twin.html
 
 ### Issues
-Cookbook/Documentation ~ https://github.com/OneGeology/documentation/issues
 
-Technical ~ https://github.com/OneGeology/TechnicalDiscussion/issues
+Neither Cookbook/Documentation issues (https://github.com/OneGeology/documentation/issues) or technical issues (https://github.com/OneGeology/TechnicalDiscussion/issues) were discussed.  Most deemed too technical for the majority of the attendees.
 
 ### Requests for assistance
 
