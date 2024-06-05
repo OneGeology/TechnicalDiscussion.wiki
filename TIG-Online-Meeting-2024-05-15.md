@@ -64,7 +64,7 @@ This issue was particularly relevant at previous TIG meeting over new GitHub bas
 
 * _Digital twins ~ [ALL] Review the Terms of Reference (https://github.com/OneGeology/TechnicalDiscussion/wiki/OneGeology-Digital-Twin-Working-Group-Terms-of-Reference-objectives-(draft-for-comment) and send any comments to JP_
 
-Some comments were received, and a OneGeology Digital Twin Group (ODTG) was set up, though currently not active.  DL reported from his activities in a similar group to OneGeology that there isn't currently much digital twin activity.  ~ **closed**
+Some comments were received, and a OneGeology Digital Twin Group (ODTG) was set up (minutes of first meeting can be found at https://onegeology.org/archive/docs/meetings/dgtw_meeting_notes_2022February01.pdf), though currently not active.  DL reported from his activities in a similar group to OneGeology that there isn't currently much digital twin activity.  ~ **closed**
 
 * NM and MS to discuss production / staging and development branches. Will eventually need documentation
 
