@@ -19,3 +19,6 @@
 |UK|Nottingham|GMT/BST|BST (UTC+1) used March to October, switchover dates vary. GMT (UTC)|
 |||||
 
+World Clock planning for PMs (June 2024)
+
+https://www.timeanddate.com/worldclock/meetingtime.html?day=27&month=6&year=2024&p1=1323&p2=248&p3=57&p4=235&p5=259&p6=195&p7=16&p8=1376&p9=78&p10=133&p11=101&iv=1800
