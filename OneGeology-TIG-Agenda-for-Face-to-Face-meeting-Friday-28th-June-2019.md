@@ -51,7 +51,7 @@
         
 1. Service Monitoring
     * reporting (for example how can we use it to monitor 95% up time for accreditation)
-    * maps (KML?) (can we replace the www.onegeology.org KML of active countries and regions)
+    * maps (KML?) (can we replace the onegeology.org KML of active countries and regions)
    
 1. Portal feedback
     * What do our users think?
