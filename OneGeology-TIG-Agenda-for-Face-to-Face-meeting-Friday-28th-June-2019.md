@@ -1,5 +1,5 @@
 1. Minutes of the last meeting 
-(http://onegeology.org/docs/meetings/TIG-Agreements-and-actions-Canada-2018.pdf)
+(https://onegeology.org/archive/docs/meetings/TIG-Agreements-and-actions-Canada-2018.pdf)
 
 1. Actions arising
 
@@ -9,7 +9,7 @@
     * Opening up forge / how to report an issue
     
 1. Establishing a standards group for Digital Twin
-(and other actions from http://www.onegeology.org/docs/meetings/OSSC_MeetingMinutes_March_2019.pdf)
+(and other actions from https://onegeology.org/archive/docs/meetings/OSSC_MeetingMinutes_March_2019.pdf)
 
 1. Improving involvement (open source platforms)
     * issues with using git(hub|lab)?
@@ -35,7 +35,7 @@
 
         1. Thematic keywords / @ style keywords in general
         should/could we be using vocabularies instead or as well, for example:
-          * http://ogc2.bgs.ac.uk/cgi-bin/GEMAS/ows?Service=WMS&request=GetCapabilities
+          * https://ogc2.bgs.ac.uk/cgi-bin/GEMAS/ows?Service=WMS&request=GetCapabilities
           * https://gs-seamless-og.geoscience.nsw.gov.au/geoserver/wms?version=1.3.0&service=WMS&request=GetCapabilities
 
         1. Is the profile working?
