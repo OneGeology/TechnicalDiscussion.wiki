@@ -11,6 +11,8 @@
 * James Passmore (JP) ~ British Geological Survey (BGS)
 
 ## Apologies (rejected)
+* Max Fernandez Alonso ~ Africa Museum
+* Eric Boisvert ~ 
 
 ## tentative
 
