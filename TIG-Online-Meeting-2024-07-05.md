@@ -52,7 +52,7 @@ _To review_
 1. How many classifier layers should we use?
 
 _Quick poll_
-How many orgainizayions are wanting to submit project inforamtion?
+How many orgainizations are wanting to submit project inforamtion?
 
 ### Technical updates and progress reports
 #### Portal
