@@ -18,7 +18,7 @@
 Minutes of last meeting ~ 
 
 ### Matters arising/ongoing
-
+1. _AV to provide JP with list of all BRGM technical contacts so they can be added to the OneGeology administrative database and therefore receive direct invites to future TIGs_ ~ done
 
 ## Quick links
 * [Production portal](https://portal.onegeology.org/OnegeologyGlobal/)
