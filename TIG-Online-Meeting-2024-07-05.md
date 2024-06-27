@@ -31,7 +31,7 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 1. AV to provide JP with list of all BRGM technical contacts so they can be added to the OneGeology administrative database and therefore receive direct invites to future TIGs ~ **closed**
 
 ### IGC Korea (25 - 31 August 2024)
-_preamble_
+_Preamble_
 
 JP has taken the reports provided by GSJ and GA and attempted to collate them into a [harmonized spreadheet](https://github.com/user-attachments/files/16017762/CategorizingMaster_draftV1.xlsx).  They have used terms from three vocabularies as classifiers for the climate action/natural hazard/geohazard activities, namely:
 
@@ -45,10 +45,14 @@ JP has used this spreadsheet as input to a GeoPackage data source for a MapServe
 
 JP has set up a web page that gives examples of outputs from this straw-man service https://ogc.bgs.ac.uk/ClimateAction/index.html
 
+_To review_
+1. JP has asked GSJ and GA to look at the harmonized spreadsheet for errors and to map their projects to the selected classifiers, but can the TIG also look at the selected classifiers and discuss if the approach is appropriate.
+1. Is there anything else we should attempt to capture in the data (dates, funding, ...?)
+1. JP has used cluster layers based on centroids of the GSO organizations, is this fair, or should we use centroids for the regions/countries (how would this work for say global datasets?) or should we require bounding boxes for projects (defaulting to the UN Region)?
+1. How many classifier layers should we use?
 
-
-
-
+_Quick poll_
+How many orgainizayions are wanting to submit project inforamtion?
 
 ### Technical updates and progress reports
 #### Portal
