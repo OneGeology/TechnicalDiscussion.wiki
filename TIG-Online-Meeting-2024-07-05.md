@@ -1,6 +1,30 @@
-# OneGeology Technical Implementation Group Online Meeting ~ Wednesday 7th July 2024
+# OneGeology Technical Implementation Group Online Meeting (25) ~ Friday 7th July 2024
 
 **UTC 07:00 08:00**
 
 ## Invited
 76 technical contacts from the OneGeology administrative database (as of 27/06/2024)
+
+## Agenda
+
+## Present (accepted)
+* James Passmore (JP) ~ British Geological Survey (BGS)
+
+## Apologies (rejected)
+
+## tentative
+
+### Minutes of last meeting
+Minutes of last meeting ~ 
+
+### Matters arising/ongoing
+
+
+## Quick links
+* [Production portal](https://portal.onegeology.org/OnegeologyGlobal/)
+* [Staging portal](https://onegeology.brgm-rec.fr/mapClient/)
+* [Catalogue](http://onegeology-geonetwork.brgm.fr/geonetwork3/srv/eng/catalog.search#/home)
+* [Documentation](https://onegeology.github.io/documentation/)
+* [Web site](https://onegeology.org)
+* [Open issues (documentation)](https://github.com/OneGeology/documentation/issues)
+* [Open issues (technical)](https://github.com/OneGeology/TechnicalDiscussion/issues)
