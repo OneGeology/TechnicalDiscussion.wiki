@@ -17,10 +17,12 @@
 ## tentative
 
 ### Minutes of last meeting
-Minutes of last meeting ~ 
+Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki/TIG-Online-Meeting-2024-05-15
 
 ### Matters arising/ongoing
 1. _AV to provide JP with list of all BRGM technical contacts so they can be added to the OneGeology administrative database and therefore receive direct invites to future TIGs_ ~ done
+
+### IGC Korea (25 - 31 August 2024)
 
 ### Technical updates and progress reports
 #### Portal
