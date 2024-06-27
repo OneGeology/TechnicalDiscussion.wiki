@@ -34,7 +34,11 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 #### Documentation
 
 ### Issues
-If we have time look at issues flagged for TIG attention 
+If we have time look at issues flagged for TIG attention:
+
+`TIG: action` ~ https://github.com/OneGeology/TechnicalDiscussion/labels/TIG%3A%20action
+
+`TIG: to do` ~ https://github.com/OneGeology/TechnicalDiscussion/labels/TIG%3A%20to%20do
 
 ### Requests for assistance
 
