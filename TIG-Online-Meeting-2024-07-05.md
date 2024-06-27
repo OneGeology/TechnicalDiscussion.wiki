@@ -26,7 +26,7 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 1. JP to look at documentation to better highlight SLDs in new cookbook
 1. MS to discuss with BRGM development team production / staging and development branches for OneGeolgy portal code. Will eventually need documentation
 1. JP organise tutorial on using the docker / sphinx to help contribute to OneGeology documentation/translations
-1. AV to provide JP with list of all BRGM technical contacts so they can be added to the OneGeology administrative database and therefore receive direct invites to future TIGs ~ done
+1. AV to provide JP with list of all BRGM technical contacts so they can be added to the OneGeology administrative database and therefore receive direct invites to future TIGs ~ **closed**
 
 ### IGC Korea (25 - 31 August 2024)
 
