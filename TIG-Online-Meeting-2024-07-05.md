@@ -12,7 +12,7 @@
 
 ## Apologies (rejected)
 * Max Fernandez Alonso ~ Africa Museum
-* Eric Boisvert ~ 
+* Eric Boisvert ~ Natural Resources Canada, Geological Survey of Canada (NRCan/RNCan)
 
 ## tentative
 
@@ -20,7 +20,13 @@
 Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki/TIG-Online-Meeting-2024-05-15
 
 ### Matters arising/ongoing
-1. _AV to provide JP with list of all BRGM technical contacts so they can be added to the OneGeology administrative database and therefore receive direct invites to future TIGs_ ~ done
+1. Portal ~ NM to change portal to ignore the parent geographic areas for services and maintain hierarchy in Portal itself. (https://github.com/OneGeology/TechnicalDiscussion/issues/33) reported done in staging, when deployed to live we can update cookbook documentation, so service providers are not required to put the parent areas in their services.
+1. JP and AV to discuss how to prioritise reported issues as part of their review of issues task.
+1. JP to discuss with AV and BRGM developers about the writing of documentation (for users) to say which layers will automatically show. 
+1. JP to look at documentation to better highlight SLDs in new cookbook
+1. MS to discuss with BRGM development team production / staging and development branches for OneGeolgy portal code. Will eventually need documentation
+1. JP organise tutorial on using the docker / sphinx to help contribute to OneGeology documentation/translations
+1. AV to provide JP with list of all BRGM technical contacts so they can be added to the OneGeology administrative database and therefore receive direct invites to future TIGs ~ done
 
 ### IGC Korea (25 - 31 August 2024)
 
