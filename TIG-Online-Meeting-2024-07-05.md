@@ -11,8 +11,8 @@
 * James Passmore (JP) ~ British Geological Survey (BGS)
 
 ## Apologies (rejected)
-* Max Fernandez Alonso ~ Africa Museum
-* Eric Boisvert ~ Natural Resources Canada, Geological Survey of Canada (NRCan/RNCan)
+* Eric Boisvert (EB) ~ Natural Resources Canada, Geological Survey of Canada (NRCan/RNCan)
+* Max Fernandez (MF) ~ Africa Museum ~ **has retired**
 
 ## tentative
 
