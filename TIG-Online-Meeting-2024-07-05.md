@@ -3,4 +3,4 @@
 **UTC 07:00 08:00**
 
 ## Invited
- technical contacts from the OneGeology administrative database (as of 27/06/2024)
+76 technical contacts from the OneGeology administrative database (as of 27/06/2024)
