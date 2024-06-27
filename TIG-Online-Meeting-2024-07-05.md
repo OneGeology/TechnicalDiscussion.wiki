@@ -31,6 +31,8 @@ Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki
 1. AV to provide JP with list of all BRGM technical contacts so they can be added to the OneGeology administrative database and therefore receive direct invites to future TIGs ~ **closed**
 
 ### IGC Korea (25 - 31 August 2024)
+_preamble_
+
 JP has taken the reports provided by GSJ and GA and attempted to collate them into a [harmonized spreadheet](https://github.com/user-attachments/files/16017762/CategorizingMaster_draftV1.xlsx).  They have used terms from three vocabularies as classifiers for the climate action/natural hazard/geohazard activities, namely:
 
 * UNDRR/ISC Hazard Information Profiles ~ https://www.preventionweb.net/drr-glossary/hips
@@ -38,6 +40,10 @@ JP has taken the reports provided by GSJ and GA and attempted to collate them in
 * OneGeology picklist of terms ~ https://onegeology.org/wmsCookbook/appendixI.html
 
 The extended OneGeology picklist i.e. draft GTWG Geoscience Thematic keywords (https://docs.google.com/spreadsheets/d/1pPLrj2mkLdVepvCVzmc7TtTOV7zB2PQUnvWOWJWd6rU/edit?gid=630965661) is included in the spreadsheet but terms have not been used as classifiers.
+
+JP has used this spreadsheet as input to a GeoPackage data source for a MapServer 8 service offering OGC WMS (to be included in the portal), and OGC WFS, OGC API Features endpoints to allow data to be downloaded.  They have used a centroid based on the Geological Survey HQ and created both a WMS 'data' layer (which is queryable to allow listing of projects) and several WMS cluster layers to show number of projects (for all/selected classifiers).
+
+JP has set up a web page that gives examples of outputs from this straw-man service https://ogc.bgs.ac.uk/ClimateAction/index.html
 
 
 
