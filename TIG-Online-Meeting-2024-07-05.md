@@ -14,10 +14,12 @@
 
 ## Apologies (rejected)
 * Eric Boisvert (EB) ~ Natural Resources Canada, Geological Survey of Canada (NRCan/RNCan)
+* Carlo Cipolloni (CC) ~ Istituto Superiore per la Protezione e la Ricerca Ambientale (ISPRA)
 * Max Fernandez (MF) ~ Africa Museum ~ **has retired**
-* Martin Schiegl ~ Geologische Bundesanstalt / Geological Survey of Austria (GSA)
+* Martin Schiegl (MSH) ~ Geologische Bundesanstalt / Geological Survey of Austria (GSA)
 
 ## tentative
+* Pierre-Yves Declercq ~ Geological Survey of Belgium
 
 ### Minutes of last meeting
 Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki/TIG-Online-Meeting-2024-05-15
