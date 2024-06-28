@@ -1,7 +1,7 @@
 # Listing of Technical Implementation Group (TIG) meetings
 
 ## 2024
-* [[7th July 2024 online meeting|TIG-Online-Meeting-2024-07-05]] (25)
+* [[5th July 2024 online meeting|TIG-Online-Meeting-2024-07-05]] (25)
 * [[15th May 2024 online meeting|TIG-Online-Meeting-2024-05-15]] (24)
 ## 2023
 * None held
