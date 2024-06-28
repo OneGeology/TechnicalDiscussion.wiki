@@ -10,11 +10,12 @@
 ## Present (accepted)
 * James Passmore (JP) ~ British Geological Survey (BGS)
 * Marcus Sen (MS) ~ British Geological Survey (BGS)
+* Urszula Stępień (US) ~ Polish Geological Institute - National Research Institute (PGI)
 
 ## Apologies (rejected)
 * Eric Boisvert (EB) ~ Natural Resources Canada, Geological Survey of Canada (NRCan/RNCan)
 * Max Fernandez (MF) ~ Africa Museum ~ **has retired**
-* Martin Schiegl
+* Martin Schiegl ~ Geologische Bundesanstalt / Geological Survey of Austria (GSA)
 
 ## tentative
 
