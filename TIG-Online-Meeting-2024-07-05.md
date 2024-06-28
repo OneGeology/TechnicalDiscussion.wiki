@@ -7,7 +7,10 @@
 
 ## Agenda
 
+_Note: using accepted/rejected/tentative responses before meeting to make it easier to update attendees in meeting_
+
 ## Present (accepted)
+* Yvonne Marfoa Anokwa (YA) ~ Ghana Geological Survey Authority (GGSA) 
 * James Passmore (JP) ~ British Geological Survey (BGS)
 * Marcus Sen (MS) ~ British Geological Survey (BGS)
 * Urszula Stępień (US) ~ Polish Geological Institute - National Research Institute (PGI)
@@ -17,6 +20,7 @@
 * Carlo Cipolloni (CC) ~ Istituto Superiore per la Protezione e la Ricerca Ambientale (ISPRA)
 * Max Fernandez (MF) ~ Africa Museum ~ **has retired**
 * Martin Schiegl (MSH) ~ Geologische Bundesanstalt / Geological Survey of Austria (GSA)
+* Andrew Zaffos (AZ) ~ Arizona Geological Survey (AGS)
 
 ## tentative
 * Pierre-Yves Declercq ~ Geological Survey of Belgium
