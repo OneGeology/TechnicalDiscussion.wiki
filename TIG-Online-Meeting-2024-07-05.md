@@ -1,4 +1,4 @@
-# OneGeology Technical Implementation Group Online Meeting (25) ~ Friday 7th July 2024
+# OneGeology Technical Implementation Group Online Meeting (25) ~ Friday 5th July 2024
 
 **UTC 07:00 08:00**
 
