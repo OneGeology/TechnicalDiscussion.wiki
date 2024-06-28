@@ -9,6 +9,7 @@
 
 ## Present (accepted)
 * James Passmore (JP) ~ British Geological Survey (BGS)
+* Marcus Sen (MS) ~ British Geological Survey (BGS)
 
 ## Apologies (rejected)
 * Eric Boisvert (EB) ~ Natural Resources Canada, Geological Survey of Canada (NRCan/RNCan)
