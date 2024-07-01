@@ -14,11 +14,13 @@ _Note: using accepted/rejected/tentative responses before meeting to make it eas
 * James Passmore (JP) ~ British Geological Survey (BGS)
 * Marcus Sen (MS) ~ British Geological Survey (BGS)
 * Urszula Stępień (US) ~ Polish Geological Institute - National Research Institute (PGI)
+* Amaya Fuenzalida Velasco (AV) ~ Bureau de Recherches Géologiques et Minières (BRGM)
 
 ## Apologies (rejected)
 * Eric Boisvert (EB) ~ Natural Resources Canada, Geological Survey of Canada (NRCan/RNCan)
 * Carlo Cipolloni (CC) ~ Istituto Superiore per la Protezione e la Ricerca Ambientale (ISPRA)
 * Max Fernandez (MF) ~ Africa Museum ~ **has retired**
+* Edd Lewis (EL) ~ British Geological Survey (BGS)
 * Martin Schiegl (MSH) ~ Geologische Bundesanstalt / Geological Survey of Austria (GSA)
 * Andrew Zaffos (AZ) ~ Arizona Geological Survey (AGS)
 
