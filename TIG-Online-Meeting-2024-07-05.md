@@ -23,6 +23,7 @@ _Note: using accepted/rejected/tentative responses before meeting to make it eas
 * Edd Lewis (EL) ~ British Geological Survey (BGS)
 * Martin Schiegl (MSH) ~ Geologische Bundesanstalt / Geological Survey of Austria (GSA)
 * Andrew Zaffos (AZ) ~ Arizona Geological Survey (AGS)
+* Jasna Sinigoj ~ Geological Survey of Slovenia (GeoZS)
 
 ## tentative
 * Pierre-Yves Declercq ~ Geological Survey of Belgium
