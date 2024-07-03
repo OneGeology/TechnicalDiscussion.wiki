@@ -21,6 +21,7 @@ _Note: using accepted/rejected/tentative responses before meeting to make it eas
 * Carlo Cipolloni (CC) ~ Istituto Superiore per la Protezione e la Ricerca Ambientale (ISPRA)
 * Max Fernandez (MF) ~ Africa Museum ~ **has retired**
 * Stephan Gruijters ~ TNO
+* Héryk Julien ~ Natural Resources Canada, Geological Survey of Canada (NRCan/RNCan)
 * Edd Lewis (EL) ~ British Geological Survey (BGS)
 * Martin Schiegl (MSH) ~ Geologische Bundesanstalt / Geological Survey of Austria (GSA)
 * Andrew Zaffos (AZ) ~ Arizona Geological Survey (AGS)
