@@ -26,6 +26,7 @@ _Note: using accepted/rejected/tentative responses before meeting to make it eas
 * Martin Schiegl (MSH) ~ Geologische Bundesanstalt / Geological Survey of Austria (GSA)
 * Andrew Zaffos (AZ) ~ Arizona Geological Survey (AGS)
 * Jasna Sinigoj ~ Geological Survey of Slovenia (GeoZS)
+* Raille Valentin ~ Bureau de Recherches Géologiques et Minières (BRGM)
 
 ## tentative
 * Pierre-Yves Declercq ~ Geological Survey of Belgium
