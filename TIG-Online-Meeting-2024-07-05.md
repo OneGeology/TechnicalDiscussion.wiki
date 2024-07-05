@@ -9,11 +9,12 @@
 
 _Note: using accepted/rejected/tentative responses before meeting to make it easier to update attendees in meeting_
 
-## Present (accepted)
+## Present
 * Yvonne Marfoa Anokwa (YA) ~ Ghana Geological Survey Authority (GGSA) 
 * James Passmore (JP) ~ British Geological Survey (BGS)
 * Marcus Sen (MS) ~ British Geological Survey (BGS)
 * Urszula Stępień (US) ~ Polish Geological Institute - National Research Institute (PGI)
+* Shinji Takarada (ST) ~ Research Institute of Earthquake and Volcano Geology (GSJ)
 * Amaya Fuenzalida Velasco (AV) ~ Bureau de Recherches Géologiques et Minières (BRGM)
 
 ## Apologies (rejected)
