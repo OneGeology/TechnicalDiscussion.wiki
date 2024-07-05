@@ -66,7 +66,7 @@ _JP has used this spreadsheet as input to a GeoPackage data source for a MapServ
 
 _JP has set up a web page that gives examples of outputs from this straw-man service https://ogc.bgs.ac.uk/ClimateAction/index.html_
 
-JP Gave a demonstration of the work to date on creating a service, and the outputs from queries to the service. JP went through identified issues in the spreadsheet, and issues with classifiers.
+JP Gave a demonstration of the work to date on creating a service, and the outputs from queries to the service. JP went through identified issues in the spreadsheet, and issues with the classifiers.
 
 AV revised the deadlines for registering new services in the portal ahead of IGC; ideally new services should be alerted to the portal team for end of July, and absolute deadline will be **Thursday 15th August**
 
