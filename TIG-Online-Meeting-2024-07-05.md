@@ -43,7 +43,8 @@ Not sure if deployed, still to confirm ~ **ongoing**  Note this issue is labelle
 1. _JP and AV to discuss how to prioritise reported issues as part of their review of issues task._ ~ **ongoing**
 See https://github.com/OneGeology/TechnicalDiscussion/issues/100
 
-1. JP to discuss with AV and BRGM developers about the writing of documentation (for users) to say which layers will automatically show. 
+1. JP to discuss with AV and BRGM developers about the writing of documentation (for users) to say which layers will automatically show.  ~ **ongoing** See https://github.com/OneGeology/TechnicalDiscussion/issues/35 for further details
+
 1. JP to look at documentation to better highlight SLDs in new cookbook
 1. MS to discuss with BRGM development team production / staging and development branches for OneGeolgy portal code. Will eventually need documentation
 1. JP organise tutorial on using the docker / sphinx to help contribute to OneGeology documentation/translations
