@@ -54,7 +54,7 @@
 
 ## Agenda
 ### Minutes of last meeting
-Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki/TIG-Online-Meeting-2021-08-1
+Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki/TIG-Online-Meeting-2021-08-12
 
 ### Matters arising
 1. Issues ~ NM to progress issues migration (https://github.com/OneGeology/TechnicalDiscussion/issues?q=is%3Aopen+is%3Aissue+label%3Amigrated) NM done migration, next step to review the issues on GitHub. Will schedule meeting for some date + 3 weeks from now. ~ **done**
