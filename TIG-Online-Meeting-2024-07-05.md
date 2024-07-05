@@ -40,7 +40,7 @@ Minutes of previous meeting were accepted
 
 Not sure if deployed, still to confirm ~ **ongoing**  
 
-Note, this issue is labelled now as a TIG: to do
+Note, this issue is labelled now as a TIG: action
 
 1. _JP and AV to discuss how to prioritise reported issues as part of their review of issues task._ ~ **ongoing**
 
