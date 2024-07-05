@@ -52,28 +52,45 @@ See https://github.com/OneGeology/TechnicalDiscussion/issues/100
 1. _AV to provide JP with list of all BRGM technical contacts so they can be added to the OneGeology administrative database and therefore receive direct invites to future TIGs_ ~ **closed**
 
 ### IGC Korea (25 - 31 August 2024)
-_Preamble_
+#### Preamble
 
-JP has taken the reports provided by GSJ and GA and attempted to collate them into a [harmonized spreadheet](https://github.com/user-attachments/files/16017762/CategorizingMaster_draftV1.xlsx).  They have used terms from three vocabularies as classifiers for the climate action/natural hazard/geohazard activities, namely:
+_JP has taken the reports provided by GSJ and GA and attempted to collate them into a [harmonized spreadheet](https://github.com/user-attachments/files/16017762/CategorizingMaster_draftV1.xlsx).  They have used terms from three vocabularies as classifiers for the climate action/natural hazard/geohazard activities, namely:_
 
-* UNDRR/ISC Hazard Information Profiles ~ https://www.preventionweb.net/drr-glossary/hips
-* GEMET ~ https://www.eionet.europa.eu/gemet/en/themes/
-* OneGeology picklist of terms ~ https://onegeology.org/wmsCookbook/appendixI.html
+* _UNDRR/ISC Hazard Information Profiles ~ https://www.preventionweb.net/drr-glossary/hips_
+* _GEMET ~ https://www.eionet.europa.eu/gemet/en/themes/_
+* _OneGeology picklist of terms ~ https://onegeology.org/wmsCookbook/appendixI.html_
 
-The extended OneGeology picklist i.e. draft GTWG Geoscience Thematic keywords (https://docs.google.com/spreadsheets/d/1pPLrj2mkLdVepvCVzmc7TtTOV7zB2PQUnvWOWJWd6rU/edit?gid=630965661) is included in the spreadsheet but terms have not been used as classifiers.
+_The extended OneGeology picklist i.e. draft GTWG Geoscience Thematic keywords (https://docs.google.com/spreadsheets/d/1pPLrj2mkLdVepvCVzmc7TtTOV7zB2PQUnvWOWJWd6rU/edit?gid=630965661) is included in the spreadsheet but terms have not been used as classifiers._
 
-JP has used this spreadsheet as input to a GeoPackage data source for a MapServer 8 service offering OGC WMS (to be included in the portal), and OGC WFS, OGC API Features endpoints to allow data to be downloaded.  They have used a centroid based on the Geological Survey HQ and created both a WMS 'data' layer (which is queryable to allow listing of projects) and several WMS cluster layers to show number of projects (for all/selected classifiers).
+_JP has used this spreadsheet as input to a GeoPackage data source for a MapServer 8 service offering OGC WMS (to be included in the portal), and OGC WFS, OGC API Features endpoints to allow data to be downloaded.  They have used a centroid based on the Geological Survey HQ and created both a WMS 'data' layer (which is queryable to allow listing of projects) and several WMS cluster layers to show number of projects (for all/selected classifiers)._
 
-JP has set up a web page that gives examples of outputs from this straw-man service https://ogc.bgs.ac.uk/ClimateAction/index.html
+_JP has set up a web page that gives examples of outputs from this straw-man service https://ogc.bgs.ac.uk/ClimateAction/index.html_
 
-_To review_
-1. JP has asked GSJ and GA to look at the harmonized spreadsheet for errors and to map their projects to the selected classifiers, but can the TIG also look at the selected classifiers and discuss if the approach is appropriate.
-1. Is there anything else we should attempt to capture in the data (dates, funding, ...?)
-1. JP has used cluster layers based on centroids of the GSO organizations, is this fair, or should we use centroids for the regions/countries (how would this work for say global datasets?) or should we require bounding boxes for projects (defaulting to the UN Region)?
+JP Gave a demonstration of the work to date on creating a service, and the outputs from queries to the service. JP went through identified issues in the spreadsheet, and issues with classifiers.
+
+AV revised the deadlines for registering new services in the portal ahead of IGC; ideally new services should be alerted to the portal team for end of July, and absolute deadline will be **Thursday 15th August**
+
+#### To review 
+1. _JP has asked GSJ and GA to look at the harmonized spreadsheet for errors and to map their projects to the selected classifiers, but can the TIG also look at the selected classifiers and discuss if the approach is appropriate._
+
+Approach seemed appropriate
+
+1. _Is there anything else we should attempt to capture in the data (dates, funding, ...?)_
+
+Dates and funding would be nice extras to consider adding in the future, but would take too much time to compile ahead of the deadline for submitting data.
+
+1. _JP has used cluster layers based on centroids of the GSO organizations, is this fair, or should we use centroids for the regions/countries (how would this work for say global datasets?) or should we require bounding boxes for projects (defaulting to the UN Region)?_
+
+Centroids approach deemed approriate
+
 1. How many classifier layers should we use?
 
+No opinion one way or the other; anything to showcase that we have this data and are developing the service was thought to be appropriate
+
 _Quick poll_
-How many other orgainizations are wanting to submit project information?
+_How many other orgainizations are wanting to submit project information?_
+
+BGS, GA, GSJ commited to providing data, BRGM maybe.
 
 ### Technical updates and progress reports
 #### Portal
@@ -85,11 +102,13 @@ No report
 #### Documentation
 No report
 ### Issues
-If we have time look at issues flagged for TIG attention:
+_If we have time look at issues flagged for TIG attention:_
 
 `TIG: action` ~ https://github.com/OneGeology/TechnicalDiscussion/labels/TIG%3A%20action
 
 `TIG: to do` ~ https://github.com/OneGeology/TechnicalDiscussion/labels/TIG%3A%20to%20do
+
+Issues were not reviewed
 
 ### Requests for assistance
 None received
