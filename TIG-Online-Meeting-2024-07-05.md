@@ -7,8 +7,6 @@
 
 ## Agenda
 
-_Note: using accepted/rejected/tentative responses before meeting to make it easier to update attendees in meeting_
-
 ## Present
 * Yvonne Marfoa Anokwa (YA) ~ Ghana Geological Survey Authority (GGSA)
 * David Lescinsky (DL) ~ Geoscience Australia (GA)
@@ -18,9 +16,10 @@ _Note: using accepted/rejected/tentative responses before meeting to make it eas
 * Shinji Takarada (ST) ~ Research Institute of Earthquake and Volcano Geology (GSJ)
 * Amaya Fuenzalida Velasco (AV) ~ Bureau de Recherches Géologiques et Minières (BRGM)
 
-## Apologies (rejected)
+## Apologies
 * Eric Boisvert (EB) ~ Natural Resources Canada, Geological Survey of Canada (NRCan/RNCan)
 * Carlo Cipolloni (CC) ~ Istituto Superiore per la Protezione e la Ricerca Ambientale (ISPRA)
+* Pierre-Yves Declercq ~ Geological Survey of Belgium
 * Max Fernandez (MF) ~ Africa Museum ~ **has retired**
 * Stephan Gruijters ~ TNO
 * Héryk Julien ~ Natural Resources Canada, Geological Survey of Canada (NRCan/RNCan)
@@ -29,8 +28,6 @@ _Note: using accepted/rejected/tentative responses before meeting to make it eas
 * Andrew Zaffos (AZ) ~ Arizona Geological Survey (AGS)
 * Jasna Sinigoj ~ Geological Survey of Slovenia (GeoZS)
 * Raille Valentin ~ Bureau de Recherches Géologiques et Minières (BRGM)
-
-## tentative
 * Pierre-Yves Declercq ~ Geological Survey of Belgium
 
 ### Minutes of last meeting
