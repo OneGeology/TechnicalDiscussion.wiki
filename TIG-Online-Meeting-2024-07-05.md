@@ -31,10 +31,15 @@
 * Pierre-Yves Declercq ~ Geological Survey of Belgium
 
 ### Minutes of last meeting
-Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki/TIG-Online-Meeting-2024-05-15
+_Minutes of last meeting ~ https://github.com/OneGeology/TechnicalDiscussion/wiki/TIG-Online-Meeting-2024-05-15_
+
+Minutes of previous meeting were accepted
 
 ### Matters arising/ongoing
-1. Portal ~ NM to change portal to ignore the parent geographic areas for services and maintain hierarchy in Portal itself. (https://github.com/OneGeology/TechnicalDiscussion/issues/33) reported done in staging, when deployed to live we can update cookbook documentation, so service providers are not required to put the parent areas in their services.
+1. _Portal ~ NM to change portal to ignore the parent geographic areas for services and maintain hierarchy in Portal itself. (https://github.com/OneGeology/TechnicalDiscussion/issues/33) reported done in staging, when deployed to live we can update cookbook documentation, so service providers are not required to put the parent areas in their services._
+
+Not sure if deployed, still to confirm ~ **ongoing**  Note this isse is labelled now as a TIG: to do
+
 1. JP and AV to discuss how to prioritise reported issues as part of their review of issues task.
 1. JP to discuss with AV and BRGM developers about the writing of documentation (for users) to say which layers will automatically show. 
 1. JP to look at documentation to better highlight SLDs in new cookbook
