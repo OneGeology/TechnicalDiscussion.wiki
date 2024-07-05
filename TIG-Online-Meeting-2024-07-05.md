@@ -38,9 +38,12 @@ Minutes of previous meeting were accepted
 ### Matters arising/ongoing
 1. _Portal ~ NM to change portal to ignore the parent geographic areas for services and maintain hierarchy in Portal itself. (https://github.com/OneGeology/TechnicalDiscussion/issues/33) reported done in staging, when deployed to live we can update cookbook documentation, so service providers are not required to put the parent areas in their services._
 
-Not sure if deployed, still to confirm ~ **ongoing**  Note this isse is labelled now as a TIG: to do
+Not sure if deployed, still to confirm ~ **ongoing**  
 
-1. JP and AV to discuss how to prioritise reported issues as part of their review of issues task.
+Note, this issue is labelled now as a TIG: to do
+
+1. _JP and AV to discuss how to prioritise reported issues as part of their review of issues task._ ~ **ongoing**
+
 1. JP to discuss with AV and BRGM developers about the writing of documentation (for users) to say which layers will automatically show. 
 1. JP to look at documentation to better highlight SLDs in new cookbook
 1. MS to discuss with BRGM development team production / staging and development branches for OneGeolgy portal code. Will eventually need documentation
