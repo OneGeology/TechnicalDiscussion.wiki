@@ -92,9 +92,12 @@ If we have time look at issues flagged for TIG attention:
 `TIG: to do` ~ https://github.com/OneGeology/TechnicalDiscussion/labels/TIG%3A%20to%20do
 
 ### Requests for assistance
+None received
 
 ### AOB
 The old Polish OneGeology service is no longer available, a new service exists that needs to be registered. US will contact helpdesk with new service URL for checking.  BRGM to remove old layers (https://github.com/OneGeology/TechnicalDiscussion/issues/101)
+
+YA reported that she hoped to be able to add some Ghana data to OneGeology in the future
 
 ### Date of next meeting
 Not discussed
