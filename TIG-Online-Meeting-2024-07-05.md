@@ -38,19 +38,18 @@ Minutes of previous meeting were accepted
 ### Matters arising/ongoing
 1. _Portal ~ NM to change portal to ignore the parent geographic areas for services and maintain hierarchy in Portal itself. (https://github.com/OneGeology/TechnicalDiscussion/issues/33) reported done in staging, when deployed to live we can update cookbook documentation, so service providers are not required to put the parent areas in their services._
 
-Not sure if deployed, still to confirm ~ **ongoing**  
-
-Note, this issue is labelled now as a TIG: action
+Not sure if deployed, still to confirm ~ **ongoing**  Note this issue is labelled now as a TIG: action
 
 1. _JP and AV to discuss how to prioritise reported issues as part of their review of issues task._ ~ **ongoing**
+See https://github.com/OneGeology/TechnicalDiscussion/issues/100
 
 1. JP to discuss with AV and BRGM developers about the writing of documentation (for users) to say which layers will automatically show. 
 1. JP to look at documentation to better highlight SLDs in new cookbook
 1. MS to discuss with BRGM development team production / staging and development branches for OneGeolgy portal code. Will eventually need documentation
 1. JP organise tutorial on using the docker / sphinx to help contribute to OneGeology documentation/translations
-1. JP will review code lists and come up with spreadsheet for data collection. ~ to be discussed as per main agenda item
-1. JP will investigate various ways to group/show GSO data provided.  ~ to be discussed as per main agenda item
-1. AV to provide JP with list of all BRGM technical contacts so they can be added to the OneGeology administrative database and therefore receive direct invites to future TIGs ~ **closed**
+1. _JP will review code lists and come up with spreadsheet for data collection._ ~ **closed**
+1. _JP will investigate various ways to group/show GSO data provided._  ~ **closed**
+1. _AV to provide JP with list of all BRGM technical contacts so they can be added to the OneGeology administrative database and therefore receive direct invites to future TIGs_ ~ **closed**
 
 ### IGC Korea (25 - 31 August 2024)
 _Preamble_
@@ -78,13 +77,13 @@ How many other orgainizations are wanting to submit project information?
 
 ### Technical updates and progress reports
 #### Portal
-
+No report
 #### Catalogue
-
+No report
 #### Web site
-
+No report
 #### Documentation
-
+No report
 ### Issues
 If we have time look at issues flagged for TIG attention:
 
@@ -95,8 +94,10 @@ If we have time look at issues flagged for TIG attention:
 ### Requests for assistance
 
 ### AOB
+The old Polish OneGeology service is no longer available, a new service exists that needs to be registered. US will contact helpdesk with new service URL for checking.  BRGM to remove old layers (https://github.com/OneGeology/TechnicalDiscussion/issues/101)
 
 ### Date of next meeting
+Not discussed
 
 ## Quick links
 * [Production portal](https://portal.onegeology.org/OnegeologyGlobal/)
