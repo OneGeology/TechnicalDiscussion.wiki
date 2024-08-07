@@ -28,33 +28,33 @@ Such as for feature `PID: ga_30` a classification of  `Geomagnetic Storm (includ
 
 GSJ have used one of the following HIP classifiers to describe their activities:
 
-|HIP|
-|---|
-|Ash/Tephra Fall (Physical and Chemical)|
-|Geohazards (hazard type)|
-|Environmental (hazard type)|
-|Sea Level Rise|
-|Volcanogenic (cluster)|
-|Earthquake Surface Rupture, Fissures, and Tectonic Uplift/Subsidence|
+|HIP|Type|Cluster|
+|---|----|-------|
+|Ash/Tephra Fall (Physical and Chemical)|Geohazards|Volcanogenic|
+|Geohazards (hazard type)|Geohazards|-|
+|Environmental (hazard type)|Environmental|-|
+|Sea Level Rise|Environmental|Environmental Degradation|
+|Volcanogenic (cluster)|Geohazards|Volcanogenic|
+|Earthquake Surface Rupture, Fissures, and Tectonic Uplift/Subsidence|Geohazards|Seismogenic (Earthquakes)|
 
 GA have used:
 
-|HIP|
-|---|
-|Geohazards (hazard type)|
-|Earthquake|
-|Earthquake Surface Rupture, Fissures, and Tectonic Uplift/Subsidence|
-|Tsunami|
-|Wildfires|
-|Tropical Cyclone (Cyclonic Wind, Rain [Storm] Surge)|
-|Fluvial (Riverine) Flood|
-|Inland Water Ways|
-|Environmental Degradation (cluster)|
-|Coastal Erosion and Shoreline Change|
-|Geomagnetic Storm (including energetic particles related to space weather, and solar flare radio blackout [R Scale])|
-|Ash/Tephra Fall (Physical and Chemical)|
-|Sea Level Rise|
-|Not classified|
+|HIP|Type|Cluster|
+|---|----|-------|
+|Geohazards (hazard type)|Geohazards|-|
+|Earthquake|Geohazards|Seismogenic (Earthquakes)|
+|Earthquake Surface Rupture, Fissures, and Tectonic Uplift/Subsidence|Geohazards|Seismogenic (Earthquakes)|
+|Tsunami|Meteorological and Hydrological|Marine|
+|Wildfires|||
+|Tropical Cyclone (Cyclonic Wind, Rain [Storm] Surge)|||
+|Fluvial (Riverine) Flood|||
+|Inland Water Ways|||
+|Environmental Degradation (cluster)|Environmental|-|
+|Coastal Erosion and Shoreline Change|||
+|Geomagnetic Storm (including energetic particles related to space weather, and solar flare radio blackout [R Scale])|||
+|Ash/Tephra Fall (Physical and Chemical)|Geohazards|Volcanogenic|
+|Sea Level Rise|Environmental|Environmental Degradation|
+|Not classified|-|-|
 
 ### Notes
 [1] We have introduced  pseudo classes to cater for when the activities have a broader scope than a single term. Either `(hazard type)`  or `(cluster)`
