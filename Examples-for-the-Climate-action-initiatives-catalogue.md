@@ -4,7 +4,7 @@ As per https://github.com/OneGeology/TechnicalDiscussion/issues/102 a service no
 
 `BGS_Global_EN_climate_hazards_CLUSTER` uses a clustering algorithm to count the number of features (i.e. activities at any location) in this case for all data (not filtered).
 
-The other six layers are also cluster layers, with each showing features filtered to how the data has been classified using the [UNDRR/ISC Hazard Information Profiles](https://www.preventionweb.net/drr-glossary/hips) (HIPs) classification scheme.
+The other six layers are also cluster layers, with each showing features filtered to how the data has been classified using the [UNDRR/ISC Hazard Information Profiles](https://www.preventionweb.net/drr-glossary/hips) (HIPs) classification scheme. <sup>Note 1</sup>
 
 The service can be used in any client that understands the WMS/WFS API standards, such as the [OneGeology portal](https://portal.onegeology.org/OnegeologyGlobal/)
 
@@ -56,3 +56,5 @@ GA have used:
 |Sea Level Rise|
 |Not classified|
 
+### Notes
+[1] We have introduced  pseudo classes to cater for when the activities have a broader scope than a single term. Either `(hazard type)`  or `(cluster)`
