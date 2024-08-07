@@ -26,3 +26,33 @@ Such as for feature `PID: ga_30` a classification of  `Geomagnetic Storm (includ
 
 ![2024-08-07 19 20 54 portal onegeology org 9f4f5225b0a9](https://github.com/user-attachments/assets/c5802971-6ffe-4e27-9f0e-f3a1e4f8bc88)
 
+GSJ have used one of the following HIP classifiers to describe their activities:
+
+|HIP|
+|---|
+|Ash/Tephra Fall (Physical and Chemical)|
+|Geohazards (hazard type)|
+|Environmental (hazard type)|
+|Sea Level Rise|
+|Volcanogenic (cluster)|
+|Earthquake Surface Rupture, Fissures, and Tectonic Uplift/Subsidence|
+
+GA have used:
+
+|HIP|
+|---|
+|Geohazards (hazard type)|
+|Earthquake|
+|Earthquake Surface Rupture, Fissures, and Tectonic Uplift/Subsidence|
+|Tsunami|
+|Wildfires|
+|Tropical Cyclone (Cyclonic Wind, Rain [Storm] Surge)|
+|Fluvial (Riverine) Flood|
+|Inland Water Ways|
+|Environmental Degradation (cluster)|
+|Coastal Erosion and Shoreline Change|
+|Geomagnetic Storm (including energetic particles related to space weather, and solar flare radio blackout [R Scale])|
+|Ash/Tephra Fall (Physical and Chemical)|
+|Sea Level Rise|
+|Not classified|
+
