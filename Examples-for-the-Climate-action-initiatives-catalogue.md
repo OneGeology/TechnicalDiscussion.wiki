@@ -2,9 +2,27 @@ As per https://github.com/OneGeology/TechnicalDiscussion/issues/102 a service no
 
 `BGS_Global_EN_climate_hazards_QUERY` is a standard layer that provides access to all data; it is the layer that provides the WFS feature type.
 
-
 `BGS_Global_EN_climate_hazards_CLUSTER` uses a clustering algorithm to count the number of features (i.e. activities at any location) in this case for all data (not filtered).
 
 The other six layers are also cluster layers, with each showing features filtered to how the data has been classified using the [UNDRR/ISC Hazard Information Profiles](https://www.preventionweb.net/drr-glossary/hips) (HIPs) classification scheme.
 
+The service can be used in any client that understands the WMS/WFS API standards, such as the [OneGeology portal](https://portal.onegeology.org/OnegeologyGlobal/)
+
+Image below shows loading the service (importing) as an external service
+
+![2024-08-07 18 54 49 portal onegeology org 9b0a0ebf14ad](https://github.com/user-attachments/assets/a7ebb648-62c4-41b1-a11c-f97c69aad095)
+
+Image shows the `BGS_Global_EN_climate_hazards_QUERY` and `BGS_Global_EN_climate_hazards_CLUSTER` layers together.  You can see that there are 49 activities listed for GA and 13 for GSJ.  
+
+![2024-08-07 19 00 22 portal onegeology org 8282975365a5](https://github.com/user-attachments/assets/0396d62d-52e2-44bb-9847-63cac0287441)
+
+Image shows the `BGS_Global_EN_HIP_Geohazards_CLUSTER` layer on OpenTopoMap backdrop. Here we can see that 14 of the GA and 8 of the GSJ activates have been classified as relating to Geohazards using the HIP classification scheme
+
+![2024-08-07 19 05 37 portal onegeology org 379f34a03057](https://github.com/user-attachments/assets/627488a6-9818-4921-bd8e-d59345b0e636)
+
+Image shows `BGS_Global_EN_HIP_Extraterrestrial_CLUSTER` and `BGS_Global_EN_climate_hazards_QUERY` layers on OpenStreetMap backdrop.  You can see that there are no GSJ activities classified as belonging to the Extraterrestrial HIP class, and two for GA.
+
+Such as for feature `PID: ga_30` a classification of  `Geomagnetic Storm (including energetic particles related to space weather, and solar flare radio blackout [R Scale])`  See https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/et0002 for further details of classifier, and see https://ogc.bgs.ac.uk/cgi-bin/OneG_ClimateAction/ows?service=WMS&request=GetFeatureInfo&version=1.3.0&layers=BGS_Global_EN_HIP_Extraterrestrial_CLUSTER&CRS=EPSG:4326&bbox=-41.973936895860334,142.36858608734326,-28.33549118471578,156.0070317984878&styles&i=50&j=50&query_layers=BGS_Global_EN_HIP_Extraterrestrial_CLUSTER&bgcolor=0xFFFFFF&width=101&height=101&format=image/png&info_format=text/html&FEATURE_COUNT=50 for the WMS GetFeatureInfo request for this feature, showing further information on the activities.
+
+![2024-08-07 19 20 54 portal onegeology org 9f4f5225b0a9](https://github.com/user-attachments/assets/c5802971-6ffe-4e27-9f0e-f3a1e4f8bc88)
 
