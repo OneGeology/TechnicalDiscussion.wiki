@@ -45,13 +45,13 @@ GA have used:
 |Earthquake|Geohazards|Seismogenic (Earthquakes)|
 |Earthquake Surface Rupture, Fissures, and Tectonic Uplift/Subsidence|Geohazards|Seismogenic (Earthquakes)|
 |Tsunami|Meteorological and Hydrological|Marine|
-|Wildfires|||
-|Tropical Cyclone (Cyclonic Wind, Rain [Storm] Surge)|||
-|Fluvial (Riverine) Flood|||
-|Inland Water Ways|||
+|Wildfires|Environmental|Environmental Degradation (Forestry)|
+|Tropical Cyclone (Cyclonic Wind, Rain [Storm] Surge)|Meteorological and Hydrological|Wind Related|
+|Fluvial (Riverine) Flood|Meteorological and Hydrological|Flood|
+|Inland Water Ways|Technological|Transportation|
 |Environmental Degradation (cluster)|Environmental|-|
-|Coastal Erosion and Shoreline Change|||
-|Geomagnetic Storm (including energetic particles related to space weather, and solar flare radio blackout [R Scale])|||
+|Coastal Erosion and Shoreline Change|Environmental|Environmental Degradation|
+|Geomagnetic Storm (including energetic particles related to space weather, and solar flare radio blackout [R Scale])|Extraterrestrial|Extraterrestrial|
 |Ash/Tephra Fall (Physical and Chemical)|Geohazards|Volcanogenic|
 |Sea Level Rise|Environmental|Environmental Degradation|
 |Not classified|-|-|
