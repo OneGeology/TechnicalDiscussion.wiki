@@ -16,17 +16,22 @@ Image shows the `BGS_Global_EN_climate_hazards_QUERY` and `BGS_Global_EN_climate
 
 ![2024-08-07 19 00 22 portal onegeology org 8282975365a5](https://github.com/user-attachments/assets/0396d62d-52e2-44bb-9847-63cac0287441)
 
-Image shows the `BGS_Global_EN_HIP_Geohazards_CLUSTER` layer on OpenTopoMap backdrop. Here we can see that 14 of the GA and 11 of the GSJ activates have been classified as relating to Geohazards using the HIP classification scheme
+Image shows the `BGS_Global_EN_HIP_Geohazards_CLUSTER` layer on OpenTopoMap backdrop. Here we can see that 14 of the GA and 11 of the GSJ activates have been classified as relating to **_Geohazards_** using the HIP classification scheme
 
 ![2024-08-08 14 51 32 portal onegeology org 02b52b9e82c9](https://github.com/user-attachments/assets/c1982f75-9ea9-4514-ba2b-506d0e512110)
 
+Image shows the `BGS_Global_EN_HIP_Environmental_CLUSTER` layer on the Bing Road backdrop.  Here we can see that 2 of the GSJ and 17 of the GA activities have been classified as relating to _**Environmental**_ using the HIP classification scheme.
 
-Image shows `BGS_Global_EN_HIP_Extraterrestrial_CLUSTER` and `BGS_Global_EN_climate_hazards_QUERY` layers on OpenStreetMap backdrop.  You can see that there are no GSJ activities classified as belonging to the Extraterrestrial HIP class, and two for GA.
+![2024-08-08 14 55 01 portal onegeology org 5de3d9466c24](https://github.com/user-attachments/assets/83211f6c-eaea-4ba0-ad7e-568210ca8b90)
+
+
+Image shows `BGS_Global_EN_HIP_Extraterrestrial_CLUSTER` and `BGS_Global_EN_climate_hazards_QUERY` layers on OpenStreetMap backdrop.  You can see that there are no GSJ activities classified as belonging to the **_Extraterrestrial_** HIP class, and two for GA.
 
 Such as for feature `PID: ga_30` a classification of  `Geomagnetic Storm (including energetic particles related to space weather, and solar flare radio blackout [R Scale])`  See https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/et0002 for further details of the classifier, and see https://ogc.bgs.ac.uk/cgi-bin/OneG_ClimateAction/ows?service=WMS&request=GetFeatureInfo&version=1.3.0&layers=BGS_Global_EN_HIP_Extraterrestrial_CLUSTER&CRS=EPSG:4326&bbox=-41.973936895860334,142.36858608734326,-28.33549118471578,156.0070317984878&styles&i=50&j=50&query_layers=BGS_Global_EN_HIP_Extraterrestrial_CLUSTER&bgcolor=0xFFFFFF&width=101&height=101&format=image/png&info_format=text/html&FEATURE_COUNT=50 for the WMS GetFeatureInfo request for this feature, showing further information on the activities.
 
 ![2024-08-07 19 20 54 portal onegeology org 9f4f5225b0a9](https://github.com/user-attachments/assets/c5802971-6ffe-4e27-9f0e-f3a1e4f8bc88)
 
+## HIP classifiers
 GSJ have used one of the following HIP classifiers to describe their activities:
 
 |HIP|Type|Cluster|
