@@ -16,9 +16,10 @@ Image shows the `BGS_Global_EN_climate_hazards_QUERY` and `BGS_Global_EN_climate
 
 ![2024-08-07 19 00 22 portal onegeology org 8282975365a5](https://github.com/user-attachments/assets/0396d62d-52e2-44bb-9847-63cac0287441)
 
-Image shows the `BGS_Global_EN_HIP_Geohazards_CLUSTER` layer on OpenTopoMap backdrop. Here we can see that 14 of the GA and 8 of the GSJ activates have been classified as relating to Geohazards using the HIP classification scheme
+Image shows the `BGS_Global_EN_HIP_Geohazards_CLUSTER` layer on OpenTopoMap backdrop. Here we can see that 14 of the GA and 11 of the GSJ activates have been classified as relating to Geohazards using the HIP classification scheme
 
-![2024-08-07 19 05 37 portal onegeology org 379f34a03057](https://github.com/user-attachments/assets/627488a6-9818-4921-bd8e-d59345b0e636)
+![2024-08-08 14 51 32 portal onegeology org 02b52b9e82c9](https://github.com/user-attachments/assets/c1982f75-9ea9-4514-ba2b-506d0e512110)
+
 
 Image shows `BGS_Global_EN_HIP_Extraterrestrial_CLUSTER` and `BGS_Global_EN_climate_hazards_QUERY` layers on OpenStreetMap backdrop.  You can see that there are no GSJ activities classified as belonging to the Extraterrestrial HIP class, and two for GA.
 
