@@ -34,8 +34,8 @@ Such as for feature `PID: ga_30` a classification of  `Geomagnetic Storm (includ
 ## HIP classifiers
 GSJ have used one of the following HIP classifiers to describe their activities:
 
-|HIP|Type|Cluster|
-|---|----|-------|
+|HIP Term|Type|Cluster|
+|--------|----|-------|
 |Ash/Tephra Fall (Physical and Chemical)|Geohazards|Volcanogenic|
 |Geohazards (hazard type)|Geohazards|-|
 |Environmental (hazard type)|Environmental|-|
@@ -45,8 +45,8 @@ GSJ have used one of the following HIP classifiers to describe their activities:
 
 GA have used:
 
-|HIP|Type|Cluster|
-|---|----|-------|
+|HIP Term|Type|Cluster|
+|--------|----|-------|
 |Geohazards (hazard type)|Geohazards|-|
 |Earthquake|Geohazards|Seismogenic (Earthquakes)|
 |Earthquake Surface Rupture, Fissures, and Tectonic Uplift/Subsidence|Geohazards|Seismogenic (Earthquakes)|
