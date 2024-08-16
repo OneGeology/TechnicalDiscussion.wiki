@@ -1,4 +1,6 @@
-As per https://github.com/OneGeology/TechnicalDiscussion/issues/102 a service now exists for Geological Survey Organizations (GSOs) to provide further information on their projects and initiatives (activities) on climate action, geohazards, and net zero.  There are currently eight WMS layers, and one WFS feature type.  With data provided by Geoscience Australia (GA) and the Geological Survey of Japan (GSJ) so far.
+## OGC WMS and OGC WFS APIs
+
+As per https://github.com/OneGeology/TechnicalDiscussion/issues/102 a service (technically more than one service) now exists for Geological Survey Organizations (GSOs) to provide further information on their projects and initiatives (activities) on climate action, geohazards, and net zero.  There are currently eight WMS layers, and one WFS feature type.  With data provided by Geoscience Australia (GA) and the Geological Survey of Japan (GSJ) so far.
 
 `BGS_Global_EN_climate_hazards_QUERY` is a standard layer that provides access to all data; it is the layer that provides the WFS feature type.
 
@@ -64,3 +66,19 @@ GA have used:
 
 ### Notes
 [1] We have introduced  pseudo classes to cater for when the activities have a broader scope than a single term. Either `(hazard type)`  or `(cluster)`
+
+## OGC Features API
+
+We have also configured an OGC Feature service using the `BGS_Global_EN_climate_hazards_QUERY` view of data.  This can't be used in the OneGeology portal as support hasn't yet been added for this API, but provides it's own views of data through it's HTML interface.
+
+See below for examples:
+
+Geoscience Australia
+
+![2024-08-16 14 53 32 ogc bgs ac uk a75cd4c8ddff](https://github.com/user-attachments/assets/fcc78fd7-22b0-49af-b4cb-6a6dcfa6979f)
+
+Geological Survey of Japan
+
+![2024-08-16 14 55 20 ogc bgs ac uk 91dc346e5ce8](https://github.com/user-attachments/assets/b9a67547-4ddb-4642-a65e-063dbbf4d91a)
+
+  
